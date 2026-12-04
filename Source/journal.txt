@@ -2,6 +2,967 @@
 CATEGORIE: ACTUALITÉS
 SOURCE: Le Devoir (Actualités)
 DATE: 2026-12-04 05:00:00
+TITRE: Ottawa doit investir davantage dans les logements hors marché, plaide une fédération
+LIEN: https://www.ledevoir.com/economie/1030076/ottawa-doit-investir-davantage-logements-hors-marche-plaide-federation
+CONTENU: La Fédération de l’habitation coopérative du Québec a présenté ses demandes en vue des élections partielles de lundi.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-04 11:29:00
+TITRE: Un incendie sur un site nucléaire russe fait cinq morts
+LIEN: https://www.ledevoir.com/monde/europe/1030136/incendie-site-nucleaire-russe-fait-cinq-morts
+CONTENU: L’incident «ne présente aucune menace pour la population ni pour l’environnement», assure le groupe nucléaire Rosatom.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-04 16:30:49
+TITRE: EN DIRECT, guerre en Ukraine : Paris et Londres dénoncent une « manœuvre » de Moscou et appellent la Russie à s’engager sérieusement dans les négociations de paix
+LIEN: https://www.lemonde.fr/international/live/2026/12/04/en-direct-guerre-en-ukraine-paris-et-londres-appellent-moscou-a-mettre-fin-a-ses-man-uvres-dilatoires-flagrantes-et-a-s-engager-dans-des-discussions_6816226_3210.html
+CONTENU: Downing Street et l’Elysée estiment que les accusations russes concernant un prétendu échange entre Emmanuel Macron et Andy Burnham, ainsi que la convocation des ambassadeurs français et britannique à Moscou, « marquent un nouveau point bas pour le Kremlin ».
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-04 17:42:04
+TITRE: Christine Lagarde élue à la tête du Forum économique mondial de Davos
+LIEN: https://www.lemonde.fr/economie/article/2026/12/04/christine-lagarde-elue-a-la-tete-du-forum-economique-mondial-de-davos_6818287_3234.html
+CONTENU: L’ancienne ministre des finances française avait annoncé le 29 octobre qu’elle quitterait la présidence de la Banque centrale européenne le 7 février 2027, à l’issue d’une réunion du conseil des gouverneurs de l’institution monétaire.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-04 14:13:21
+TITRE: La planète finance bousculée par les cyberattaques dopées à l’IA : « C’est une course contre la montre entre les banques et leurs attaquants »
+LIEN: https://www.lemonde.fr/economie/article/2026/12/04/la-planete-finance-bousculee-par-les-cyberattaques-dopees-a-l-ia-c-est-une-course-contre-la-montre-entre-les-banques-et-leurs-attaquants_6818252_3234.html
+CONTENU: La confidentialité des données bancaires est menacée par les progrès fulgurants de l’intelligence artificielle. Partout dans le monde, les régulateurs exhortent les établissements financiers à muscler leur défense. En Europe, la quasi-totalité (96 %) des banques supervisées par la Banque centrale européenne présentent un niveau de risque informatique « moyen ou élevé ».
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-04 17:08:12
+TITRE: Frais de campagne du RN : Axel Loustau et Frédéric Chatillon mis en examen, soupçonnés d’avoir gonflé des factures de leurs prestations
+LIEN: https://www.lemonde.fr/politique/article/2026/12/04/frais-de-campagne-du-rn-axel-loustau-et-frederic-chatillon-mis-en-examen-soupconnes-d-avoir-gonfle-des-factures-de-leurs-prestations_6818280_823448.html
+CONTENU: Anciens membres du GUD (groupe étudiant d’extrême droite violent dissous en 2024) et proches de Marine Le Pen, les deux néofascistes sont visés par des investigations qui concernent les campagnes électorales du Rassemblement national de 2022 (présidentielle et législatives) et de 2024 (législatives).
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-04 17:00:10
+TITRE: Un apéro avec Vincent Lacoste : « On ne me proposait jamais les rôles de méchant, pensant que j’étais dénué de toute violence »
+LIEN: https://www.lemonde.fr/m-perso/article/2026/12/04/un-apero-avec-vincent-lacoste-on-ne-me-proposait-jamais-les-roles-de-mechant-pensant-que-j-etais-denue-de-toute-violence_6818276_4497916.html
+CONTENU: Chaque semaine, « L’Epoque » paie son coup. Depuis notre dernier « Apéro », la carrière de l’acteur au jeu atypique s’est encore étoffée. Il incarne un « homme violent » dans « Mariage au goût d’orange », le dernier film de Christophe Honoré.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-04 16:00:00
+TITRE: Bonjour, vous avez quinze nouvelles demi-sœurs : comment un test ADN a fait basculer des vies
+LIEN: https://www.lemonde.fr/intimites/article/2026/12/04/bonjour-vous-avez-quinze-nouvelles-demi-s-urs-comment-un-test-adn-a-fait-basculer-des-vies_6818269_6190330.html
+CONTENU: Dans un livre récit, la journaliste Bérangère Lepetit relate l’histoire de femmes qui ont appris avoir le même géniteur, un donneur inconnu. Qu’est-ce qu’une famille ? Comment faire la part entre l’inné et l’acquis ? Des questions existentielles que s’est posées Clara Georges, pour la newsletter « Darons daronnes ».
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-04 18:00:07
+TITRE: « Nous ferons le ménage dans le corps préfectoral » : tensions entre LFI et les préfets après l’interdiction d’une conférence du député Raphaël Arnault
+LIEN: https://www.lemonde.fr/politique/article/2026/12/04/nous-ferons-le-menage-dans-le-corps-prefectoral-tensions-entre-lfi-et-les-prefets-apres-l-interdiction-d-une-conference-du-depute-raphael-arnault_6818290_823448.html
+CONTENU: Des membres de la préfectorale sont sortis de leur traditionnelle réserve pour dénoncer des propos de l’élu « insoumis » de Seine-Saint-Denis Thomas Portes contre le préfet des Hauts-de-Seine, Alexandre Brugère. En cause : l’interdiction d’une conférence de son collègue à l’Assemblée nationale et militant antifasciste Raphaël Arnault.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-04 17:58:13
+TITRE: Andreas Malm, militant anticapitaliste et propalestinien, expulsé de France vers la Suède
+LIEN: https://www.lemonde.fr/politique/article/2026/12/04/andreas-malm-militant-anticapitaliste-et-pro-palestinien-expulse-de-france-vers-la-suede_6818289_823448.html
+CONTENU: L’universitaire, interpellé et placé en retenue pour vérification de ses droits au séjour jeudi 3 décembre à Paris, « est dans l’avion qui le ramène en Suède », a fait savoir, vendredi, le ministre de l’intérieur, Laurent Nuñez.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-04 16:39:06
+TITRE: Affaire du financement libyen : Nicolas Sarkozy clame son innocence, après sa condamnation en appel
+LIEN: https://www.lemonde.fr/societe/article/2026/12/04/affaire-du-financement-libyen-nicolas-sarkozy-clame-son-innoncence-apres-sa-condamnation-en-appel_6818275_3224.html
+CONTENU: « Je suis innocent et, jusqu’à mon dernier souffle, ce sera mon cri », a assuré l’ancien président, quatre jours après la confirmation de sa condamnation historique pour association de malfaiteurs.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-04 17:21:52
+TITRE: Michel Platini réclame près de 55 millions d’euros à la FIFA de Gianni Infantino
+LIEN: https://www.lemonde.fr/sport/article/2026/12/04/michel-platini-reclame-pres-de-55-millions-d-euros-a-la-fifa-de-gianni-infantino_6818281_3242.html
+CONTENU: Une audience de « mise en état » doit se tenir, mardi, à Marseille, a appris « Le Monde », à la suite de l’assignation de la FIFA par l’ancien capitaine de l’équipe de France. Il exige « réparation des préjudices » subis quand l’instance l’a suspendu, en 2015 et 2016.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-04 14:04:07
+TITRE: «Deux courants libéraux différents» : pourquoi David Lisnard n’est pas le «Javier Milei français»
+LIEN: https://www.lefigaro.fr/politique/deux-courants-liberaux-differents-pourquoi-david-lisnard-n-est-pas-le-javier-milei-francais-20261204
+CONTENU: DÉCRYPTAGE - Le maire de Cannes ne cache pas son admiration pour le président argentin, avec lequel il partage des convictions. Mais la matrice idéologique n’est pas la même.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-04 14:03:03
+TITRE: EN DIRECT - Attentat raciste à Trappes : une marche citoyenne en mémoire de Pengo Bossio Wangi s’élance à Paris, Jean-Luc Mélenchon est présent
+LIEN: https://www.lefigaro.fr/actualite-france/en-direct-attentat-raciste-de-trappes-plusieurs-victimes-demandent-le-retrait-du-rn-lors-de-l-hommage-national-20261204
+CONTENU: La France «vous doit de regarder en face ce qui a tué» Pengo Bossio Wangi, Français noir de 26 ans, et blessé sept autres personnes, dont plusieurs d’origine africaine ou maghrébine, à Trappes et La Verrière, a affirmé Sébastien Lecornu aux Invalides lors de la cérémonie d’hommage.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-04 12:10:22
+TITRE: Attentat raciste à Trappes : «Aimer la France oblige à regarder en face le racisme qui tue en France», déclare Sébastien Lecornu
+LIEN: https://www.lefigaro.fr/politique/attentat-raciste-a-trappes-aimer-la-france-oblige-a-regarder-en-face-le-racisme-qui-tue-en-france-declare-sebastien-lecornu-20261204
+CONTENU: Le chef du gouvernement a également défendu les valeurs de fraternité et de laïcité, avant de remettre à titre posthume à Pengo Bossio Wangi deux distinctions, dont la médaille de reconnaissance aux victimes du terrorisme.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-04 14:11:26
+TITRE: Attentat raciste à Trappes : «On n’invite pas les bourreaux» à l’hommage national, s’indigne Ali Rabeh
+LIEN: https://www.lefigaro.fr/politique/attentat-raciste-a-trappes-on-n-invite-pas-les-bourreaux-a-l-hommage-national-s-indigne-ali-rabeh-20261204
+CONTENU: Les victimes de l’attentat qui a fait un mort et sept blessés le 23 octobre à Trappes et La Verrière (Yvelines) «ont exprimé la volonté que le RN soit absent» de la cérémonie vendredi aux Invalides, a expliqué le maire de Trappes.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-04 13:44:16
+TITRE: Trappes : une équipe de franceinfo «violemment prise à partie» avant l’hommage national aux victimes de l’attentat
+LIEN: https://www.lefigaro.fr/actualite-france/trappes-une-equipe-de-franceinfo-violemment-prise-a-partie-avant-l-hommage-national-aux-victimes-de-l-attentat-20261204
+CONTENU: Insultés et menacés ce vendredi 4 décembre, les journalistes de franceinfo ont été contraints d’interrompre leur reportage, selon la société des journalistes de la chaîne, qui fait également état de dégradations de leur véhicule.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-04 14:15:10
+TITRE: «Comment reste-t-il député ?» : la droite réagit aux révélations du Figaro sur les messages de Raphaël Arnault envoyés après le lynchage de Quentin Deranque
+LIEN: https://www.lefigaro.fr/politique/comment-raphael-arnault-reste-t-il-depute-david-lisnard-reagit-aux-revelations-du-figaro-sur-les-messages-du-depute-lfi-envoyes-apres-le-lynchage-de-quentin-deranque-20261204
+CONTENU: Le 14 février 2026, le jeune militant identitaire Quentin Deranque décédait à Lyon après avoir été battu à mort par des antifascistes.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-04 09:34:14
+TITRE: Affaire Quentin Deranque : Raphaël Arnault (LFI) doit-il rester député ?
+LIEN: https://www.lefigaro.fr/politique/affaire-quentin-deranque-raphael-arnault-lfi-doit-il-rester-depute-20261204
+CONTENU: Article de référence : "Affaire Quentin Deranque : Raphaël Arnault (LFI) doit-il rester député ?"
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-04 09:00:00
+TITRE: Salut l'info !
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/salut-l-info/salut-l-info-2030412
+CONTENU: Article de référence : "Salut l'info !"
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-04 08:30:00
+TITRE: Le 9h30/midi du vendredi 04 décembre 2026
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/le-9h30-midi/le-9h30-midi-du-vendredi-04-decembre-2026-4291621
+CONTENU: Article de référence : "Le 9h30/midi du vendredi 04 décembre 2026"
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-04 08:06:00
+TITRE: Les informés du matin du vendredi 04 décembre 2026
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/les-informes-du-matin/les-informes-du-matin-du-vendredi-04-decembre-2026-9723459
+CONTENU: Les informés débattent de l'actualité autour de Benjamin Recouvreur et Renaud Dély.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-04 07:34:00
+TITRE: Hommage aux victimes de l'attentat raciste dans les Yvelines, polémique sur la présence du RN... Le "8h30 franceinfo" d'Ali Rabeh
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/8h30-franceinfo/8h30-franceinfo-du-vendredi-04-decembre-2026-9812008
+CONTENU: Ali Rabeh, maire Génération.s de Trappes est l'invité du "8h30 franceinfo" le 4 décembre 2026.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-04 07:00:00
+TITRE: Le journal de 8h00 du vendredi 04 décembre 2026
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/le-journal-de-8h00/le-journal-de-8h00-du-vendredi-04-decembre-2026-8682449
+CONTENU: Article de référence : "Le journal de 8h00 du vendredi 04 décembre 2026"
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-04 06:55:30
+TITRE: Les wrapped Spotify sont sortis et tout le monde cherche son "sosie audio"
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/l-oeil-de-julie/l-oeil-de-julie-du-vendredi-04-decembre-2026-3823050
+CONTENU: La plateforme Spotify a dévoilé à chaque utilisateur son "wrapped 2026". Chaque année, les récapitulatifs de l'année son très attendus, les auditeurs peuvent voir les artistes et les albums qu'ils ont le plus écoutés. Cette année, nouveauté : chaque utilisateur a un "sosie audio".
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-04 06:53:00
+TITRE: EDITO. Jean-Luc Mélenchon veut "tout conflictualiser" dans la société : jusqu'au repas de Noël ?
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/l-edito-politique/l-edito-politique-du-vendredi-04-decembre-2026-8070208
+CONTENU: La France insoumise incite ses jeunes électeurs à profiter des vacances de fin d'année pour convaincre leurs aînés, quitte à jouer le chantage affectif. Des propos de Mathilde Panot qui sont mal passés.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-04 06:50:30
+TITRE: Pourquoi il sera impossible de faire un virement bancaire entre Noël et Nouvel An
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/le-billet-eco/le-billet-eco-du-vendredi-04-decembre-2026-5042845
+CONTENU: Comme chaque année, les virements vont être suspendus pendant les fêtes de fin d’année pour des raisons techniques. Seuls les virements instantanés échappent à la règle.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-04 06:25:30
+TITRE: VRAI OU FAUX. Le coût des niches fiscales a-t-il doublé en 20 ans ?
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/le-vrai-ou-faux/le-vrai-ou-faux-du-vendredi-04-decembre-2026-3272750
+CONTENU: La députée socialiste Christine Pirès-Beaune a demandé au gouvernement de réduire le coût des niches fiscales, alors qu'aucun accord n'a encore été trouvé pour le budget de l'année 2027.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-04 06:23:00
+TITRE: La "slopaganda", cette nouvelle forme de propagande politique désignée mot de l'année 2026
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/le-monde-et-vous/le-monde-est-a-vos-du-vendredi-04-decembre-2026-7442860
+CONTENU: Désignée mot de l'année 2026 par le dictionnaire Oxford, la "slopaganda" désigne ces contenus de propagande générés par l'intelligence artificielle qui inondent les réseaux sociaux. Des États-Unis à la France, cette nouvelle arme politique cherche moins à tromper les internautes qu'à exploiter leurs émotions.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-04 13:24:19
+TITRE: DIRECT. Présidentielle 2027: Marine Le Pen veut rendre les fonctionnaires "plus efficaces" avec l'IA, Bruno Retailleau veut en supprimer 150.000
+LIEN: https://www.bfmtv.com/tech/intelligence-artificielle/direct-presidentielle-2027-edouard-philippe-marine-le-pen-gabriel-attal-raphael-glucksmann-et-bruno-retailleau-debattent-sur-l-ia_LN-202612040515.html
+CONTENU: Gabriel Attal, Raphaël Glucksmann, Marine Le Pen, Edouard Philippe et Bruno Retailleau sont réunis aujourd'hui, au Grand Palais, qui accueille le salon Adopt AI, pour débattre de l'intelligence artificielle. L'occasion de découvrir les positions de ces candidats à la Présidentielle 2027 sur cette innovation qui ébranle le monde.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-04 14:14:16
+TITRE: "Cela me brise le cœur": le réalisateur des films "Harry Potter" estime que les déclarations controversées de J.K. Rowling ont "terni" l'héritage de la saga
+LIEN: https://www.bfmtv.com/culture/cinema-series/cela-me-brise-le-c-ur-le-realisateur-des-films-harry-potter-estime-que-les-declarations-controversees-de-j-k-rowling-ont-terni-l-heritage-de-la-saga_AN-202612040565.html
+CONTENU: Le cinéaste Chris Columbus regrette "l'ère d'amour et d'inclusion" qui caractérisait la sortie des films "Harry Potter" dans les années 2000, et s'oppose aux prises de position ouvertement transphobes de J.K. Rowling.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-04 14:13:18
+TITRE: Raphaël Glucksmann, candidat PS-Place publique: "Il ne faut pas s'emparer de l'IA pour supprimer des postes de fonctionnaires, mais pour faire en sorte de recréer du lien entre les Français"
+LIEN: https://www.bfmtv.com/politique/elections/presidentielle/video-raphael-glucksmann-candidat-ps-place-publique-il-ne-faut-pas-s-emparer-de-l-ia-pour-supprimer-des-postes-de-fonctionnaires-mais-pour-faire-en-sorte-de-recreer-du-lien-entre-les-francais_VN-202612040566.html
+CONTENU: Gabriel Attal, Raphaël Glucksmann, Marine Le Pen, Édouard Philippe et Bruno Retailleau sont réunis ce vendredi, au Grand Palais, qui accueille le salon Adopt AI, pour débattre de l'intelligence artificielle. L'occasion de découvrir les positions de ces candidats à la présidentielle 2027 sur cette innovation qui ébranle le monde.
+
+
+"L'IA ne doit pas permettre de supprimer des postes de fonctionnaires, mais de créer du lien avec les Français, il faut réhumaniser la fonction publique", explique de son côté Raphaël Glucksmann, qui regrette que "les candidats utilisent l'IA pour pousser des obsessions qui datent d'avant l'IA".
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-04 14:08:49
+TITRE: Russie: pourquoi Moscou convoque les ambassadeurs français et britannique
+LIEN: https://www.bfmtv.com/international/asie/russie/video-russie-pourquoi-moscou-convoque-les-ambassadeurs-francais-et-britannique_VN-202612040562.html
+CONTENU: Tout part de ce faux document, rédigé en japonais, qui a été largement relayé sur les réseaux sociaux. Il est présenté comme la retranscription d’une conversation téléphonique entre Emmanuel Macron et l’actuel Premier ministre britannique Andy Burnham. Les deux dirigeants auraient évoqué la poursuite du conflit ukrainien jusqu’en 2029 ainsi que la perte de plusieurs territoires contrôlés par Moscou.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-04 14:08:16
+TITRE: INFO BFMTV. Un homme de 29 ans tué par balle à Marseille
+LIEN: https://www.bfmtv.com/marseille/info-bfmtv-un-homme-d-une-vingtaine-d-annees-tue-par-balle-a-marseille_AN-202612040559.html
+CONTENU: Les faits se sont produits en début d'après-midi ce vendredi 4 décembre au niveau du 5 boulevard de la Méditerranée dans le 15e arrondissement de Marseille.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-04 14:07:38
+TITRE: "All the Love Our Hearts Carry", première série Netflix pakistanaise, ravive les tensions avec l'Inde
+LIEN: https://www.bfmtv.com/culture/cinema-series/all-the-love-our-hearts-carry-premiere-serie-netflix-pakistanaise-ravive-les-tensions-avec-l-inde_AD-202612040557.html
+CONTENU: "All the Love Our Hearts Carry" ("Tout l'amour que portent nos coeurs") met en vedette Fawad Khan et Mahira Khan, deux acteurs pakistanais extrêmement populaires en Inde, où les liens culturels et linguistiques alimentent l'appétit pour les séries pakistanaises.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-04 14:07:37
+TITRE: La marche en hommage à Pengo Bossio Wangi, victime de l'attentat raciste de Trappes, s'élance depuis la place de la République
+LIEN: https://www.bfmtv.com/politique/video-la-marche-en-hommage-a-pengo-bossio-wangi-victime-de-l-attentat-raciste-de-trappes-s-elance-depuis-la-place-de-la-republique_VN-202612040560.html
+CONTENU: Une marche commence, entre les places de la République et de la Bastille, ce vendredi 4 décembre, à l'appel de la mère de Pengo Bossio Wangi et de deux de ses sœurs. 
+Plusieurs personnalités politiques sont présentes dont Jean-Luc Mélenchon, Ali Rabeh (maire de Trappes) ou encore Bally Bagayoko (maire de Saint-Denis).
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-04 14:06:34
+TITRE: Une personne meurt chaque semaine dans une voiture piégée par les eaux: pourquoi il ne faut surtout pas essayer d'ouvrir la porte
+LIEN: https://www.bfmtv.com/auto/une-personne-meurt-chaque-semaine-dans-une-voiture-piegee-par-les-eaux-pourquoi-il-ne-faut-surtout-pas-essayer-d-ouvrir-la-porte_AV-202612040556.html
+CONTENU: Les récentes inondations qui ont frappé Cogolin, dans le Var, rappellent le danger des montées des eaux pour les automobilistes. Rester bloqué à l'intérieur d'un véhicule emporté par les eaux provoque un décès chaque semaine, selon la Sécurité routière. Voici les réflexes indispensables à connaître.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-04 14:05:32
+TITRE: Les investisseurs attendaient plus de 80.000 créations nettes: 6.000 emplois ont finalement été détruits en novembre aux États-Unis mais le taux de chômage recule à 4%
+LIEN: https://www.bfmtv.com/economie/emploi/les-investisseurs-attendaient-plus-de-80-000-creations-nettes-6-000-emplois-ont-finalement-ete-detruits-en-novembre-aux-etats-unis-mais-le-taux-de-chomage-recule-a-4_AD-202612040554.html
+CONTENU: Les investisseurs attendaient plus de 80.000 créations nettes. Le taux de chômage atteint désormais 4% de la population active, un demi-point de moins qu'il y a un an.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-04 14:05:00
+TITRE: L'IA peut permettre de supprimer "150.000 fonctionnaires", affirme Bruno Retailleau, candidat LR à la présidentielle
+LIEN: https://www.bfmtv.com/politique/elections/presidentielle/video-l-ia-peut-permettre-de-supprimer-150-000-fonctionnaires-affirme-bruno-retailleau-candidat-lr-a-la-presidentielle_VN-202612040558.html
+CONTENU: L'IA peut permettre de supprimer "150.000 fonctionnaires", affirme Bruno Retailleau
+
+
+"Je l'ai constaté au ministère de l'Intérieur, nous sommes à l'âge numérique de la pierre", souligne de son côté Bruno Retailleau, qui dénonce des procédures trop longues pour des tâches pourtant basiques.
+
+
+"L'État doit faire sa révolution, sa transformation", affirme-t-il, "mais avec 6 millions d'agents publics, ça ne peut pas fonctionner, et l'IA sera le remède contre la bureaucratie."
+
+
+Il soutient qu'avec l'intelligence artificielle, il sera possible de supprimer jusqu'à 150.000 postes de fonctionnaires, tandis que 150.000 autres "reviendront sur le terrain" en les "libérant des tâches administratives".
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-04 08:52:07
+TITRE: Attentat raciste en France: suivez en direct la cérémonie d'hommage aux victimes
+LIEN: https://www.rfi.fr/fr/france/20261204-attentat-raciste-en-france-suivez-en-direct-la-c%C3%A9r%C3%A9monie-d-hommage-aux-victimes
+CONTENU: Six semaines après l'attentat raciste dans les Yvelines qui a coûté la vie à un jeune homme et blessé sept personnes, un hommage national est organisé ce vendredi 4 décembre dans la cour d'honneur des Invalides à Paris à partir de 10h heure française (9h TU). Cette cérémonie est marquée par la polémique autour de la présence du Rassemblement national, parti d'extrême droite, qui suscite la colère des victimes.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-04 08:33:28
+TITRE: Face à la flotte fantôme russe, une quarantaine de pays se réunissent à Paris
+LIEN: https://www.rfi.fr/fr/%C3%A9conomie/20261204-face-%C3%A0-la-flotte-fant%C3%B4me-russe-une-quarantaine-de-pays-se-r%C3%A9unissent-%C3%A0-paris
+CONTENU: Ce vendredi 4 décembre, Paris accueille une réunion ministérielle consacrée à la flotte fantôme russe et aux moyens de freiner ses activités. La rencontre est coprésidée par la France et le Royaume-Uni, dans un contexte où plusieurs pays cherchent à compliquer les opérations de ces navires.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-04 05:19:08
+TITRE: Guerre en Ukraine: la défense antiaérienne ukrainienne à l’épreuve des nouveaux drones russes
+LIEN: https://www.rfi.fr/fr/europe/20261204-guerre-en-ukraine-la-d%C3%A9fense-antia%C3%A9rienne-ukrainienne-%C3%A0-l-%C3%A9preuve-des-nouveaux-drones-russes
+CONTENU: Une nouvelle vague de frappes russes a fait cinq morts, dont quatre dans un centre commercial, jeudi 3 décembre, à Kiev. C'était la troisième journée consécutive d'attaques russes meurtrières en plein jour dans la capitale ukrainienne. La défense sol-air ukrainienne peine à trouver la parade.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-03 19:28:30
+TITRE: Moscou convoque les ambassadeurs français et britannique après une «fuite», un «faux grossier», selon Paris
+LIEN: https://www.rfi.fr/fr/europe/20261203-moscou-convoque-les-ambassadeurs-fran%C3%A7ais-et-britannique-apr%C3%A8s-une-fuite-un-faux-grossier-selon-paris
+CONTENU: La diplomatie russe a convoqué les ambassadeurs français et britannique après que Moscou a dénoncé le « contenu » d'une transcription d'échange entre le président français et le Premier ministre britannique. Mais pour Londres et Paris, il s’agit d’un « faux grossier », établi avec des captures d’écran douteuses.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-04 07:28:30
+TITRE: Le Pen et Meloni: le rapport à la Russie, «une ligne de fracture difficilement franchissable»
+LIEN: https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261204-le-pen-et-meloni-le-rapport-%C3%A0-la-russie-une-ligne-de-fracture-difficilement-franchissable
+CONTENU: Notre grande invitée est Marion Van Renterghem, grand reporter et autrice du livre « Femmes extrêmes », consacré à Marine Le Pen, Giorgia Meloni et Alice Weidel. Elle revient sur les parcours de ces trois figures de l'extrême droite européenne, leurs différences idéologiques, leurs rapports au nationalisme et au progressisme, mais aussi leurs positions sur la Russie et l'Ukraine et leurs conséquences pour l'avenir de l'Europe.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-04 06:55:43
+TITRE: Ambassade allemande endommagée à Kiev: Berlin sous pression pour durcir le ton face à Moscou
+LIEN: https://www.rfi.fr/fr/europe/20261204-ambassade-allemande-endommag%C3%A9e-%C3%A0-kiev-berlin-sous-pression-pour-durcir-le-ton-face-%C3%A0-moscou
+CONTENU: Une nouvelle salve de frappes russes jeudi 3 décembre sur la capitale ukrainienne a fait cinq morts, le troisième jour consécutif d'attaques russes sanglantes en plein jour à Kiev. Mercredi, l'ambassade allemande dans la capitale ukrainienne a été endommagée. Même si le caractère intentionnel de cette frappe n'est pas avéré, cela ne manque pas de susciter le débat en Allemagne. Les critiques contre Moscou ont été fermes, l'ambassadeur russe à Berlin a été convoqué jeudi au ministère des Affaires étrangères, mais faut-il aller plus loin ?
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-04 03:51:00
+TITRE: Un an après sa ratification, où en est l'accord de paix entre le Rwanda et la RDC?
+LIEN: https://www.rfi.fr/fr/afrique/20261204-un-an-apr%C3%A8s-sa-ratification-o%C3%B9-en-est-l-accord-de-paix-entre-le-rwanda-et-la-rdc
+CONTENU: Près de six mois après la signature d'un accord de paix entre Kinshasa et Kigali sous la médiation des États-Unis, les présidents rwandais et congolais, Paul Kagame et Félix Tshisekedi, ratifiaient officiellement le texte, le 4 décembre 2025. Un an après exactement, où en est sa mise en oeuvre ?
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-04 00:05:39
+TITRE: Éthiopie: une réforme constitutionnelle propulse Abiy Ahmed vers la présidence
+LIEN: https://www.rfi.fr/fr/afrique/20261204-%C3%A9thiopie-gr%C3%A2ce-%C3%A0-une-r%C3%A9forme-de-la-constitution-abiy-ahmed-cumulera-les-postes-de-premier-ministre-et-de-pr%C3%A9sident
+CONTENU: Le Premier ministre éthiopien Abiy Ahmed a fait voter, jeudi 3 décembre, par le Parlement une réforme constitutionnelle instaurant un régime présidentiel. Un amendement fuisionnant les fonctions de Premier ministre et de président. Un nouveau poste sur mesure qu'il briguera en avril.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-04 09:12:10
+TITRE: Migration: pourquoi la Chine séduit de plus en plus la jeunesse africaine
+LIEN: https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261204-migration-chine-attractivite-jeunesse-africaine
+CONTENU: La Chine est désormais presque aussi attractive que l'Europe occidentale pour les jeunes Africains qui envisagent de partir à l'étranger. C'est l'un des principaux enseignements de la dernière édition de l'African Youth Survey. Entre perspectives économiques, possibilités de formation et présence croissante de Pékin sur le continent, les destinations privilégiées par la jeunesse africaine évoluent. Un enjeu de taille pour les grandes puissances, qui cherchent à attirer les talents de demain.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-04 18:10:02
+TITRE: Rare polar bear triplets born in Danish zoo
+LIEN: https://phys.org/news/2026-12-rare-polar-triplets-born-danish.html
+CONTENU: Polar bear triplets have been born at a wildlife park in Denmark, the zoo said on Friday, calling it a "sensation" for the animals, which are under threat from climate change.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-04 18:00:06
+TITRE: AI literacy alone may not prepare UK workers for coming job market shifts
+LIEN: https://phys.org/news/2026-12-ai-literacy-uk-workers-job.html
+CONTENU: U.K. employers expect artificial intelligence (AI) to transform the job market, but new research suggests AI training alone will not be enough to prepare workers for the future.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-04 18:00:01
+TITRE: Chandra team uses machine learning to describe cosmic images faster
+LIEN: https://phys.org/news/2026-12-chandra-team-machine-cosmic-images.html
+CONTENU: Researchers at NASA's Chandra X-ray Center have demonstrated how machine learning can make vast archives of space data easier to describe, interpret and share—with humans guiding the process.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-04 17:40:08
+TITRE: Frost damage to leaves and flowers reshapes plant reproduction, with modest carry-over, researchers find
+LIEN: https://phys.org/news/2026-12-frost-reshapes-reproduction-modest.html
+CONTENU: Ongoing climate warming advances spring phenology, leaving plants more exposed to late spring frost (LSF). A sudden cold spell can damage newly emerged leaves or developing flowers and, in doing so, shift the timing of the reproductive events that follow. Two questions have remained open: Does frost damage to leaves and to flowers affect reproductive phenology differently, and do those effects carry over into the following year?
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-04 17:40:01
+TITRE: Scientists reveal how seagrasses act as 'bouncers' for microscopic communities
+LIEN: https://phys.org/news/2026-12-scientists-reveal-seagrasses-bouncers-microscopic.html
+CONTENU: Beneath the shallow waters of Singapore's Chek Jawa Wetlands, a microscopic workforce is helping seagrasses survive in a hostile environment. These marine plants grow in oxygen-poor mudflats containing hydrogen sulfide, a toxic chemical that can damage their roots. Yet seagrasses thrive in these challenging conditions, forming underwater meadows that support marine biodiversity and store carbon.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-04 17:30:01
+TITRE: Physicists observe the 'time reflection' of optical light for the first time in the lab
+LIEN: https://phys.org/news/2026-12-physicists-optical-lab.html
+CONTENU: Most people are familiar with reflections that occur at a surface, such as a mirror. But under very specific conditions, the reflection of a wave can also happen in time—without ever hitting a surface. Scientists have done this with some types of waves before, like sound waves and microwaves, but it's far more difficult with optical light. Now, a new study published in Science has reported that physicists have finally found a way to create this "time reflection" of optical light in the lab.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-04 17:20:08
+TITRE: Microplastics discovered in remote Himalayan lake
+LIEN: https://phys.org/news/2026-12-microplastics-remote-himalayan-lake.html
+CONTENU: Microplastics have been found in such remote regions as deep ocean trenches and polar ice. Now, a study published in iScience highlights the discovery of microplastics in Tilicho Lake—a secluded Himalayan glacial lake that sits at an elevation greater than the summit of the tallest peak in the Alps. The existence of pollution in one of Nepal's highest glacier-fed lakes has raised questions about the impacts of human activity, even in such isolated locations.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-04 17:20:04
+TITRE: Enzyme discovery points to a new way to pretreat hard-to-recycle plastic
+LIEN: https://phys.org/news/2026-12-enzyme-discovery-pretreat-hard-recycle.html
+CONTENU: Plastic pollution has emerged as one of the most pressing environmental challenges of our time. Polyethylene (PE) accounts for approximately 30% of global plastic production and is widely used because it is durable, lightweight and versatile. However, its chemically stable carbon–carbon backbone and hydrophobic nature make it highly resistant to microbial degradation, contributing to the accumulation of plastic waste in the environment. Therefore, finding a way to break down this material remains a challenge.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-04 17:13:56
+TITRE: Wallabies may be among the first animals humans carried across the sea 42,000 years ago
+LIEN: https://phys.org/news/2026-12-wallabies-animals-humans-sea-years.html
+CONTENU: An international research team led by The Australian National University (ANU) has uncovered evidence that humans deliberately transported live wallabies across more than 100 kilometers (62 miles) of open ocean around 42,000 years ago.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-04 17:00:06
+TITRE: Teens love to give one-word answers. Here's how to help them open up
+LIEN: https://phys.org/news/2026-12-teens-word.html
+CONTENU: Ask a teenager how their day was, and it's entirely possible you'll get one word back: "good."
+
+----------------------------------------
+CATEGORIE: ESSAIS
+SOURCE: Le Monde (Idées & Analyses)
+DATE: 2026-12-04 09:00:13
+TITRE: La « négrophobie », ce racisme hérité de l’esclavage et des colonisations
+LIEN: https://www.lemonde.fr/idees/article/2026/12/04/la-negrophobie-ce-racisme-herite-de-l-esclavage-et-des-colonisations_6818203_3232.html
+CONTENU: Après l’attentat de Trappes, le terme a refait surface dans le débat public. Utilisé par les militants anticolonialistes de l’entre-deux-guerres, il est régulièrement brandi pour dénoncer les préjugés raciaux qui persistent dans la société.
+
+----------------------------------------
+CATEGORIE: ESSAIS
+SOURCE: Le Monde (Idées & Analyses)
+DATE: 2026-12-04 07:00:25
+TITRE: Mobilisations sociales : « Monsieur le président, un Etat qui mutile ceux qui l’interpellent s’abîme lui-même »
+LIEN: https://www.lemonde.fr/idees/article/2026/12/04/mobilisations-sociales-monsieur-le-president-un-etat-qui-mutile-ceux-qui-l-interpellent-s-abime-lui-meme_6818194_3232.html
+CONTENU: Un collectif de victimes de grenades mutilantes s’adresse à Emmanuel Macron, dans une tribune au « Monde », afin de lui demander d’interdire l’usage de ces armes de guerre auxquelles la France est, en Europe, la seule à recourir lors des manifestations.
+
+----------------------------------------
+CATEGORIE: ESSAIS
+SOURCE: Le Monde (Idées & Analyses)
+DATE: 2026-12-04 07:00:10
+TITRE: Les difficultés d’organiser un sommet entre Kim Jong-un et Donald Trump, signe du nouveau statut acquis par la Corée du Nord
+LIEN: https://www.lemonde.fr/idees/article/2026/12/04/les-difficultes-d-organiser-un-sommet-entre-kim-jong-un-et-donald-trump-signe-du-nouveau-statut-acquis-par-la-coree-du-nord_6818192_3232.html
+CONTENU: Le leader nord-coréen a désormais le luxe de pouvoir s’interroger sur les pouvoirs réels du président américain, après avoir consolidé la place de la Corée du Nord comme détentrice de l’arme nucléaire et renforcé significativement ses coopérations avec la Chine et la Russie.
+
+----------------------------------------
+CATEGORIE: ESSAIS
+SOURCE: Le Monde (Idées & Analyses)
+DATE: 2026-12-04 05:30:03
+TITRE: Allemagne : « L’AfD expose un programme éducatif et culturel explicitement basé sur un discours nazi de 1933 »
+LIEN: https://www.lemonde.fr/idees/article/2026/12/04/allemagne-l-afd-expose-un-programme-educatif-et-culturel-explicitement-base-sur-un-discours-nazi-de-1933_6818189_3232.html
+CONTENU: Le philosophe Emmanuel Faye alerte, dans une tribune au « Monde », sur la politique culturelle que promeut, dans un nouveau livre, Hans-Thomas Tillschneider, tête pensante du parti d’extrême droite Alternative pour l’Allemagne, qui assimile la culture à l’affirmation de l’identité nationale.
+
+----------------------------------------
+CATEGORIE: ESSAIS
+SOURCE: Le Monde (Idées & Analyses)
+DATE: 2026-12-04 05:00:22
+TITRE: Jean Tirole et Karine Van der Straeten : « La réindustrialisation n’est pas un objectif en soi »
+LIEN: https://www.lemonde.fr/idees/article/2026/12/04/jean-tirole-et-karine-van-der-straeten-la-reindustrialisation-n-est-pas-un-objectif-en-soi_6818184_3232.html
+CONTENU: Pour préserver sa prospérité et sa souveraineté, l’Europe doit changer de méthode en matière de politique industrielle en donnant la priorité aux innovations de rupture et en soumettant les autres formes de soutien public à des règles de gouvernance plus exigeantes, plaident les deux économistes, dans une tribune au « Monde ».
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Le Blog du Modérateur
+DATE: 2026-12-04 08:05:08
+TITRE: Visibilité IA, confiance, coûts d’acquisition : comment préparer sa stratégie marketing pour 2027 ?
+LIEN: https://www.blogdumoderateur.com/visibilite-ia-confiance-couts-acquisition-comment-preparer-strategie-marketing-2027/
+CONTENU: Le 15 décembre, plus de 20 experts partageront leurs méthodes et leurs conseils lors de DÉCODE, une journée de webinars gratuits organisée par Positive, pour aider les équipes marketing à rester visibles, inspirer confiance et mieux mesurer leurs résultats en 2027.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Le Blog du Modérateur
+DATE: 2026-12-04 06:00:49
+TITRE: Benjamin Caller (OpenAI) dévoile la stratégie de l’entreprise en France : recrutements, partenaires et ROI
+LIEN: https://www.blogdumoderateur.com/benjamin-caller-openai-devoile-strategie-france/
+CONTENU: Le nouveau responsable du développement commercial d'OpenAI en France détaille ses priorités, ses recrutements et les usages déployés chez ses clients.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Siècle Digital
+DATE: 2026-12-04 15:31:55
+TITRE: Le Cyber Monday bat tous les records aux États-Unis et confirme le rôle grandissant de l’IA dans les achats en ligne
+LIEN: https://siecledigital.fr/2026/12/04/le-cyber-monday-bat-tous-les-records-aux-etats-unis-et-confirme-le-role-grandissant-de-lia-dans-les-achats-en-ligne/
+CONTENU: D’après une récente étude, le Cyber Monday a battu tous les records aux États-Unis. Des résultats qui montrent également le rôle de plus en plus important de l’IA dans les achats en ligne. Des ventes en ligne en augmentation pour le Cyber Monday Les consommateurs qui ont raté le coche du Black Friday ont pu […]
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Siècle Digital
+DATE: 2026-12-04 15:29:17
+TITRE: WordPress mise sur l’intelligence artificielle pour transformer la création de sites web
+LIEN: https://siecledigital.fr/2026/12/04/wordpress-mise-sur-lintelligence-artificielle-pour-transformer-la-creation-de-sites-web/
+CONTENU: Pour que l’IA puisse générer le design d’un site tout en utilisant WordPress, il est déjà possible de faire appel à des agents comme Claude Code. Mais Automattic vient de faire une annonce assez intéressante. La société dévoile l’acquisition de Miles, un outil de conception reposant sur l’intelligence artificielle. Cette dernière n’est pas près de […]
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Siècle Digital
+DATE: 2026-12-04 15:26:26
+TITRE: Bruxelles hausse le ton face à Meta et à la prolifération des arnaques sur ses réseaux sociaux
+LIEN: https://siecledigital.fr/2026/12/04/bruxelles-hausse-le-ton-face-a-meta-et-a-la-proliferation-des-arnaques-sur-ses-reseaux-sociaux/
+CONTENU: Sur Facebook et Instagram, les publicités frauduleuses se multiplient chaque jour, au grand désarroi des internautes. Il est clairement difficile de faire la différence entre une vraie publicité, une arnaque ou un contenu déguisé pour voler vos coordonnées bancaires. La Commission a mené une enquête et ses premières conclusions sont défavorables à Meta, qui laisse […]
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Siècle Digital
+DATE: 2026-12-04 15:16:38
+TITRE: Microsoft s’inspire de Google Docs pour éviter aux utilisateurs de Word, Excel et PowerPoint de perdre leurs fichiers
+LIEN: https://siecledigital.fr/2026/12/04/microsoft-sinspire-de-google-docs-pour-eviter-aux-utilisateurs-de-word-excel-et-powerpoint-de-perdre-leurs-fichiers/
+CONTENU: À l’instar de Google Docs, Microsoft s’apprête à lancer un tout nouveau système de sauvegarde automatique pour permettre aux utilisateurs de Word, Excel et PowerPoint de conserver leurs fichiers. Microsoft dévoile un nouveau système de sauvegarde Alors que Microsoft To Do disparaîtra en 2027 sans qu’aucune alternative ne soit prévue pour les utilisateurs, le groupe […]
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Siècle Digital
+DATE: 2026-12-04 12:21:43
+TITRE: Auto-école en ligne : le modèle phygital en réponse au tout-numérique ?
+LIEN: https://siecledigital.fr/2026/12/04/auto-ecole-en-ligne-le-modele-phygital-en-reponse-au-tout-numerique/
+CONTENU: Le permis de conduire représente un coût non négligeable qu’il est important de réduire, d’où l’intérêt de choisir le meilleur modèle. Si les plateformes 100 % numériques séduisent par leurs tarifs, environ 29 % moins chers en moyenne que les établissements traditionnels selon le comparateur PermiScan, un élève qui opte pour le tout-en-ligne se retrouve […]
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-04 12:39:58
+TITRE: Tesla FSD : la France change d’avis et soutiendra son déploiement au vote européen
+LIEN: https://www.numerama.com/vroom/2392281-tesla-fsd-la-france-change-davis-et-soutiendra-son-deploiement-au-vote-europeen.html
+CONTENU: La France votera en faveur du FSD, la conduite assistée de Tesla, lors du vote européen du 15 décembre 2026. Le ministre des Transports, Philippe Tabarot, l’a annoncé ce vendredi 4 décembre, après des essais sur route menés par ses services et des modifications apportées par Tesla à la demande de Paris.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-04 12:00:00
+TITRE: Warner : jeux vidéo, cinéma, l’entreprise pourrait licencier 50% de son effectif
+LIEN: https://www.numerama.com/pop-culture/2392175-warner-jeux-video-cinema-lentreprise-pourrait-licencier-50-de-son-effectif.html
+CONTENU: Deux mois seulement après le rachat pharaonique de Warner Bros. Discovery par Paramount Skydance pour 111 milliards de dollars (environ 99 milliards d'euros), Hollywood découvre l'ampleur des suppressions d'emplois qui se préparent. Selon le Los Angeles Times, ça risque de faire mal.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-04 11:45:00
+TITRE: Avengers Endgame : on sait enfin qui a harcelé « Fat Thor » dans Fortnite
+LIEN: https://www.numerama.com/pop-culture/2392125-avengers-endgame-on-sait-enfin-qui-a-harcele-fat-thor-dans-fortnite.html
+CONTENU: L'un des plus gros mystères du film Avengers: Endgame a enfin été résolu. Noobmaster69, le joueur de Fortnite qui insultait Korg et s'attirait les menaces de Thor, est en réalité… Shang-Chi ! Ou plutôt Simu Liu, son interprète.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-04 11:25:00
+TITRE: La NSA ne veut pas qu’OpenAI et Anthropic aillent trop loin sur l’IA et le chiffrement (en tout cas pas sans elle)
+LIEN: https://www.numerama.com/tech/2391891-la-nsa-freine-openai-et-anthropic-sur-le-chiffrement.html
+CONTENU: D'après le New York Times de ce jeudi 3 décembre 2026, la NSA a demandé ces dernières semaines à OpenAI et Anthropic de suspendre leurs recherches en cryptographie. Elle voudrait aussi que la suite de ces travaux revienne à une petite équipe en lien étroit avec elle.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-04 11:06:30
+TITRE: Les 5 vélos électriques reconditionnés du jour (un joli Velo de Ville à courroie à 1 899 € au lieu de 5 592 € dans le lot)
+LIEN: https://www.numerama.com/vroom/2392129-les-5-velos-electriques-reconditionnes-du-jour-un-joli-velo-de-ville-a-courroie-a-1-899-e-au-lieu-de-5-592-e-dans-le-lot.html
+CONTENU: [Les vélos du jour] Upway et Rebike ont mis en ligne de nouveaux vélos électriques haut de gamme. Comme d'hab, on a retenu 5 modèles 2025 et 2026 à moteur Bosch Performance Line CX, entre 1 899 et 2 449 €, dont un VTT tout-suspendu et deux vélos à courroie qui ne demandent presque aucun entretien.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-04 10:40:00
+TITRE: Qui seront les méchants du jeu vidéo Marvel’s Iron Man ?
+LIEN: https://www.numerama.com/pop-culture/2391843-qui-seront-les-mechants-du-jeu-video-marvels-iron-man.html
+CONTENU: Electronic Arts et le studio Motive ont enfin montré une première bande-annonce de Marvel's Iron Man. On y aperçoit quatre méchants distincts, dont Ultron et Madame Masque.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-04 10:31:33
+TITRE: Elon Musk promet un « hybride Airbnb-Uber » avec le Cybercab, mais son propre contrat dit le contraire
+LIEN: https://www.numerama.com/vroom/2391833-elon-musk-promet-un-hybride-airbnb-uber-avec-le-cybercab-mais-son-propre-contrat-dit-le-contraire.html
+CONTENU: Elon Musk a confirmé que Tesla vendra ses premiers Cybercab à des particuliers d'ici à la fin du mois de décembre 2026, à 29 990 dollars (environ 27 600 euros hors taxes) plus un abonnement obligatoire. En revanche, il n'a donné aucune date pour qu'ils puissent les louer comme taxis.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-04 10:23:23
+TITRE: Amazon fait perdre plus de 300 € au grand téléviseur Samsung Mini LED de 75 pouces sorti cette année
+LIEN: https://www.numerama.com/tech/2391975-amazon-fait-perdre-plus-de-300-e-au-grand-televiseur-samsung-mini-led-de-75-pouces-sorti-cette-annee.html
+CONTENU: [Deal du jour] À trois semaines de Noël, Amazon baisse le prix d'un des téléviseurs Mini LED de la gamme 2026 de Samsung. Le M70H en 75 pouces passe à 679,98 € au lieu de 999 €.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-04 10:11:09
+TITRE: Il vole une roue de rover à la Nasa pour la revendre 2000 $ sur Facebook, alors qu’elle en valait 40 000
+LIEN: https://www.numerama.com/sciences/2391913-il-vole-une-roue-de-rover-a-la-nasa-pour-la-revendre-2000-sur-facebook-alors-quelle-en-valait-40-000.html
+CONTENU: Un individu qui travaillait avec la Nasa sur le rover VIPER a été accusé d’avoir dérobé une de ses roues pour la revendre ensuite sur Facebook Marketplace. Dénoncé par un employé, il risque jusqu’à 10 ans de prison.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-04 09:52:57
+TITRE: « Je déteste perdre des paris » : Elon Musk accélère les livraisons du Cybercab pour raser la tête de Marques Brownlee
+LIEN: https://www.numerama.com/vroom/2391837-je-deteste-perdre-des-paris-elon-musk-accelere-les-livraisons-du-cybercab-pour-raser-la-tete-de-marques-brownlee.html
+CONTENU: À l'occasion de l'assemblée générale de Tesla, Elon Musk est revenu sur son célèbre pari avec le youtubeur Marques Brownlee. Le patron de Tesla a confirmé que les premiers Cybercab seraient vendus avant le 31 décembre, « en partie pour honorer un pari personnel ». MKBHD a promis qu'il se raserait la tête si Tesla tenait ses délais.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-04 14:30:49
+TITRE: À la TV ce soir : 3 films à regarder ce dimanche 6 décembre 2026
+LIEN: https://www.journaldugeek.com/2026/12/04/a-la-tv-ce-soir-3-films-a-regarder-ce-dimanche-6-decembre-2026/
+CONTENU: La soirée télé de ce dimanche mise sur les grands espaces et les architectures impossibles, avec deux mastodontes du cinéma spectaculaire et un classique qui mérite toujours le détour.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-04 14:00:18
+TITRE: Amazon vous donne gratuitement un des meilleurs jeux indés de cette année
+LIEN: https://www.journaldugeek.com/2026/12/04/amazon-vous-donne-gratuitement-un-des-meilleurs-jeux-indes-de-cette-annee/
+CONTENU: Si vous êtes abonnés Amazon Prime, alors la sélection de jeux vidéo du mois va vous faire plaisir.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-04 13:15:24
+TITRE: Poussé par l’IA, Meta annonce qu’il pourrait lancer son propre smartphone
+LIEN: https://www.journaldugeek.com/2026/12/04/pousse-par-lia-meta-annonce-quil-pourrait-lancer-son-propre-smartphone/
+CONTENU: Meta vient de lancer Muse Charm, un petit appareil connecté à son agent Muse, et envisage déjà de proposer d'autres appareils, comme des montres ou même un produit qui ressemblerait à un smartphone.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-04 12:02:37
+TITRE: GTA 6 – comment débloquer les casquettes de Mario &amp; Luigi ?
+LIEN: https://www.journaldugeek.com/2026/12/04/gta-6-comment-debloquer-les-casquettes-de-mario-luigi/
+CONTENU: Une très belle référence à Super Mario et Luigi de Nintendo est présente dans GTA 6 avec deux casquettes à débloquer !
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-04 11:32:13
+TITRE: Cette décision devrait mettre fin aux horribles bips des nouvelles voitures
+LIEN: https://www.journaldugeek.com/2026/12/04/cette-decision-devrait-mettre-fin-aux-horribles-bips-des-nouvelles-voitures/
+CONTENU: Si vous avez une voiture récente, vous voyez exactement de quoi on parle. Votre voiture vous crie dessus au moindre écart de trajectoire, un léger excès de vitesse et tout un truc pour lequel vous n’avez même plus idée de pourquoi ça bipe. Un organisme qu’on n’attendait pas forcément sur ce terrain vient mettre fin à ce calvaire.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-04 10:30:31
+TITRE: The Witcher 4 : un trailer inédit bientôt révélée, notez la date
+LIEN: https://www.journaldugeek.com/2026/12/04/the-witcher-4-trailer-inedit-revele-notez-date/
+CONTENU: Un nouveau trailer de The Witcher va être diffusé, deux ans après sa présentation lors des Game Awards 2024.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-04 10:06:36
+TITRE: Bitpanda offre jusqu’à 1 000 euros de cashback pour transférer ses cryptos, comment ça marche ?
+LIEN: https://www.journaldugeek.com/2026/12/04/bitpanda-offre-jusqua-1-000-euros-de-cashback-pour-transferer-ses-cryptos-comment-ca-marche/
+CONTENU: Jusqu'au 31 décembre, Bitpanda reverse 3 % de la valeur des cryptomonnaies transférées sur sa plateforme, avec un plafond fixé à 1 000 euros. Une offre réservée aux nouveaux utilisateurs, mais qui demande de suivre un ordre très précis pour en profiter.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-04 10:01:35
+TITRE: Free veut entraîner son IA avec vos informations : comment ne pas servir de cobaye ?
+LIEN: https://www.journaldugeek.com/2026/12/04/free-veut-entrainer-son-ia-avec-vos-informations-comment-ne-pas-servir-de-cobaye/
+CONTENU: Attention abonnés Free, vos données personnelles pourront bientôt être utilisées pour nourrir une intelligence artificielle.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-04 09:30:30
+TITRE: Star Wars 10 commence sa phase de casting et valide peut-être une énorme théorie !
+LIEN: https://www.journaldugeek.com/2026/12/04/star-wars-10-casting-enorme-indice-suite/
+CONTENU: LucasFilm va de l'avant avec sa nouvelle trilogie Star Wars réalisée par Jon Watts. Et la prochaine destination pourrait emmener les fans vers un souhait lointain, enfin réalisé.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-04 08:58:21
+TITRE: Test P’tite Planète : Animal Crossing peut commencer à s’inquiéter, c’est officiel
+LIEN: https://www.journaldugeek.com/test/test-ptite-planete-animal-crossing-peut-commencer-a-sinquieter-cest-officiel/
+CONTENU: On a testé P'tite Planète. Est-ce que sa proposition est suffisamment convaincante pour éclipser les autres rois du genre ?
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Silicon.fr
+DATE: 2026-12-04 11:30:39
+TITRE: Le coût caché des langues dans les déploiements internationaux d’IA
+LIEN: https://www.silicon.fr/data-ia-1372/le-cout-cache-des-langues-dans-les-deploiements-internationaux-dia-230876
+CONTENU: { Tribune Expert } - Dans un déploiement international, les écarts de coûts et de précision d'une langue à l'autre déterminent directement la rentabilité du projet.
+The post Le coût caché des langues dans les déploiements internationaux d’IA appeared first on Silicon.fr.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Silicon.fr
+DATE: 2026-12-04 10:26:43
+TITRE: F5 va racheter Zenity 700 millions $ pour sécuriser les agents IA
+LIEN: https://www.silicon.fr/business-1367/f5-va-racheter-zenity-700-millions-pour-securiser-les-agents-230872
+CONTENU: En rachetant Zenity, F5 étend aux agents IA sa protection, jusqu'ici centrée sur les utilisateurs et les modèles. L'enjeu : vérifier qu'un agent, même autorisé, agit conformément à sa mission.
+The post F5 va racheter Zenity 700 millions $ pour sécuriser les agents IA appeared first on Silicon.fr.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Silicon.fr
+DATE: 2026-12-04 09:54:25
+TITRE: L’IA en tête des budgets IT, mais 6 % en mesurent la valeur
+LIEN: https://www.silicon.fr/data-ia-1372/pwc-l-ia-en-tete-des-budgets-it-mais-6-en-mesurent-la-valeur-230866
+CONTENU: Les dirigeants technologiques sondés par PwC veulent faire de l'IA agentique leur priorité d'investissement IT. Très peu savent pourtant relier ces dépenses à la valeur qu'elles créent.
+The post L’IA en tête des budgets IT, mais 6 % en mesurent la valeur appeared first on Silicon.fr.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Silicon.fr
+DATE: 2026-12-04 09:45:52
+TITRE: Salesforce relève son objectif annuel après un trimestre à +13 %
+LIEN: https://www.silicon.fr/business-1367/salesforce-releve-son-objectif-annuel-apres-un-trimestre-230856
+CONTENU: Salesforce relève sa prévision de chiffre d'affaires annuel et met en avant l'adoption de ses produits d'IA. Le rachat d'Informatica apporte toutefois un peu plus de 3 points de croissance sur l'exercice.
+The post Salesforce relève son objectif annuel après un trimestre à +13 % appeared first on Silicon.fr.
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-04 15:29:37
+TITRE: Un géant chinois de l’armement dévoile ses robots humanoïdes de combat et ses « loups » mécaniques : la démonstration a de quoi inquiéter
+LIEN: https://www.futura-sciences.com/tech/actualites/guerre-futur-geant-chinois-armement-devoile-robots-humanoides-combat-loups-mecaniques-demonstration-inquieter-139909/#xtor%3DRSS-8
+CONTENU: « Ce n’est pas notre guerre, mais celle des robots. » C’est peut-être ce que l’on entendra d’ici quelques années, lorsque des robots humanoïdes soldats accompagnés d’une meute de drones et d’autres robots prendront des positions sur les champs de bataille du futur. Premier producteur de robots,...
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-04 15:00:00
+TITRE: Les sols tachés ou poussières incrustée ? Cet aspirateur laveur JONR passe sous les 105 € sur AliExpress
+LIEN: https://www.futura-sciences.com/conso/bons-plans/guides-entretien-sols-sols-taches-poussieres-incrustee-cet-aspirateur-laveur-jonr-passe-sous-105-aliexpress-12074/#xtor%3DRSS-8
+CONTENU: Le JONR C11 réunit aspiration et lavage dans un même appareil sans fil pour faciliter l'entretien régulier des sols durs. De quoi récupérer les miettes, éliminer les traces de pas et nettoyer les petites taches sans devoir sortir successivement l'aspirateur et la serpillière. Une offre...
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-04 14:30:05
+TITRE: Format réversible de 1,58 m, éclairage LED RGB et prises intégrées : ce bureau gaming d'angle chute à 139,90 € !
+LIEN: https://www.futura-sciences.com/conso/bons-plans/guides-gaming-format-reversible-158-m-eclairage-led-rgb-prises-integrees-ce-bureau-gaming-angle-chute-13990-12077/#xtor%3DRSS-8
+CONTENU: Aménager un poste de jeu ou de télétravail ergonomique, spacieux et parfaitement organisé sans dépenser une fortune devient enfin possible chez Vevor !
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-04 14:30:00
+TITRE: Boutique WooCommerce : IONOS Ultimate passe à 15,60 €/mois pendant six mois
+LIEN: https://www.futura-sciences.com/conso/bons-plans/guides-tech-boutique-woocommerce-ionos-ultimate-passe-1560-mois-pendant-six-mois-12070/#xtor%3DRSS-8
+CONTENU: À l'approche des fêtes, IONOS propose son hébergement Ultimate à 15,60 € TTC/mois pendant six mois. Une formule généreuse pour accompagner les projets de boutiques en ligne.
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-04 14:23:55
+TITRE: En 1980, des ouvriers forent au fond d’un lac de Louisiane : en quelques heures, le paysage est méconnaissable
+LIEN: https://www.futura-sciences.com/planete/actualites/terre-1980-ouvriers-forent-fond-lac-louisiane-quelques-heures-paysage-meconnaissable-139894/#xtor%3DRSS-8
+CONTENU: Et si un simple forage pétrolier pouvait faire disparaître un lac entier ? Le 20 novembre 1980, en Louisiane, une plateforme s'enfonce brusquement dans les eaux du lac Peigneur. En quelques heures, un gigantesque tourbillon engloutit bateaux, arbres et installations. Mais le plus incroyable se...
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-04 14:00:00
+TITRE: Deal du Jour : le Redmi 17 5G de Xiaomi passe sous les 180 € sur AliExpress
+LIEN: https://www.futura-sciences.com/conso/bons-plans/guides-smartphones-deal-jour-redmi-17-5g-xiaomi-passe-sous-180-aliexpress-12072/#xtor%3DRSS-8
+CONTENU: Le Xiaomi Redmi 17 5G mise sur des fonctions pratiques que l’on n’a pas toujours sur les smartphones abordables, pour accompagner les usages de tous les jours sans multiplier les compromis. Un smartphone équilibré et abordable que vous pouvez retrouver sous la barre des 180 € grâce à ce Deal du...
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-04 13:28:10
+TITRE: Près de deux personnes sur trois de moins de 50 ans portent ce virus : les indices d’un lien avec Alzheimer s’accumulent
+LIEN: https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-pres-deux-personnes-trois-moins-50-ans-portent-ce-virus-indices-lien-alzheimer-accumulent-139872/#xtor%3DRSS-8
+CONTENU: Vous avez déjà eu un bouton de fièvre ? Le virus qui en est le principal responsable intéresse depuis longtemps les chercheurs qui travaillent sur Alzheimer. Une nouvelle analyse a retrouvé un lien entre les deux. Que dit-elle vraiment du risque pour les personnes qui ont déjà eu de l’herpès...
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-04 13:00:00
+TITRE: Avec ses 2 900 coups par minute, ce marteau-piqueur VEVOR malmène aussi les prix
+LIEN: https://www.futura-sciences.com/conso/bons-plans/guides-maison-2-900-coups-minute-ce-marteau-piqueur-vevor-malmene-aussi-prix-12067/#xtor%3DRSS-8
+CONTENU: Les murs tremblent et les prix aussi ! VEVOR accorde une remise de 10 % sur son marteau de démolition électrique de 1 400 W, de quoi donner un sérieux coup d’accélérateur à vos travaux de rénovation sans malmener votre budget.
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-04 12:29:12
+TITRE: Dépression, anxiété : ces psychiatres veulent que l'activité physique soit prescrite comme un traitement
+LIEN: https://www.futura-sciences.com/sante/actualites/psychologie-depression-anxiete-ces-psychiatres-veulent-activite-physique-soit-prescrite-comme-traitement-139137/#xtor%3DRSS-8
+CONTENU: Et si votre prochaine ordonnance ne contenait ni comprimé ni sirop, mais quelques minutes de marche ou de jogging ? Loin d’être un simple conseil de bonne santé, l’activité physique pourrait agir comme un véritable traitement contre la dépression, l’anxiété et même certains troubles cognitifs....
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-04 11:35:02
+TITRE: Alerte maximale sur le chiffrement : comment l’IA a soudainement transformé une transition théorique en urgence absolue
+LIEN: https://www.futura-sciences.com/tech/actualites/cybersecurite-alerte-maximale-chiffrement-ia-soudainement-transforme-transition-theorique-urgence-absolue-139885/#xtor%3DRSS-8
+CONTENU: « Ne le sous-estimez pas », a tweeté le directeur général de Cloudflare à propos de la menace que les avancées en matière d’intelligence artificielle pourraient faire peser sur le chiffrement mondial. Les géants de la tech, ainsi que la NSA, appellent à accélérer la transition vers des...
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: NASA Breaking News
+DATE: 2026-12-04 17:19:39
+TITRE: Artemis III Crew Inspects Orion
+LIEN: https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/
+CONTENU: In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: NASA Breaking News
+DATE: 2026-12-04 15:22:27
+TITRE: NASA, Italy to Provide Update on Moon Base Plans
+LIEN: https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/
+CONTENU: NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all […]
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: NASA Breaking News
+DATE: 2026-12-04 15:01:22
+TITRE: NASA Volunteers Tracked Artemis II, Could Help Future Missions
+LIEN: https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/
+CONTENU: As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond […]
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-04 09:00:00
+TITRE: Rose-Marie Lagrave, sociologue, sur la philosophe Simone de Beauvoir
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/le-souffle-de-la-pensee/rose-marie-lagrave-sociologue-sur-la-philosophe-simone-de-beauvoir-5532010
+CONTENU: Rose-Marie Lagrave a grandement contribué à faire reconnaître les études féministes, notamment en fondant le master "Genre, politique et sexualité". Une maladie et les deuils de la vie l'ont amenée à travailler sur le vieillissement, et donc, à étudier Simone de Beauvoir, autrice de "La Vieillesse".
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-04 06:00:00
+TITRE: Le Cabinet des livres du château de Chantilly bientôt restauré grâce à un mécène anonyme
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/l-info-culturelle-reportages-enquetes-analyses/le-cabinet-des-livres-du-chateau-de-chantilly-bientot-restaure-grace-a-un-mecene-anonyme-2341669
+CONTENU: Le Château de Chantilly vient de recevoir d'un mécène un don de six millions d'euros. Grâce à ce particulier qui tient à rester anonyme, son cabinet des livres de la fin du XIXe siècle va pouvoir être complètement restauré. C'est l'une des plus belles bibliothèques au monde, jusqu'alors en danger.
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-04 08:00:01
+TITRE: Charlemagne et ses mythes, une histoire bien fleurie
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/charlemagne-et-ses-mythes-une-histoire-bien-fleurie-9822542
+CONTENU: De l’Europe aux territoires les plus inattendus de la planète, l’histoire de Charlemagne et de sa famille a traversé les siècles et les frontières, pour se transformer en épopée littéraire et construire un mythe. Alors qu’est-ce que ces légendes nous apprennent des époques qui les ont produites ?
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-04 07:55:00
+TITRE: Le regard culturel, chronique du vendredi 04 décembre 2026
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/le-regard-culturel/le-regard-culturel-chronique-du-vendredi-04-decembre-2026-5697519
+CONTENU: Article de référence : "Le regard culturel, chronique du vendredi 04 décembre 2026"
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-04 07:52:00
+TITRE: La chronique du Grand Continent, chronique du vendredi 04 décembre 2026
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/la-chronique-du-grand-continent/la-chronique-du-grand-continent-chronique-du-vendredi-04-decembre-2026-7108000
+CONTENU: Article de référence : "La chronique du Grand Continent, chronique du vendredi 04 décembre 2026"
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-04 07:15:00
+TITRE: Contre le racisme, l'union est-elle une illusion ?
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/le-billet-politique/contre-le-racisme-l-union-est-elle-une-illusion-1927710
+CONTENU: Après l'attentat raciste de Trappes, la Nation rend hommage aux victimes. Le RN veut participer à cette cérémonie, malgré l'opposition des familles.
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-04 07:00:00
+TITRE: Hommage aux victimes de l'attentat de Trappes : les familles dénoncent la présence du Rassemblement national
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/journal-de-8-h/journal-de-8h-du-vendredi-04-decembre-2026-6145288
+CONTENU: Un hommage national aux victimes de l'attentat raciste de Trappes et La Verrière sera rendu ce vendredi matin aux Invalides, à Paris. Le Rassemblement national a été convié, raison pour laquelle des blessés et des proches de victimes et leurs avocats ont décidé de boycotter l'évènement.
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-04 06:40:00
+TITRE: Histoire de l’art : quels nouveaux récits ?
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/l-invite-e-des-matins/histoire-de-l-art-quels-nouveaux-recits-1701868
+CONTENU: Le 1ᵉʳ décembre 1986, le Musée d’Orsay était inauguré en présence du président de la République, François Mitterrand. À l’occasion de ses 40 ans, il célèbre l’art dans sa diversité et défend une vision ouverte et plurielle de l’histoire de l’art, une discipline en plein renouvellement.
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-04 06:35:00
+TITRE: Guerre en Ukraine : la destruction des bâtiments fait craindre une crise sanitaire liée à l'amiante
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/la-revue-de-presse-internationale/la-revue-de-presse-internationale-emission-du-vendredi-04-decembre-2026-6341263
+CONTENU: Les bombardements répétés sur le territoire ukrainien par les forces russes font planer la menace invisible de l'amiante. Cette situation sanitaire critique expose durablement la population et les services de secours à des risques majeurs de cancers pulmonaires.
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-04 06:30:00
+TITRE: Voitures électriques : comment le chinois BYD entend conquérir le marché européen
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/voitures-electriques-comment-le-chinois-byd-entend-conquerir-le-marche-europeen-9953336
+CONTENU: Le géant chinois de l’automobile BYD négocie le rachat de l’usine Ineos de Hambach, en Moselle. Face au durcissement des règles commerciales à Bruxelles, le constructeur a choisi la France pour produire au plus près de ses clients. Une nouvelle étape dans sa stratégie de conquête du marché européen.
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: BeauxArts Magazine
+DATE: 2026-12-04 06:00:31
+TITRE: « Une sculpture brisée est parfois plus puissante qu’intacte » : à Florence, une expo sur la beauté des fragments
+LIEN: https://www.beauxarts.com/expos/une-sculpture-brisee-est-parfois-plus-puissante-quintacte-a-florence-une-expo-sur-la-beaute-des-fragments/
+CONTENU: Une œuvre perd-elle de sa force lorsqu’elle est endommagée ou volontairement inachevée ? Des vestiges …
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-04 05:00:00
 TITRE: La Banque de la défense prend forme sous le leadership canadien
 LIEN: https://www.ledevoir.com/economie/1030082/banque-defense-prend-forme-sous-leadership-canadien
 CONTENU: La future banque, dont le siège sera situé au Canada, devrait être opérationnelle à la fin de l’été 2027.
