@@ -1,5 +1,301 @@
 ----------------------------------------
 CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-17 05:00:00
+TITRE: Après eux, le déluge!
+LIEN: https://www.ledevoir.com/opinion/editoriaux/1033046/apres-eux-deluge
+CONTENU: Le choc des valeurs en environnement paraît de plus en plus patent entre le Québec et le ROC.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-17 18:17:08
+TITRE: Quatre suggestions culturelles pour la fin de semaine
+LIEN: https://www.ledevoir.com/culture/1033325/quatre-suggestions-culturelles-fin-semaine
+CONTENU: «Le Devoir» vous propose quelques sorties pour le week-end du 18 au 20 décembre.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-17 13:31:00
+TITRE: Les oppositions demandent que la ministre Anne Nguyen soit démise de ses fonctions
+LIEN: https://www.ledevoir.com/politique/quebec/1033202/plq-demande-anne-nguyen-soit-demise-fonctions-temps-enquete
+CONTENU: De nouvelles révélations sur son CV font douter le PLQ, le PCQ et QS de la véracité des explications données.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-17 05:00:00
+TITRE: À Québec, les ambitions vélo du maire sont encore loin du fil d’arrivée
+LIEN: https://www.ledevoir.com/actualites/transports-urbanisme/1033058/quebec-ambitions-velo-maire-sont-encore-loin-fil-arrivee
+CONTENU: L’administration Marchand a ajouté 27 km au réseau cyclable depuis son accession à la mairie en 2021.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-17 15:36:04
+TITRE: Québec invite des cadres de la fonction publique à prendre une retraite anticipée dès juin
+LIEN: https://www.ledevoir.com/politique/quebec/1033223/quebec-invite-cadres-fonction-publique-prendre-retraite-anticipee-juin
+CONTENU: Aucune cible n’est fixée pour cette première opération d’écrémage lancée par le Conseil du trésor.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-17 16:18:00
+TITRE: Andy Burnham propose d’en finir avec la Chambre des Lords
+LIEN: https://www.ledevoir.com/monde/europe/1033232/andy-burnham-propose-finir-chambre-lords
+CONTENU: Le premier ministre britannique veut la remplacer par une assemblée élue représentative des territoires.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-17 17:52:07
+TITRE: Les États-Unis évoquent un possible report de leurs tarifs du 1er janvier sur le Canada
+LIEN: https://www.ledevoir.com/economie/1033295/etats-unis-evoquent-possible-report-tarifs-1er-janvier-canada
+CONTENU: En plus d’interdictions d’import, Trump avait menacé de 50 % de surtaxe l’industrie automobile et une série de produits.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-17 23:20:06
+TITRE: How swimming bacteria occupy confined spaces
+LIEN: https://phys.org/news/2026-12-bacteria-occupy-confined-spaces.html
+CONTENU: Bacteria are ubiquitous in the environment, even occupying pores and channels barely wider than the cells themselves. Although crowding and frictional forces make these tight spaces hard to enter, some bacteria still find their way inside.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-17 23:20:01
+TITRE: Those three arrows don't always mean your Christmas packaging can be recycled
+LIEN: https://phys.org/news/2026-12-arrows-dont-christmas-packaging-recycled.html
+CONTENU: Once the Christmas presents have been unwrapped and the last of the festive food has been eaten, we're often left with a mountain of packaging to clean up.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-17 23:00:04
+TITRE: One of the world's rarest sharks rediscovered on YouTube after a 100‑year mystery
+LIEN: https://phys.org/news/2026-12-world-rarest-sharks-rediscovered-youtube.html
+CONTENU: Many—perhaps most—people can name a few shark species. Great white. Tiger. Whale shark. So who's heard of the smoothtooth blacktip shark? Not many—and there's a good reason for that. For around 100 years, this species (Carcharhinus leiodon) was known to science from just a single specimen, collected in southern Arabia (what is now eastern Yemen) in 1902. But in 2008, this species unexpectedly turned up in Kuwait, 2,500 km (1,550 miles) from where it was originally found.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-17 23:00:01
+TITRE: A black hole with a smooth center can still be unstable inside at its inner horizon
+LIEN: https://phys.org/news/2026-12-black-hole-smooth-center-unstable.html
+CONTENU: Can a black hole have a smooth center and still fall apart inside? In Einstein's general relativity, a black hole hides a singularity where curvature runs to infinity and the theory fails. Many quantum-gravity proposals replace that point with a smooth core, forming a regular black hole. In our paper published in Annals of Physics, my colleague Davide Batic and I tested a string-inspired example from center to horizons. Our answer is a warning: A smooth center passes the curvature and path tests, yet the interior stays unstable unless physics beyond the static geometry changes how radiation acts inside.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-17 22:40:06
+TITRE: Why Christmas tree worms wear crowns and spiders give gifts all year round
+LIEN: https://phys.org/news/2026-12-christmas-tree-worms-crowns-spiders.html
+CONTENU: Christmas is a visual delight, from decorated trees to sparkling lights. Surprisingly, echoes of these festive symbols can also be found throughout the animal kingdom—and some even resemble Christmas trees or glow like fairy lights.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-17 22:40:02
+TITRE: Soft-bodied zooplankton are prime players in carbon flux
+LIEN: https://phys.org/news/2026-12-soft-bodied-zooplankton-prime-players.html
+CONTENU: Scientists have been greatly underestimating how much carbon moves through zooplankton, new research published in Global Biogeochemical Cycles suggests.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-17 22:30:04
+TITRE: Danish LEGO enthusiast and mathematician completes 20-year quest to figure out how many ways 11 bricks can fit together
+LIEN: https://phys.org/news/2026-12-danish-lego-enthusiast-mathematician-year.html
+CONTENU: Although LEGO bricks may seem simple at first glance, they conceal major unanswered mathematical questions. One of those questions has occupied a mathematician at the University of Copenhagen for 20 years, and now he has a new answer.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-17 22:30:01
+TITRE: Christmas tree inclusive holiday symbol for local governments, researchers find
+LIEN: https://phys.org/news/2026-12-christmas-tree-inclusive-holiday-local.html
+CONTENU: The Christmas tree stands tall among the various icons of the holiday season. And for good reason—a majority of local government officials across Pennsylvania see the festive tree as just another mark of the end-of-year holidays rather than a religious symbol, according to a new study led by researchers at Penn State.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-17 22:20:03
+TITRE: Let that zinc in: How the moon may have lost its light elements without a giant impact
+LIEN: https://phys.org/news/2026-12-zinc-moon-lost-elements-giant.html
+CONTENU: At some point in its history, our moon appears to have lost something: its volatiles. These light elements—like nitrogen, sulfur or zinc—vaporize or evaporate easily. They're fickle, even somewhat dramatic. Give them the chance to escape, and they will flee into the vacuum of space.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-17 22:10:01
+TITRE: Q&amp;A: How 40 years of loop quantum gravity have shaped astronomy and physics
+LIEN: https://phys.org/news/2026-12-qa-years-loop-quantum-gravity.html
+CONTENU: For more than a century, two revolutionary theories have helped scientists understand not only the world but also the cosmos: Einstein's theory of general relativity—also known as Einstein's theory of gravity—and quantum mechanics. But because these theories have fundamentally different ways of describing physics, they cannot be used together as is. One field that arose to help bridge that gap is loop quantum gravity, sparked by a landmark paper by a Penn State professor that celebrates its 40th anniversary this year.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-17 17:40:00
+TITRE: Sony détaille les tests de torture de la PS5 en laboratoire : fumée de cigarette, poussière et décharges électriques dans les ports USB au programme
+LIEN: https://www.numerama.com/tech/2403651-sony-detaille-les-tests-de-torture-de-la-ps5-en-laboratoire-fumee-de-cigarette-poussiere-et-decharges-electriques-dans-les-ports-usb-au-programme.html
+CONTENU: Vous ne le savez peut-être pas, mais la PS5 a suivi un véritable stage commando avant d'arriver dans votre salon. Poussière, fumée de cigarette, chutes, décharges électriques : Sony a ouvert les portes de son centre de tests japonais pour tout montrer, ou presque.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-17 17:15:38
+TITRE: Ce soir à 20 h, le lot de 4 AirTag d’Apple tombe à un prix jamais vu : 69 € (il n’y en aura probablement pas pour tout le monde)
+LIEN: https://www.numerama.com/tech/2403893-ce-soir-a-20-h-le-lot-de-4-airtag-dapple-tombe-a-un-prix-jamais-vu-69-e-il-ny-en-aura-probablement-pas-pour-tout-le-monde.html
+CONTENU: [Deal du jour] Ce jeudi 17 décembre à 20 h, Joybuy fait passer le lot de quatre AirTag de deuxième génération à 69 €, contre 119 € chez Apple. Un prix jamais vu, mais le stock s'annonce très limité : mieux vaut être sur la page à l'heure pile.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-17 17:02:00
+TITRE: Bridgerton saison 5 : qui est le mystérieux inconnu qui accompagnera Lady Danbury ?
+LIEN: https://www.numerama.com/pop-culture/2403803-bridgerton-saison-5-qui-est-le-mysterieux-inconnu-qui-accompagnera-lady-danbury.html
+CONTENU: À l’approche du retour de La Chronique des Bridgerton sur Netflix en 2027, Adjoa Andoh (l’inoubliable Lady Danbury) a glissé un indice en interview. Son personnage ne reviendra pas seul à Mayfair, et une partie des fans pense déjà savoir qui l’accompagnera.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-17 19:02:50
+TITRE: Des signes de vie extraterrestre complètement trompeurs : certaines exoplanètes semblent « imiter » les conditions nécessaires à la vie
+LIEN: https://www.journaldugeek.com/2026/12/17/des-signes-de-vie-extraterrestre-completement-trompeurs-certaines-exoplanetes-semblent-imiter-les-conditions-necessaires-a-la-vie/
+CONTENU: L'un des indices les plus solides pour repérer une potentielle activité biologique dans l'atmosphère d'une exoplanète est d'y détecter à la fois de l'oxygène et du méthane. Dans certains cas, il est toutefois possible que la lumière de l'étoile les produise sur une planète stérile, au risque d'induire les astronomes en erreur.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-17 18:32:35
+TITRE: Cartes Pokémon : on vous dévoile en exclu trois cartes de l’extension Méga-Évolution Poings Fluides, les fans de Carapuce vont adorer
+LIEN: https://www.journaldugeek.com/2026/12/17/cartes-pokemon-on-vous-devoile-en-exclu-trois-cartes-de-lextension-mega-evolution-poings-fluides-les-fans-de-carapuce-vont-adorer/
+CONTENU: Les Méga-Évolution Z vont prendre toute la lumière en février. Nous, on a hérité d’une petite famille que vous connaissez très bien.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-17 18:00:36
+TITRE: Google lance Gemini Titanium, sa nouvelle IA spécialisée contre les cyberattaques : elle a déjà trouvé 140 failles sur Google Chrome
+LIEN: https://www.journaldugeek.com/2026/12/17/google-lance-gemini-titanium-sa-nouvelle-ia-specialisee-contre-les-cyberattaques-elle-a-deja-trouve-140-failles-sur-google-chrome/
+CONTENU: Google vient de lancer Gemini Titanium, une IA experte en cybersécurité qui a déjà trouvé 140 failles sur Google Chrome.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-17 17:33:26
+TITRE: Le mode Extrême de WoW Forever a une date, et il va être particulièrement tordu
+LIEN: https://www.journaldugeek.com/2026/12/17/le-mode-extreme-de-wow-forever-a-une-date-et-il-va-etre-particulierement-tordu/
+CONTENU: Blizzard prépare une nouvelle façon de parcourir Azeroth sur WoW Forever. On vous conseille de bien regarder où vous mettez les pieds.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-17 17:00:10
+TITRE: Test Professeur Layton et le Nouveau Monde à vapeur : retour sous haute tension pour le gentleman détective
+LIEN: https://www.journaldugeek.com/test/test-professeur-layton-et-le-nouveau-monde-a-vapeur-le-gentleman-est-de-retour/
+CONTENU: Une absence de 13 ans, une polémique sur l'IA et des règles de partage inquiétantes : le retour du professeur avait de quoi nous laisser perplexes. Que valent les nouvelles aventures d'Hershel Layton ?
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-17 16:33:27
+TITRE: Vous utilisez Linxo ? Les IBAN et soldes de 400 000 utilisateurs de l’appli du Crédit Agricole piratés
+LIEN: https://www.journaldugeek.com/2026/12/17/vous-utilisez-linxo-les-iban-et-soldes-de-400-000-utilisateurs-de-lappli-du-credit-agricole-pirates/
+CONTENU: L'application de gestion de budget Linxo, filiale du Crédit Agricole, a été victime d'un vol de données le 14 décembre 2026. Environ 400 000 utilisateurs sont "potentiellement concernés", et les données volées comprennent leurs IBAN, les soldes de leurs comptes et leurs transactions bancaires !
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-17 16:28:48
+TITRE: Deuxième jour de distribution pour l’Epic Games Store : quel est le jeu gratuit du jour, à récupérer avant vendredi 17h ?
+LIEN: https://www.journaldugeek.com/2026/12/17/deuxieme-jour-de-distribution-pour-lepic-games-store-quel-est-le-jeu-gratuit-du-jour-a-recuperer-avant-vendredi-17h/
+CONTENU: Le deuxième cadeau de Noël d’Epic est tombé et cette fois, il va falloir se dépêcher de le récupérer.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-17 16:02:02
+TITRE: Trump Media veut se lancer dans la fusion nucléaire : un mariage industriel complètement lunaire
+LIEN: https://www.journaldugeek.com/2026/12/17/trump-media-lancer-fusion-nucleaire-mariage-industriel-lunaire/
+CONTENU: Après avoir tenté de transformer Truth Social en coffre-fort à bitcoins, le petit empire médiatique de Donald Trump se tourne désormais vers la fusion nucléaire pour sauver son cours en Bourse. Une manœuvre désespérée qui sent le sapin, à défaut de sentir le plasma.
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-17 20:07:45
+TITRE: Deviner votre code PIN, lire sur vos lèvres… On a décortiqué les vidéos les plus bluffantes du nouveau ChatGPT 6.3 Astra
+LIEN: https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-deviner-votre-code-pin-lire-vos-levres-on-decortique-videos-plus-bluffantes-nouveau-chatgpt-63-astra-140312/#xtor%3DRSS-8
+CONTENU: Deviner votre code PIN, reconstituer des documents déchiquetés ou même prédire le résultat d’un dé : les démonstrations de GPT-6.3 Astra se multiplient sur les réseaux sociaux. Mais ces performances sont-elles bien réelles ? J'ai passé ces vidéos au crible pour démêler le vrai du faux.
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-17 19:03:27
+TITRE: « C’est comme un oursin, avec des pointes qui partent dans toutes les directions » : la Nasa a filmé pour la première fois en 3D le vent qui s'échappe du Soleil !
+LIEN: https://www.futura-sciences.com/sciences/actualites/soleil-cest-comme-oursin-pointes-partent-toutes-directions-nasa-filme-premiere-fois-3d-vent-echappe-soleil-140273/#xtor%3DRSS-8
+CONTENU: Le vent solaire est partout autour de nous, mais il reste presque impossible à observer directement. Grâce à une prouesse d'imagerie, les astronomes viennent pourtant de lui donner un relief et une apparence absolument saisissants. Et le résultat est loin de ressembler à ce que l'on pourrait...
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-17 17:00:00
+TITRE: Démence : un taux d'hémoglobine trop bas, mais aussi trop haut, associé à un risque accru chez 316 000 adultes
+LIEN: https://www.futura-sciences.com/sante/actualites/demence-demence-taux-hemoglobine-trop-bas-mais-aussi-trop-haut-associe-risque-accru-chez-316-000-adultes-k8p9-140212/#xtor%3DRSS-8
+CONTENU: Un taux d'hémoglobine trop bas ou trop élevé dans le sang pourrait signaler un risque accru de démence. C'est ce que révèle une étude coréenne portant sur plus de 316 000 adultes, suivis pendant 15 ans. Un simple bilan sanguin pourrait donc en dire long sur la santé du cerveau.
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-17 16:18:11
+TITRE: La Terre a été bombardée par une sorte de laser radio provenant peut-être d'une planète proche du Système solaire
+LIEN: https://www.futura-sciences.com/sciences/actualites/astronomie-terre-ete-bombardee-sorte-laser-radio-provenant-peut-etre-planete-proche-systeme-solaire-140251/#xtor%3DRSS-8
+CONTENU: Le réseau Lofar (Low Frequency Array) est un radiotélescope virtuel de la taille de l'Europe et dont un des éléments est le radiotélescope de Nançay, en France. Il a récemment capté une étonnante émission clairement produite par effet maser, l'équivalent en radio de l'effet laser, en provenance...
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-17 15:00:00
+TITRE: Ce vélo électrique simple et efficace signé HillMiles est prêt à vous accompagner sans vous ruiner
+LIEN: https://www.futura-sciences.com/conso/bons-plans/guides-velos-trottinettes-ce-velo-electrique-simple-efficace-signe-hillmiles-pret-vous-accompagner-vous-ruiner-12181/#xtor%3DRSS-8
+CONTENU: Le HillMiles MileCity 1 mise sur une formule simple et accessible pour alléger les trajets du quotidien tout en permettant de pratiquer une activité sportive. Avec son cadre pensé pour les trajets urbains, sa transmission à sept vitesses et son assistance électrique, il répond pleinement aux...
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: NASA Breaking News
+DATE: 2026-12-17 23:11:51
+TITRE: NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control
+LIEN: https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/
+CONTENU: During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost, […]
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: NASA Breaking News
+DATE: 2026-12-17 22:05:52
+TITRE: Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles
+LIEN: https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/
+CONTENU: Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been much more […]
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: BeauxArts Magazine
+DATE: 2026-12-17 16:00:14
+TITRE: Pendant les fêtes, la patinoire du Grand Palais met des étoiles plein les yeux
+LIEN: https://www.beauxarts.com/lifestyle/pendant-les-fetes-la-patinoire-du-grand-palais-met-des-etoiles-plein-les-yeux/
+CONTENU: Magie de Noël, la patinoire du Grand Palais est de retour ! À l’occasion des …
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: BeauxArts Magazine
+DATE: 2026-12-17 14:00:53
+TITRE: Après New York, Paris aura son observatoire SUMMIT, une expérience artistique immersive et permanente au sommet de la tour Triangle
+LIEN: https://www.beauxarts.com/grand-format/apres-new-york-paris-aura-son-observatoire-summit-une-experience-artistique-immersive-et-permanente-au-sommet-de-la-tour-triangle/
+CONTENU: Une nouvelle attraction se profile dans la capitale. À l’été 2027, Paris accueillera SUMMIT, une …
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
 SOURCE: Le Monde (Une)
 DATE: 2026-12-17 16:38:20
 TITRE: En Europe, en rehaussant les taux, la BCE prend le risque d’étouffer peu à peu l’économie : « On dirait Don Quichotte qui se bat contre les moulins à vent ! »
