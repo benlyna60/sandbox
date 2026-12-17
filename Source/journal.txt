@@ -1,6 +1,923 @@
 ----------------------------------------
 CATEGORIE: ACTUALITÉS
 SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-17 10:00:00
+TITRE: Les droits de scolarité à l’université augmenteront au maximum de 47$ par session l’an prochain
+LIEN: https://www.ledevoir.com/actualites/education/1033148/droits-scolarite-universite-augmenteront-maximum-47-session-an-prochain
+CONTENU: Après les services de garde, le gouvernement donne un coup de frein à une autre hausse de prix.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-17 05:00:00
+TITRE: «Hasta la vista», bitcoin!
+LIEN: https://www.ledevoir.com/opinion/chroniques/1033091/hasta-vista-bitcoin
+CONTENU: Vulnérabilisées par l’IA, les cryptomonnaies perdent leur principale raison d’être, et c’est bon débarras.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-17 05:00:00
+TITRE: La reconnaissance faciale dans les commerces, ou quand la fin justifie les moyens
+LIEN: https://www.ledevoir.com/economie/consommation/1033070/reconnaissance-faciale-commerces-ou-quand-fin-justifie-moyens
+CONTENU: Commerçants et fournisseurs doivent connaître leurs responsabilités légales en matière de vie privée.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-17 12:21:00
+TITRE: Un poème écrit par l’IA finaliste du Prix de la création Radio-Canada
+LIEN: https://www.ledevoir.com/lire/1033193/poeme-ecrit-ia-finaliste-prix-creation-radio-canada
+CONTENU: La «poète innue Gab Bacon-Volant», qui l’a signé, n’est qu’un personnage créé à dessein par l’auteur Francis Ouellette.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-17 05:00:00
+TITRE: Des épiceries québécoises bafouent la vie privée avec la reconnaissance faciale
+LIEN: https://www.ledevoir.com/economie/consommation/1033052/epiceries-quebecoises-bafouent-vie-privee-reconnaissance-faciale
+CONTENU: Pour lutter contre le vol à l’étalage, certains supermarchés recueillent illégalement des données biométriques.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-17 05:00:00
+TITRE: Le ministère de la Santé échoue à atteindre la majorité de ses cibles
+LIEN: https://www.ledevoir.com/politique/quebec/1033064/ministere-sante-echoue-atteindre-majorite-cibles
+CONTENU: Les délais d’attente en santé mentale et en chirurgie demeurent loin des cibles que le ministère s’est lui-même données.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-17 05:00:00
+TITRE: Jour 17 : «Cantate BuxWV 15: Alleluia», Accentus
+LIEN: https://www.ledevoir.com/culture/musique/1033133/jour-17-cantate-buxwv-15-alleluia-accentus
+CONTENU: Chaque jour jusqu’au 24 décembre, une chanson à déballer pour invoquer l’esprit de Noël.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-17 05:00:00
+TITRE: Laval, futur pôle théâtral?
+LIEN: https://www.ledevoir.com/culture/theatre/1033100/laval-futur-pole-theatral
+CONTENU: Le nouveau festival Radar propose une sélection diversifiée de spectacles d’artistes émergents.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-17 05:00:00
+TITRE: Trump bloque in extremis une loi pour la transparence dans l’affaire Epstein
+LIEN: https://www.ledevoir.com/monde/etats-unis/1033154/trump-met-veto-loi-transparence-affaire-epstein
+CONTENU: Le Congrès avait adopté presque à l’unanimité cette loi visant à forcer la publication de documents.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-17 05:00:00
+TITRE: Pourquoi Howard Lutnick, proche de Trump, est-il sur le gril ces jours-ci?
+LIEN: https://www.ledevoir.com/monde/etats-unis/1033094/pourquoi-howard-lutnick-est-il-gril-ces-jours-ci
+CONTENU: Le secrétaire américain au Commerce doit témoigner jeudi devant le Sénat pour son rôle dans l’affaire Nvidia.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-17 04:00:20
+TITRE: A la Martinique, le « bout du monde » tourne le dos à l’élection présidentielle : « Rien ne marche ici et vous voulez qu’on vote ? »
+LIEN: https://www.lemonde.fr/outre-mer/article/2026/12/17/en-martinique-le-bout-du-monde-tourne-le-dos-a-l-election-presidentielle-rien-ne-marche-ici-et-vous-voulez-qu-on-vote_6822492_1840826.html
+CONTENU: A Grand’Rivière, commune la plus isolée et la moins peuplée de l’île, la défaillance des services publics, le chômage et le dépeuplement nourrissent une forte abstention. A quelques mois du scrutin, les habitants ne croient plus aux promesses des candidats.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-17 11:05:17
+TITRE: EN DIRECT, hommage national à Ginette Kolinka, survivante de la Shoah : Emmanuel Macron appelle à « combattre en bloc » le « fléau » de l’antisémitisme
+LIEN: https://www.lemonde.fr/societe/live/2026/12/17/en-direct-hommage-national-a-ginette-kolinka-survivante-de-la-shoah-il-est-des-voix-et-des-visages-qui-traversent-le-temps-guident-dans-les-tempetes-dechirent-le-silence-le-temoignage-d-une-enseignante-aux-invalides_6822513_3224.html
+CONTENU: La survivante d’Auschwitz-Birkenau, devenue passeuse de mémoire des déportés, est morte le 9 décembre à l’âge de 101 ans. Si sa famille est aux Invalides, un des petits-fils de Ginette Kolinka a annoncé qu’il n’y assistera pas en raison de la présence du RN.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-17 10:09:57
+TITRE: EN DIRECT, guerre en Ukraine : Volodymyr Zelensky salue les avancées sur l’adhésion à l’UE et espère 45 milliards d’euros supplémentaires
+LIEN: https://www.lemonde.fr/international/live/2026/12/17/en-direct-guerre-en-ukraine-la-russie-accuse-les-pays-europeens-de-mener-une-guerre-hybride-contre-moscou_6821338_3210.html
+CONTENU: A l’issue de sa rencontre à Bruxelles, jeudi, avec le président du Conseil européen, Antonio Costa, et la présidente de la Commission européenne, Ursula von der Leyen, le président ukrainien s’est félicité de la décision d’ouvrir, d’ici à la fin de l’année, tous les groupes de chapitres de négociation d’adhésion.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-17 12:38:53
+TITRE: L’imprescriptibilité des crimes sexuels sur mineurs définitivement votée, une évolution majeure de la justice en France
+LIEN: https://www.lemonde.fr/societe/article/2026/12/17/le-parlement-adopte-definitivement-l-imprescriptibilite-des-crimes-sexuels-sur-des-mineurs_6822542_3224.html
+CONTENU: Actuellement, une victime de viol subi pendant l’enfance peut porter plainte jusqu’à ses 48 ans, le délai de prescription étant fixé à trente ans à compter de sa majorité.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-17 11:00:03
+TITRE: TikTok : la Commission européenne inflige une amende record de 1,91 milliard d’euros pour sa « conception addictive »
+LIEN: https://www.lemonde.fr/pixels/article/2026/12/17/la-commission-europeenne-inflige-a-tiktok-une-amende-record-de-1-91-milliard-d-euros_6822530_4408996.html
+CONTENU: Dans une sanction publiée jeudi, l’exécutif communautaire reproche au réseau social chinois sa « conception addictive » et l’impact néfaste de celle-ci sur « le bien-être physique et mental des utilisateurs, en particulier des mineurs et des adultes vulnérables ».
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-17 05:00:05
+TITRE: Parcoursup : tout ce qui change en 2027, avant son remplacement annoncé pour 2028
+LIEN: https://www.lemonde.fr/campus/article/2026/12/17/tout-ce-qui-change-sur-parcoursup-en-2027-refus-explique-epreuve-de-maths-ajoutee-au-dossier-nouveau-parcours-sante_6822502_4401467.html
+CONTENU: La plateforme d’orientation ouvre ce jeudi dans une version réformée. Les nouveautés portent essentiellement sur la transparence des critères et les informations transmises aux candidats. Le remplacement du dispositif est renvoyé à 2028.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-17 11:00:03
+TITRE: Autoroutes : le prix de la défiance entre l’Etat et les exploitants privés
+LIEN: https://www.lemonde.fr/idees/article/2026/12/17/autoroutes-le-prix-de-la-defiance-entre-l-etat-et-les-exploitants-prives_6822529_3232.html
+CONTENU: Les concessionnaires autoroutiers s’opposent à l’alourdissement de la fiscalité des infrastructures de longue distance envisagée par le gouvernement. Un contentieux qui pourrait compliquer les négociations futures avec ces sociétés, alors même que les principaux contrats de concession arriveront à échéance entre 2031 et 2036.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-17 11:23:57
+TITRE: Notre sélection de trois adresses parisiennes pour un réveillon festif et végétarien !
+LIEN: https://www.lemonde.fr/m-styles/article/2026/12/17/notre-selection-de-trois-adresses-parisiennes-pour-un-reveillon-festif-et-vegetarien_6822534_4497319.html
+CONTENU: Des menus à 10 ou 8 temps, du caviar d’algues bretonnes, de la betterave fumée… dans ces restaurants, les amateurs de cuisine végétale pourront aussi faire bombance.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-17 09:00:02
+TITRE: Logement à Lyon : Grégory Doucet veut augmenter au maximum la taxe sur les biens vacants pour répondre à la crise
+LIEN: https://www.lemonde.fr/societe/article/2026/12/17/a-lyon-le-maire-veut-augmenter-au-maximum-la-taxe-sur-les-logements-vacants_6822518_3224.html
+CONTENU: Le maire souhaite faire adopter jusqu’à 60 % de hausse au conseil municipal du jeudi 17 décembre. L’élu écologiste tente d’afficher son volontarisme malgré les dissensions avec la métropole dirigée par Les Républicains.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-17 11:30:03
+TITRE: EN DIRECT - Hommage à Ginette Kolinka : Emmanuel Macron dénonce ceux qui ont voulu «réduire les chambres à gaz» à «un point de détail de l’histoire»
+LIEN: https://www.lefigaro.fr/actualite-france/en-direct-hommage-national-ginette-kolinka-famille-rn-emmanuel-macron-ceremonie-invalides-20261217
+CONTENU: Emmanuel Macron préside jeudi une cérémonie nationale d’hommage à Ginette Kolinka, une des dernières rescapées des camps de la mort nazis décédée la semaine dernière, à laquelle participent des représentants du RN en dépit de la volonté de la famille.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-17 11:53:36
+TITRE: Hommage à Ginette Kolinka : Emmanuel Macron dénonce l'«offense insupportable» de Jean-Marie Le Pen sur «le point de détail»
+LIEN: https://www.lefigaro.fr/politique/hommage-a-ginette-kolinka-emmanuel-macron-denonce-l-offense-insupportable-de-jean-marie-le-pen-sur-le-point-de-detail-20261217
+CONTENU: Lors de la cérémonie organisée jeudi, le chef de l’État a également appelé à combattre l’antisémitisme «en bloc», sans distinction ni hiérarchisation, en allusion à la polémique sur la présence d’élus du Rassemblement national à la cérémonie d’hommage à Ginette Kolinka.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-17 07:00:00
+TITRE: «Longtemps j’ai voulu oublier, afin de recommencer à vivre» : Simone Polak, l’autre passeuse de mémoire de la Shoah
+LIEN: https://www.lefigaro.fr/culture/longtemps-j-ai-voulu-oublier-afin-de-recommencer-a-vivre-simone-polak-l-autre-passeuse-de-memoire-de-la-shoah-20261217
+CONTENU: PORTRAIT - Après la disparition de Ginette Kolinka, il ne reste plus que quatre rescapés du camp d’Auschwitz en France, dont elle. À 97 ans, cette Alsacienne témoigne inlassablement de l’horreur d’Auschwitz autant que du dur combat pour se reconstruire.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-17 06:45:00
+TITRE: Guillaume Tabard : «Ginette Kolinka mérite un hommage sans exclusives»
+LIEN: https://www.lefigaro.fr/politique/guillaume-tabard-ginette-kolinka-merite-un-hommage-sans-exclusives-20261217
+CONTENU: CONTRE-POINT - Pour un hommage national ou une panthéonisation, la personnalité honorée n’appartient plus aux siens seulement ; elle appartient à tout le monde, ou du moins à tous ceux qui veulent lui rendre hommage. Et faire le tri peut trahir des arrière-pensées moins nobles.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-17 11:41:30
+TITRE: Toulouse devient la troisième ville la plus peuplée de France, devant Lyon
+LIEN: https://www.lefigaro.fr/actualite-france/toulouse-depasse-lyon-et-devient-la-troisieme-ville-la-plus-peuplee-de-france-20261217
+CONTENU: Selon les dernières données de l’Insee, publiées jeudi, la Ville rose compte désormais près de 5 000 habitants de plus que Lyon. À l’échelle des agglomérations, la métropole lyonnaise conserve toutefois une nette avance.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-17 07:00:00
+TITRE: « Jamais je ne quitterai cette alliance avec le RN » : Éric Ciotti en mode « j’y suis, j’y reste » pour Marine Le Pen à la présidentielle
+LIEN: https://www.lefigaro.fr/elections/presidentielles/jamais-je-ne-quitterai-cette-alliance-avec-le-rn-eric-ciotti-en-mode-j-y-suis-j-y-reste-pour-marine-le-pen-a-la-presidentielle-20261217
+CONTENU: EXCLUSIF - Pressé par David Lisnard de « rompre » son alliance avec la candidate RN, le président de l’UDR jure fidélité à celle qui, à ses yeux, est la seule à incarner « un vrai changement ». Il nous annonce qu’en gage de loyauté, il lui apportera « une centaine de parrainages dans les jours qui viennent ».
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-17 10:32:02
+TITRE: EN DIRECT - Présidentielle 2027 : David Lisnard affirme vouloir «additionner pour gagner», du RN à la gauche, en passant par Sarah Knafo
+LIEN: https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-david-lisnard-sondage-marine-le-pen-cour-de-cassation-teddy-riner-20261217
+CONTENU: «Je ne gouvernerai pas avec le RN, pas plus que je ne suis allé au macronisme», assure David Lisnard, au coude à coude dans les sondages avec Jean-Luc Mélenchon pour la deuxième place derrière Marine Le Pen.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-17 08:30:00
+TITRE: Le 9h30/midi du jeudi 17 décembre 2026
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/le-9h30-midi/le-9h30-midi-du-jeudi-17-decembre-2026-5701717
+CONTENU: Article de référence : "Le 9h30/midi du jeudi 17 décembre 2026"
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-17 08:06:00
+TITRE: Les informés du matin du jeudi 17 décembre 2026
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/les-informes-du-matin/les-informes-du-matin-du-jeudi-17-decembre-2026-5269650
+CONTENU: Les informés débattent de l'actualité autour d'Agathe Lambret et Renaud Dély.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-17 07:34:00
+TITRE: Marine Le Pen et la justice, le RN à l'hommage à Ginette Kolinka, Jean-Luc Mélenchon et l'antisémitisme... Le "8h30 franceinfo" d'Éric Dupond-Moretti
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/8h30-franceinfo/8h30-franceinfo-du-jeudi-17-decembre-2026-2555689
+CONTENU: Éric Dupond-Moretti, ancien ministre de la Justice, est l'invité du "8h30 franceinfo" du 17 décembre 2026.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-17 07:00:00
+TITRE: Le journal de 8h00 du jeudi 17 décembre 2026
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/le-journal-de-8h00/le-journal-de-8h00-du-jeudi-17-decembre-2026-3618820
+CONTENU: Article de référence : "Le journal de 8h00 du jeudi 17 décembre 2026"
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-17 06:55:30
+TITRE: L'oeil de Constance du jeudi 17 décembre 2026
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/l-oeil-de-constance/l-oeil-de-constance-du-jeudi-17-decembre-2026-5784360
+CONTENU: Article de référence : "L'oeil de Constance du jeudi 17 décembre 2026"
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-17 06:53:00
+TITRE: EDITO. Quand les sénateurs jouent aux "révoltés du Bounty" sur le budget
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/l-edito-politique/l-edito-politique-du-jeudi-17-decembre-2026-4051587
+CONTENU: En plein débat budgétaire, Sébastien Lecornu a essuyé mercredi la fronde de la majorité sénatoriale de droite.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-17 06:50:30
+TITRE: Pour la première fois, le petit poucet Renault passe devant le géant Stellantis
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/le-billet-eco/le-billet-eco-du-jeudi-17-decembre-2026-9690036
+CONTENU: La valeur boursière de Renault est supérieure à celle de son concurrent Stellantis, une bascule pour les deux constructeurs automobiles français.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-17 06:25:30
+TITRE: VRAI OU FAUX. Arrêter ou soutenir l'Ukraine : qu'est-ce qui coûte le plus cher ?
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/le-vrai-ou-faux/le-vrai-ou-faux-du-jeudi-17-decembre-2026-8781115
+CONTENU: Plusieurs candidats à la présidentielle de 2027 veulent réduire ou interrompre le soutien financier et matériel à l'Ukraine. Mais l'expert en aéronautique Xavier Tytelman affirme que "c'est une erreur de calcul".
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-17 06:23:00
+TITRE: Le monde et vous du jeudi 17 décembre 2026
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/le-monde-et-vous/le-monde-et-vous-du-jeudi-17-decembre-2026-1451766
+CONTENU: Article de référence : "Le monde et vous du jeudi 17 décembre 2026"
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-17 06:00:00
+TITRE: Hommage à Ginette Kolinka : "Le RN n'a pas sa place", dénonce l'UEJF qui a collé des affiches sur le siège du parti
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/les-documents-franceinfo/hommage-a-ginette-kolinka-le-rn-n-a-pas-sa-place-denonce-l-uejf-qui-a-colle-des-affiches-sur-le-siege-du-parti-8840642
+CONTENU: L'Union des étudiants juifs de France (UEJF) a mené une action de collage dans la nuit de mercredi à jeudi au siège du Rassemblement national, pour dénoncer la présence du parti d'extrême droite à la cérémonie d'hommage national à Ginette Kolinka.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-17 13:24:18
+TITRE: 19 décembre : d'où viennent les appels à manifester?
+LIEN: https://www.bfmtv.com/societe/manifestations/video-19-decembre-d-ou-viennent-les-appels-a-manifester_VN-202612170511.html
+CONTENU: Plusieurs voix appellent à la mobilisation samedi 19 décembre dans la capitale, comme la coordination des gilets jaunes, des organisations de jeunesse ou Solidaires, une journée que le ministère de l'Intérieur juge "à haut risque". Lors d'une conférence de presse, Laurent Nuñez doit détailler le dispositif policier déployé en France.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-17 13:18:45
+TITRE: Voici toutes les mesures du budget 2027 qui auront un impact (surtout négatif) sur vos finances personnelles
+LIEN: https://rmc.bfmtv.com/conso/impots/voici-toutes-les-mesures-du-budget-2027-qui-auront-un-impact-surtout-negatif-sur-vos-finances-personnelles_AN-202612170508.html
+CONTENU: Le budget 2027 est sur le point d'être définitivement adopté après plusieurs mois de débats. Il a beaucoup évolué par rapport à la copie initiale présentée en octobre, mais contient tout de même de nombreuses mesures qui auront un impact direct sur vos finances personnelles. Voici les principales.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-17 13:17:47
+TITRE: Elle ne peut rien contre la flambée du pétrole mais elle peut freiner la consommation des Européens: la BCE relève ses taux pour la troisième fois cette année
+LIEN: https://www.bfmtv.com/economie/economie-social/union-europeenne/elle-ne-peut-rien-contre-la-flambee-du-petrole-mais-elle-peut-freiner-la-consommation-des-europeens-la-bce-releve-ses-taux-pour-la-troisieme-fois-cette-annee_AD-202612170507.html
+CONTENU: À 3,7% en novembre, l'inflation en zone euro est restée nettement supérieure à son objectif de 2%. L'institution a décidé en conséquence de procéder à un nouveau tour de vis monétaire.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-17 13:15:58
+TITRE: DIRECT. Manifestations du 19 décembre: le parcours République-Nation interdit par la préfecture de police de Paris, un rassemblement statique proposé
+LIEN: https://www.bfmtv.com/police-justice/direct-manifestations-du-19-decembre-le-parcours-republique-nation-interdit-par-la-prefecture-de-police-de-paris-un-rassemblement-statique-propose_LN-202612170506.html
+CONTENU: Plusieurs voix appellent à la mobilisation samedi 19 décembre dans la capitale, comme la coordination des gilets jaunes, des organisations de jeunesse ou Solidaires, une journée que le ministère de l'Intérieur juge "à haut risque". Lors d'une conférence de presse, Laurent Nuñez doit détailler le dispositif policier déployé en France.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-17 13:12:27
+TITRE: États-Unis: un bébé de quatre mois tué par un raton laveur dans une crèche à domicile
+LIEN: https://www.bfmtv.com/international/amerique-nord/etats-unis/video-etats-unis-un-bebe-de-quatre-mois-tue-par-un-raton-laveur-dans-une-creche-a-domicile_VN-202612170504.html
+CONTENU: Un nourrisson est mort ce lundi en Floride, victime d'une attaque de raton laveur alors qu'il était gardé chez une assistante maternelle. Celle-ci et son mari ont été inculpés pour "homicide involontaire aggravé sur un enfant".
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-17 13:07:18
+TITRE: Affaire des assistants d'eurodéputés du MoDem: François Bayrou de nouveau relaxé en appel
+LIEN: https://www.bfmtv.com/police-justice/video-affaire-des-assistants-d-eurodeputes-du-mo-dem-francois-bayrou-de-nouveau-relaxe-en-appel_VN-202612170503.html
+CONTENU: François Bayrou a été de nouveau relaxé en appel ce jeudi 17 décembre. La cour d'appel de Paris a rendu sa décision dans le dossier des assistants d'eurodéputés du Modem. L'ex-maire de Pau était présent dans la salle.
+Le parquet avait requis deux ans d'emprisonnement avec sursis contre l'ancien Premier ministre. Le leader centriste avait été relaxé en première instance.
+L’UDF, parti ancêtre du Modem, est en revanche reconnue coupable de détournement de fonds publics.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-17 13:06:18
+TITRE: Un PIB qui se contracte de 10,8% en 6 mois, une inflation à 80% et une monnaie en chute de 60%: la guerre avec les États-Unis plonge l'Iran dans le chaos économique
+LIEN: https://www.bfmtv.com/economie/un-pib-qui-se-contracte-de-10-8-en-6-mois-une-inflation-a-80-et-une-monnaie-en-chute-de-60-la-guerre-avec-les-etats-unis-plonge-l-iran-dans-le-chaos-economique_AV-202612170501.html
+CONTENU: Asphyxiée par le blocus naval américain qui a réduit à néant ses exportations maritimes de pétrole, l'économie iranienne s'est contractée de 10,8% en six mois. Pour les 88 millions d'Iraniens, la situation devient intenable entre une inflation supérieure à 80%, l'effondrement de la monnaie nationale et les pénuries d'énergie à l'approche de l'hiver.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-17 13:03:20
+TITRE: Après Donald Trump, Sebastian Stan devrait incarner Volodymyr Zelensky
+LIEN: https://www.bfmtv.com/culture/cinema-series/apres-donald-trump-sebastian-stan-devrait-incarner-volodymyr-zelensky_AV-202612170499.html
+CONTENU: L'acteur américano-roumain, à l'affiche de "Doomsday", devrait prendre les traits du président ukrainien dans un biopic réalisé par Craig Gillespie.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-17 13:02:45
+TITRE: Ils venaient pour un emploi de plombier, ils se retrouvent dans l'armée: comment un réseau russe a utilisé l'IA Claude pour tromper et enrôler des travailleurs précaires de pays d'Afrique
+LIEN: https://www.bfmtv.com/tech/intelligence-artificielle/ils-venaient-pour-un-emploi-de-plombier-ils-se-retrouvent-dans-l-armee-comment-un-reseau-russe-a-utilise-l-ia-claude-pour-tromper-et-enroler-des-travailleurs-precaires-de-pays-d-afrique_AV-202612170497.html
+CONTENU: Une prime de 15.000 dollars et un salaire de 2.500, c'est ce que proposait un réseau de recrutement boosté à l'IA pour s'engager dans l'armée russe, à des postes de "non-combattants". Anthropic révèle comment ce réseau trompeur utilisait son IA Claude pour faire signer des étrangers en situation précaire.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-17 13:00:46
+TITRE: "Cette décision a été serrée": contre toute attente, la Banque d'Angleterre maintient son taux directeur à 4%
+LIEN: https://www.bfmtv.com/economie/international/cette-decision-a-ete-serree-contre-toute-attente-la-banque-d-angleterre-maintient-son-taux-directeur-a-4_AN-202612170494.html
+CONTENU: L'institution britannique indique que "l'inflation pourrait monter à environ 4%" mi-2027, mais cela reste une prévision inférieure à celle de novembre. Le marché s'attendait dans sa large majorité à ce que l'institution poursuive son resserrement monétaire.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-17 04:59:38
+TITRE: Des centaines de Congolais exposés à une radioactivité trop élevée
+LIEN: https://www.rfi.fr/fr/afrique/20261217-des-centaines-de-congolais-expos%C3%A9s-%C3%A0-une-radioactivit%C3%A9-trop-%C3%A9lev%C3%A9e
+CONTENU: En RDC, plusieurs centaines de personnes vivant près de mines de cobalt des provinces du Haut-Katanga et du Lualaba sont exposées à de l’uranium, parfois bien au-delà des seuils autorisés pour le public, sans être informées des dangers. RFI et Lighthouse Reports ont eu accès à des documents confidentiels émanant de cabinets spécialisés en radioprotection.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-17 08:57:29
+TITRE: EN DIRECT - France: hommage national à Ginette Kolinka, survivante du camp nazi d'Auschwitz-Birkenau
+LIEN: https://www.rfi.fr/fr/france/20261217-en-direct-france-hommage-national-%C3%A0-ginette-kolinka-survivante-du-camp-nazi-d-auschwitz-birkenau
+CONTENU: En France, le président Emmanuel Macron préside, jeudi 17 décembre, une cérémonie nationale d'hommage à Ginette Kolinka, l'une des dernières rescapées des camps de la mort nazis, décédée le 9 décembre à l'âge de 101 ans. Déportée à Auschwitz-Birkenau à 19 ans parce que juive, elle avait consacré la fin de sa vie à transmettre la mémoire de la Shoah aux jeunes générations.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-17 03:47:25
+TITRE: Hommage national à Ginette Kolinka en France: un moment de recueillement obscurci par le RN
+LIEN: https://www.rfi.fr/fr/france/20261217-hommage-national-%C3%A0-ginette-kolinka-en-france-un-moment-de-recueillement-obscurci-par-le-rn
+CONTENU: Elle était l'une des dernières rescapées du camp d'extermination nazi d'Auschwitz-Birkenau. Ginette Kolinka, décédée le 9 décembre à 101 ans, va recevoir un hommage national de la France ce 17 décembre dans la matinée. Emmanuel Macron présidera une cérémonie aux Invalides pour saluer sa mémoire. La famille de la rescapée y assistera malgré la présence annoncée du Rassemblement national, à laquelle elle s'était opposée. Le parti a maintenu sa position malgré les nombreux appels à respecter le souhait des proches. Ginette Kolinka a pourtant plusieurs fois critiqué le RN. C'est d'ailleurs pour son engagement et son implication dans la transmission de la mémoire de la Shoah qu'elle est ainsi célébrée ce 17 décembre.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-17 06:10:42
+TITRE: États-Unis: Donald Trump met son veto à une loi pour la transparence dans l'affaire Epstein
+LIEN: https://www.rfi.fr/fr/am%C3%A9riques/20261217-%C3%A9tats-unis-donald-trump-met-son-veto-%C3%A0-une-loi-pour-la-transparence-dans-l-affaire-epstein
+CONTENU: Le président américain Donald Trump a posé son veto mercredi à une loi visant à contraindre le ministère américain de la Justice à plus de transparence dans l'affaire Epstein et à divulguer davantage de documents, une poignée de minutes avant minuit et l'heure butoir de promulgation.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-17 05:58:44
+TITRE: L'Indonésie se rêve en acteur de la paix dans le monde, le conflit en Papouasie occidentale l'accable
+LIEN: https://www.rfi.fr/fr/asie-pacifique/20261217-l-indon%C3%A9sie-se-r%C3%AAve-en-acteur-de-la-paix-dans-le-monde-le-conflit-en-papouasie-occidentale-l-accablea
+CONTENU: En Papouasie occidentale, des émeutes ont fait au moins 64 morts et ont entraîné le déplacement de plusieurs milliers de personnes début décembre. Dans cette région indonésienne, où les revendications indépendantistes s'opposent au contrôle militaire de Jakarta, les violences sont nombreuses, les droits humains bafoués, les populations civiles ciblées... Alors que l'Indonésie tente de se positionner comme une voix importante en faveur de la paix dans le monde, son inaction en faveur d'un apaisement dans le conflit en Papouasie occidentale et à l'ouverture d'un dialogue entache sa crédibilité.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-17 09:19:33
+TITRE: L'écologie a-t-elle déjà perdu la présidentielle française de 2027?
+LIEN: https://www.rfi.fr/fr/podcasts/questions-d-environnement/20261217-l-%C3%A9cologie-a-t-elle-d%C3%A9j%C3%A0-perdu-la-pr%C3%A9sidentielle-fran%C3%A7aise-de-2027
+CONTENU: Entre les coups de com' de David Lisnard, en guerre contre les normes environnementales, et le retrait de la candidature écologiste de Marine Tondelier, les questions de climat, de pollution et de biodiversité seront-elles débattues pendant la campagne électorale ?
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-17 05:33:20
+TITRE: «Je n’ai pas les mots»: en Ukraine, l'émotion des prisonniers de guerre de retour dans leur pays
+LIEN: https://www.rfi.fr/fr/europe/20261217-je-n-ai-pas-les-mots-en-ukraine-l-%C3%A9motion-des-prisonniers-de-guerre-de-retour-dans-leur-pays
+CONTENU: Le plus important échange de prisonniers de guerre entre l'Ukraine et la Russie depuis le début du conflit s'est poursuivi mercredi 16 décembre, sous l'égide des États-Unis. Après la libération de 500 prisonniers de chaque camp la veille, 502 militaires ukrainiens et autant de militaires russes ont pu retrouver leur pays.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-17 06:54:28
+TITRE: «À présent, nous sommes tous des passeurs de mémoire», affirme Mathis Kolinka, le petit-fils de Ginette Kolinka
+LIEN: https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261217-%C3%A0-pr%C3%A9sent-nous-sommes-tous-des-passeurs-de-m%C3%A9moire-affirme-le-petit-fils-de-ginette-kolinka
+CONTENU: Ce 17 décembre, la France rend un hommage national à Ginette Kolinka, rescapée d'Auschwitz-Birkenau morte le 9 décembre à 101 ans. Au-delà de la polémique sur la présence du Rassemblement national, refusée par la famille, son petit-fils Mathis Kolinka raconte sur RFI celle qui a témoigné sans relâche devant des générations d'élèves.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-17 03:46:51
+TITRE: ONU: avant son départ, Antonio Guterres se dit «profondément préoccupé» par l'état du monde
+LIEN: https://www.rfi.fr/fr/am%C3%A9riques/20261217-onu-avant-son-d%C3%A9part-antonio-guterres-se-dit-profond%C3%A9ment-pr%C3%A9occup%C3%A9-par-l-%C3%A9tat-du-monde
+CONTENU: Lors de sa dernière prise de parole publique programmée à l'ONU, mercredi 16 décembre, Antonio Guterres a affirmé quitter ses fonctions de secrétaire général « profondément préoccupé par l'état » du monde. Malgré les critiques répétées contre l'impuissance des Nations unies, le Portugais continue de croire que l'organisation demeure un lieu indispensable de coopération internationale.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-17 06:41:26
+TITRE: Présidentielle 2027: qui pour tourner la page Macron?
+LIEN: https://www.rfi.fr/fr/france/20261217-pr%C3%A9sidentielle-2027-qui-pour-tourner-la-page-macron
+CONTENU: Qui va succéder à Emmanuel Macron à l’Élysée ? Les candidats sont nombreux alors que la campagne est encore dans son tour de chauffe. Mais les sondages ont déjà désigné des favoris : Marine Le Pen et Jean-Luc Mélenchon, les représentants des « extrêmes », du Rassemblement national et de la France insoumise, avec un trublion de fin d’année David Lisnard, le candidat Nouvelle énergie, qui défend une politique de droite libérale très affirmée. L’élection présidentielle de 2027 sera-t-elle celle de la radicalité et de la rupture ou de stabilité et de l’apaisement ?
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-17 15:40:09
+TITRE: Rebuilt skull gives ancient Swiss sea predator Helveticosaurus a leopard seal profile
+LIEN: https://phys.org/news/2026-12-rebuilt-skull-ancient-swiss-sea.html
+CONTENU: More than 70 years ago, Bernhard Peyer, the University of Zurich's first professor of paleontology, described a fossil approximately 3 meters (10 feet) long discovered in 242-million-year-old lagoon deposits at the Monte San Giorgio World Heritage Site in Switzerland's southern canton of Ticino. The Triassic marine reptile was given the scientific name Helveticosaurus zollingeri. However, the poor preservation of the fossil has made it difficult to study its anatomy. The skull bones in particular are severely damaged, hindering efforts to reconstruct the skull's original shape.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-17 15:40:04
+TITRE: Why painful experiences can feel unfinished long after they end
+LIEN: https://phys.org/news/2026-12-painful-unfinished.html
+CONTENU: Many experiences in life reach an end and yet we don't feel a sense of closure. After a breakup, we might say, "It's over," but why does it not feel like it's over? When we experience trauma, the incident is over, but it can still feel very much part of our present.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-17 15:20:14
+TITRE: How declassified CIA images are helping save the world's biggest mangrove forest
+LIEN: https://phys.org/news/2026-12-declassified-cia-images-world-biggest.html
+CONTENU: University of the Sunshine Coast research is going to the ends of the earth to help stop the world's largest mangrove forest from shrinking. During the Cold War in the 1960s and '70s, a secret U.S. satellite regularly dropped photographic film canisters from space into the hands of the Central Intelligence Agency.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-17 15:20:04
+TITRE: Rare 1,000-year-old 'magic bowls' unearthed in Ramla in central Israel
+LIEN: https://phys.org/news/2026-12-rare-year-magic-bowls-unearthed.html
+CONTENU: Archaeologists have uncovered two rare, approximately 1,000-year-old ceramic "magic bowls" in Ramla, marking the first discovery of their kind in a scientific archaeological excavation in Israel. Dating to the Abbasid period (eighth through 10th centuries CE), the bowls feature Arabic inscriptions and symbols believed to protect households against evil forces, illness and misfortune. The discovery offers a rare glimpse into the beliefs and everyday lives of the inhabitants while shedding new light on the evolution of magical practices across the Middle East.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-17 15:10:04
+TITRE: What makes a blind date successful? What I learned from couples on a reality TV show
+LIEN: https://phys.org/news/2026-12-date-successful-couples-reality-tv.html
+CONTENU: Why do some blind dates lead to a second date, or even a long-term relationship, while others end with no plans to meet again?
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-17 15:10:02
+TITRE: India's 'forever chemicals' boom with few safeguards
+LIEN: https://phys.org/news/2026-12-india-chemicals-boom-safeguards.html
+CONTENU: Restrictions on toxic "forever chemicals" are growing in much of the world, but India's industry is expanding with virtually no oversight and causing conflict with communities afraid of contamination, an AFP investigation has found.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-17 15:00:01
+TITRE: Honeybee ejaculate helps fight deadly fungus
+LIEN: https://phys.org/news/2026-12-honeybee-ejaculate-deadly-fungus.html
+CONTENU: A combination of acids produced in honeybee ejaculate effectively protects the pollinators from a fungal parasite. UC Riverside researchers determined that supplementing these acids with ones found in lemon and rhubarb offers even more protection.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-17 14:56:50
+TITRE: Climate loss and damage fund approves 'historic' first payments
+LIEN: https://phys.org/news/2026-12-climate-loss-fund-historic-payments.html
+CONTENU: An international fund to help vulnerable countries cope with climate disasters announced Thursday that it had approved its first payments of nearly $84 million, a move hailed as symbolic but far short of need.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-17 14:40:05
+TITRE: Runoff from eight-day Boyle Heights warehouse fire drove a brief bacterial surge in LA River
+LIEN: https://phys.org/news/2026-12-runoff-day-boyle-heights-warehouse.html
+CONTENU: In mid-June, when a fire broke out in a Lineage refrigerated food-storage warehouse in the Boyle Heights neighborhood of Los Angeles, the smoke and rancid smell of rotting food were top of mind for many Angelenos. But over the course of the eight-day fire, citizen scientists took it upon themselves to collect samples of the runoff that was flowing from the disaster site through neighborhoods and into the nearby Los Angeles River.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-17 14:40:03
+TITRE: New research shows quantum contextuality on large scale
+LIEN: https://phys.org/news/2026-12-quantum-contextuality-large-scale.html
+CONTENU: Einstein once famously asked whether the moon is there when nobody looks, his way of insisting that physical properties ought to exist whether or not anyone measures them. For quantum systems, contextuality is the precise, experimentally testable statement that the answer can be no: You cannot assign fixed, preexisting values to everything you might measure.
+
+----------------------------------------
+CATEGORIE: ESSAIS
+SOURCE: Le Monde (Idées & Analyses)
+DATE: 2026-12-17 09:00:06
+TITRE: Comment Sheikh Hasina, ex-dirigeante honnie, menace de déstabiliser le Bangladesh
+LIEN: https://www.lemonde.fr/idees/article/2026/12/17/comment-sheikh-hasina-ex-dirigeante-honnie-menace-de-destabiliser-le-bangladesh_6822519_3232.html
+CONTENU: Reconnue coupable de crimes contre l’humanité et condamnée à mort pour avoir ordonné à ses forces de sécurité d’ouvrir le feu sur des manifestants, l’ancienne première ministre bangladaise avait été chassée du pouvoir en 2024. La simple annonce de son hypothétique retour d’Inde met son pays sous tension.
+
+----------------------------------------
+CATEGORIE: ESSAIS
+SOURCE: Le Monde (Idées & Analyses)
+DATE: 2026-12-17 08:00:11
+TITRE: « Malgré leurs spécificités, antisémitisme et haine antimusulmane partagent une même grammaire »
+LIEN: https://www.lemonde.fr/idees/article/2026/12/17/malgre-leurs-specificites-antisemitisme-et-haine-antimusulmane-partagent-une-meme-grammaire_6822514_3232.html
+CONTENU: Dans une tribune au « Monde », le grand rabbin Moché Lewin appelle à lutter conjointement contre les violences antisémites et antimusulmanes et propose à cette fin la création d’une commission européenne indépendante.
+
+----------------------------------------
+CATEGORIE: ESSAIS
+SOURCE: Le Monde (Idées & Analyses)
+DATE: 2026-12-17 06:58:19
+TITRE: « Le Travail de l’ombre, et l’ombre du travail » : dans les coulisses de la mécanique prud’homale
+LIEN: https://www.lemonde.fr/vie-au-travail/article/2026/12/17/le-travail-de-l-ombre-et-l-ombre-du-travail-dans-les-coulisses-de-la-mecanique-prud-homale_6822511_6768900.html
+CONTENU: Le juriste en droit du travail Florian Charlot raconte, dans son ouvrage, comment il a accompagné durant plusieurs années devant les prud’hommes, en qualité de défenseur syndical, des salariés en souffrance. Un récit engagé à travers lequel il appelle le monde syndical à investir davantage la question des conditions de travail.
+
+----------------------------------------
+CATEGORIE: ESSAIS
+SOURCE: Le Monde (Idées & Analyses)
+DATE: 2026-12-17 05:00:05
+TITRE: Présidentielle 2027 : « La Constitution de 1958 manque de remparts contre un virage autoritaire »
+LIEN: https://www.lemonde.fr/idees/article/2026/12/17/presidentielle-2027-la-constitution-de-1958-manque-de-remparts-contre-un-virage-autoritaire_6822500_3232.html
+CONTENU: En comparaison avec la Loi fondamentale allemande, le texte suprême français protégerait peu les libertés publiques en cas d’accession au pouvoir d’un dirigeant autoritaire, estime, dans une tribune au « Monde », le juriste Hugues Rabault.
+
+----------------------------------------
+CATEGORIE: ESSAIS
+SOURCE: Le Monde (Idées & Analyses)
+DATE: 2026-12-17 04:00:20
+TITRE: « L’Afrique, ce jeune continent qui borde le Vieux Continent, devrait être une priorité pour l’Europe »
+LIEN: https://www.lemonde.fr/idees/article/2026/12/17/l-afrique-ce-jeune-continent-qui-borde-le-vieux-continent-devrait-etre-une-priorite-pour-l-europe_6822494_3232.html
+CONTENU: L’Europe doit développer une stratégie à moyen et à long terme en Afrique et non plus être dans la défiance croissante sur le sujet de l’immigration, observe le chroniqueur Alain Frachon.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-17 10:35:08
+TITRE: macOS 27.3 : comment masquer l’indicateur qui reste affiché en permanence sur votre Mac.
+LIEN: https://www.numerama.com/tech/2403339-macos-27-3-comment-masquer-lindicateur-qui-reste-affiche-en-permanence-sur-votre-mac.html
+CONTENU: Depuis macOS 27.3, une icône s'affiche en permanence dans la barre des menus ou dans la Dynamic Island dès qu'une app peut contrôler votre Mac. Pensé pour surveiller les agents IA, cet indicateur s'allume aussi pour un simple utilitaire de souris ou d'écran. Apple ne permet pas de le masquer complètement, mais des développeurs ont trouvé la parade.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-17 10:28:28
+TITRE: Avengers Doomsday prouve à quel point Avengers Endgame Extended ne sert à rien
+LIEN: https://www.numerama.com/pop-culture/2403213-avengers-doomsday-prouve-a-quel-point-avengers-endgame-extended-ne-sert-a-rien.html
+CONTENU: Disney et Marvel Studios avaient ressorti une nouvelle version d'Avengers: Endgame au mois de septembre, avec quelques scènes supplémentaires pour préparer Avengers: Doomsday. À l'arrivée, c'était totalement inutile.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-17 10:16:18
+TITRE: Joybuy brade la nouvelle Switch 2 à batterie remplaçable et ajoute une caméra HORI, à une semaine de Noël
+LIEN: https://www.numerama.com/tech/2351269-joybuy-brade-la-nouvelle-switch-2-a-batterie-remplacable-et-ajoute-une-camera-hori-a-une-semaine-de-noel.html
+CONTENU: [Deal du jour] À une semaine de Noël, Joybuy vend la nouvelle Switch 2 à batterie remplaçable avec une caméra USB HORI pour 429,99 €. C'est 70 € de moins que le prix officiel de la console seule, à condition de commander assez tôt pour la voir arriver avant le 24 décembre.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-17 10:05:00
+TITRE: Pourquoi la Renault Twingo électrique n’a obtenu que 2 étoiles au nouveau crash test Euro NCAP ?
+LIEN: https://www.numerama.com/vroom/2403183-pourquoi-la-renault-twingo-electrique-na-obtenu-que-2-etoiles-au-nouveau-crash-test-euro-ncap.html
+CONTENU: Dans ses derniers crash-tests, Euro NCAP a attribué seulement 2 étoiles sur 5 à la nouvelle Renault Twingo électrique. Les 6 autres voitures testées dans la même série obtiennent toutes 5 étoiles, parfois grâce à un pack optionnel. Pourquoi une telle note pour la citadine française ?
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-17 10:00:00
+TITRE: Découvrez en exclusivité 2 cartes Pokémon de la prochaine extension Méga-Évolution Poings Fluides (ME07)
+LIEN: https://www.numerama.com/pop-culture/2402669-decouvrez-en-exclusivite-2-cartes-pokemon-de-la-prochaine-extension-poings-fluides-me07.html
+CONTENU: La prochaine extension de cartes Pokémon Méga-Évolution – Poings Fluides (ME07) arrive le 6 février 2027. Numerama vous en dévoile 2 cartes en exclusivité.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-17 09:47:15
+TITRE: Vol d’IBAN en France : 400 000 personnes « potentiellement concernées » par le piratage de Linxo, une application du Crédit Agricole
+LIEN: https://www.numerama.com/cyberguerre/2403243-vol-diban-en-france-400-000-personnes-potentiellement-concernees-par-le-piratage-de-linxo-une-application-du-credit-agricole.html
+CONTENU: Linxo, l'application de gestion de budget du Crédit Agricole, s'est fait dérober des IBAN, des soldes et des historiques de transactions d'utilisateurs. La banque a déposé plainte, mais ne dit pas comment les données ont été volées.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-17 09:35:00
+TITRE: WoW Forever : face aux critiques, Blizzard réduit la difficulté des raids
+LIEN: https://www.numerama.com/pop-culture/2403181-wow-forever-face-aux-critiques-blizzard-reduit-la-difficulte-des-raids.html
+CONTENU: Les premiers raids de WoW Forever donnent du fil à retordre aux joueuses et aux joueurs. Entre des boss particulièrement coriaces et des consommables qui coûtent une petite fortune, la communauté commence à perdre patience. Blizzard reconnaît avoir raté son équilibrage et prépare une nouvelle vague de nerfs.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-17 09:30:23
+TITRE: Avengers : Doomsday se fait démolir par la critique, mais les frères Russo refusent de changer Secret Wars
+LIEN: https://www.numerama.com/pop-culture/2403253-avengers-doomsday-se-fait-demolir-par-la-critique-mais-les-freres-russo-refusent-de-changer-secret-wars.html
+CONTENU: Alors qu’Avengers : Doomsday s’effondre dans les agrégateurs de critiques et s’impose comme l’épisode le moins bien noté de l’histoire de la saga, on aurait pu croire à une réunion de crise dans les bureaux de Marvel Studios. Il n’en est rien.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-17 09:22:17
+TITRE: Même en navigation privée, Google vous oblige désormais à vous connecter dès la quatrième page de résultats
+LIEN: https://www.numerama.com/tech/2403203-meme-en-navigation-privee-google-vous-oblige-desormais-a-vous-connecter-des-la-quatrieme-page-de-resultats.html
+CONTENU: Vous avez l’habitude d’effectuer vos recherches sur Google sans vous connecter à votre compte ? Sur ordinateur, le moteur de recherche limite désormais le nombre de résultats que vous pouvez consulter. Numerama a pu le vérifier en France, sur trois navigateurs différents.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-17 09:01:15
+TITRE: « C’est probablement la fin » : Anna’s Archive perd l’accès à ses serveurs et annonce sa fermeture… mais tout n’est peut-être pas perdu
+LIEN: https://www.numerama.com/cyberguerre/2403185-cest-probablement-la-fin-annas-archive-perd-lacces-a-ses-serveurs-et-annonce-sa-fermeture-mais-tout-nest-peut-etre-pas-perdu.html
+CONTENU: L'une des plus grandes bibliothèques clandestines du web a cessé de fonctionner le mercredi 16 décembre 2026. Les administrateurs d'Anna's Archive disent avoir perdu l'accès à leurs serveurs, sans que l'on sache qui est derrière cette coupure.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-17 09:00:17
+TITRE: Squadron 42 a une date de sortie officielle, fin de la blague ?
+LIEN: https://www.journaldugeek.com/2026/12/17/squadron-42-a-une-date-de-sortie-officielle-fin-de-la-blague/
+CONTENU: On pourrait en rire, mais Squadron 42 a enfin une date de sortie après plus d'une décennie de report. Et pourtant, on n'a pas envie de crier victoire trop vite.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-17 08:53:43
+TITRE: Revolut Pro : comment se lancer à son compte sans alourdir ses charges ?
+LIEN: https://www.journaldugeek.com/2026/12/17/revolut-pro-comment-se-lancer-a-son-compte-sans-alourdir-ses-charges/
+CONTENU: Facturer ses clients et encaisser ses ventes sans mélanger ses finances personnelles et professionnelles, le tout sans changer de banque ni payer de frais d'abonnement mensuels supplémentaires. Voilà ce que propose Revolut Pro aux indépendants éligibles. On vous explique comment ça marche.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-17 08:33:55
+TITRE: Ces métiers que l’intelligence artificielle pourrait faire disparaître d’ici 2030
+LIEN: https://www.journaldugeek.com/2026/12/17/ces-metiers-que-lintelligence-artificielle-pourrait-faire-disparaitre-dici-2030/
+CONTENU: Faire de longues études ne suffit plus à se protéger de l’automatisation. Alors que 834 millions d’emplois seraient exposés à l’intelligence artificielle, les métiers manuels pourraient paradoxalement être les mieux préservés.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-17 08:02:05
+TITRE: Meta a trouvé le moyen de vous remplacer par un deepfake sur WhatsApp
+LIEN: https://www.journaldugeek.com/2026/12/17/meta-a-trouve-le-moyen-de-vous-remplacer-par-un-deepfake-sur-whatsapp/
+CONTENU: Pas coiffé, pas rasé, toujours en pyjama à 15 heures du matin ? Aucun problème, l’« hologramme » de Meta présentera bien mieux durant un appel vidéo sur WhatsApp. Encore faut-il accepter de confier à Mark Zuckerberg le soin de créer une réplique photoréaliste de son visage.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-17 07:30:45
+TITRE: Android va aussi recevoir une grande mise à jour en matière de chiffrement
+LIEN: https://www.journaldugeek.com/2026/12/17/android-va-aussi-recevoir-une-grande-mise-a-jour-en-matiere-de-chiffrement/
+CONTENU: À l'instar de Google Chrome, Android va progressivement basculer les connexions vers du chiffrement post-quantique, suite aux récentes découvertes d'Anthropic et d'OpenAI. Pour rappel, ceux-ci ont identifié des faiblesses mathématiques au niveau de certains chiffrements qui sont actuellement utilisés pour sécuriser internet.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-17 07:02:35
+TITRE: Les robotaxis de Waymo conduisent toujours mieux que les humains
+LIEN: https://www.journaldugeek.com/2026/12/17/les-robotaxis-de-waymo-conduisent-toujours-mieux-que-les-humains/
+CONTENU: Les automobilistes en chair et en os ont du souci à se faire pour leur réputation. Les voitures autonomes de Waymo sont impliquées dans 95 % d’accidents graves en moins que les conducteurs humains, selon les dernières statistiques de la filiale d’Alphabet.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-17 06:28:16
+TITRE: Le premier clavier magnétique de 8BitDo s’inspire de la GameCube
+LIEN: https://www.journaldugeek.com/2026/12/17/le-premier-clavier-magnetique-de-8bitdo-sinspire-de-la-gamecube/
+CONTENU: Quand on pense à la GameCube, une couleur vient immédiatement en tête : l’indigo, un des deux coloris (avec le noir) proposés par Nintendo au lancement de sa console. Le constructeur japonais avait par la suite commercialisé une déclinaison argentée, baptisée Platinum, dont s’est inspiré 8BitDo pour son nouveau clavier.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-17 06:00:29
+TITRE: Tickets restaurant 2027 : supermarché, plafond, dimanche, fin du papier… voici ce qui change vraiment
+LIEN: https://www.journaldugeek.com/2026/12/17/tickets-restaurant-2027-supermarche-plafond-dimanche-fin-du-papier-voici-ce-qui-change-vraiment/
+CONTENU: Députés et sénateurs se sont mis d'accord in extremis. Les courses au supermarché restent possibles en 2027, mais la réforme prépare un double plafond et la fin du papier.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Silicon.fr
+DATE: 2026-12-17 10:13:55
+TITRE: Pourquoi les entreprises les plus résilientes seront celles capables d’agir sur des données vivantes
+LIEN: https://www.silicon.fr/data-ia-1372/pourquoi-les-entreprises-les-plus-resilientes-seront-celles-capables-dagir-sur-des-donnees-vivantes-231218
+CONTENU: { Tribune Expert } - Pour produire des recommandations pertinentes, les modèles doivent pouvoir accéder à des données à jour, gouvernées et contextualisées, quel que soit l'endroit où elles résident dans l'organisation.
+The post Pourquoi les entreprises les plus résilientes seront celles capables d’agir sur des données vivantes appeared first on Silicon.fr.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Silicon.fr
+DATE: 2026-12-17 09:58:35
+TITRE: AppLovin offre 1,5 milliard $ pour Criteo et vise l’Europe
+LIEN: https://www.silicon.fr/business-1367/applovin-offre-1-5-milliard-pour-criteo-et-vise-l-europe-231215
+CONTENU: AppLovin propose de racheter Criteo et ses quelque 17 000 annonceurs pour lancer sa publicité grand public dans l'Union européenne. Une offre ferme, mais encore suspendue à plusieurs conditions.
+The post AppLovin offre 1,5 milliard $ pour Criteo et vise l’Europe appeared first on Silicon.fr.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Silicon.fr
+DATE: 2026-12-17 09:41:41
+TITRE: Services IT : CGI veut racheter Aubay
+LIEN: https://www.silicon.fr/business-1367/services-it-cgi-propose-80-e-par-action-pour-racheter-aubay-231213
+CONTENU: Le canadien CGI prépare une offre publique d’achat sur l’ESN française Aubay. Les deux conseils d’administration ont approuvé le principe de l’opération
+The post Services IT : CGI veut racheter Aubay appeared first on Silicon.fr.
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-17 14:23:36
+TITRE: Le télescope James-Webb remet en question ce que nous pensions avoir découvert sur un monde potentiellement habitable à deux pas de la Terre
+LIEN: https://www.futura-sciences.com/sciences/actualites/encelade-telescope-james-webb-remet-question-ce-nous-pensions-avoir-decouvert-monde-potentiellement-habitable-deux-pas-terre-140209/#xtor%3DRSS-8
+CONTENU: Sous son épaisse écorce de glace, cette petite lune de Saturne abrite un océan qui pourrait réunir les conditions nécessaires à l’apparition de la vie. Depuis vingt ans, une particularité d’Encelade nourrit les espoirs des scientifiques. Mais de nouvelles observations du télescope spatial...
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-17 14:00:00
+TITRE: Allez où bon vous semble avec ce vélo électrique PURE UNICORN en promotion sur AliExpress
+LIEN: https://www.futura-sciences.com/conso/bons-plans/guides-velos-trottinettes-allez-bon-vous-semble-ce-velo-electrique-pure-unicorn-promotion-aliexpress-12179/#xtor%3DRSS-8
+CONTENU: Les trajets ne se ressemblent pas tous. Entre les rues urbaines, les routes vallonnées et les chemins moins réguliers, certains vélos électriques cherchent à offrir davantage de polyvalence qu'un simple modèle de ville. Le PURE UNICORN U2 mise notamment sur une motorisation généreuse et une...
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-17 13:25:59
+TITRE: Les plus belles photos de paysages de 2026 viennent d’être dévoilées et certaines semblent tout droit venues d’un autre monde
+LIEN: https://www.futura-sciences.com/planete/actualites/paysages-plus-belles-photos-paysages-2026-viennent-etre-devoilees-certaines-semblent-tout-droit-venues-autre-monde-140281/#xtor%3DRSS-8
+CONTENU: Et si les plus beaux paysages étaient ceux que nous n’avions pas encore vraiment pris le temps de contempler ? Les images récompensées par l’International Landscape Photographer of the Year 2026 nous invitent à changer de regard.
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-17 13:00:00
+TITRE: Moins d’efforts et moins de dépenses avec ce cric pneumatique VEVOR en promotion
+LIEN: https://www.futura-sciences.com/conso/bons-plans/guides-tech-moins-efforts-moins-depenses-ce-cric-pneumatique-vevor-promotion-12185/#xtor%3DRSS-8
+CONTENU: Les amateurs de mécanique peuvent lever le pied sur les dépenses sans négliger leur équipement ! VEVOR revoit à la baisse le prix de son cric pneumatique de 3 tonnes, un outil particulièrement pratique pour faciliter les travaux d’entretien automobile. Avec ses trois coussins d’air, sa hauteur...
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-17 12:33:39
+TITRE: En Afrique, des chauves-souris sont prélevées pour des collections scientifiques : des années plus tard, une IA y débusque 16 coronavirus différents
+LIEN: https://www.futura-sciences.com/sante/actualites/coronavirus-afrique-chauves-souris-sont-prelevees-collections-scientifiques-annees-plus-tard-ia-y-debusque-16-coronavirus-differents-140236/#xtor%3DRSS-8
+CONTENU: En passant au crible des milliers d’échantillons de chauves-souris grâce à l’intelligence artificielle, des chercheurs ont découvert 16 coronavirus, dont un proche du SARS-CoV-2, prélevé en Afrique plusieurs mois avant l’émergence du Covid-19. Une découverte qui pourrait bien changer la manière...
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-17 12:00:00
+TITRE: B&amp;YOU inclut Amazon Prime dans son forfait 170 Go à moins de 18 €
+LIEN: https://www.futura-sciences.com/conso/bons-plans/guides-telecoms-b-you-inclut-amazon-prime-son-forfait-170-go-moins-18-12175/#xtor%3DRSS-8
+CONTENU: Avec son forfait B&amp;YOU de 170 Go à 17,99 € par mois, Bouygues Telecom inclut Amazon Prime sans supplément. Une formule qui permet de regrouper connexion mobile et divertissement.
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-17 11:30:05
+TITRE: Préparer son bois de chauffage ou entretenir son terrain : cette tronçonneuse thermique de 62 cm³ mise sur un long guide de 50 cm
+LIEN: https://www.futura-sciences.com/conso/bons-plans/guides-jardin-preparer-son-bois-chauffage-entretenir-son-terrain-cette-tronconneuse-thermique-62-cm3-mise-long-guide-50-cm-12186/#xtor%3DRSS-8
+CONTENU: Lorsque l'on possède un grand jardin, un terrain boisé ou que l'on prépare ses réserves de bois de chauffage pour l'hiver, les modèles électriques sur batterie montrent rapidement leurs limites sur les troncs épais.
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-17 11:27:07
+TITRE: On le croirait creusé par une machine : ce trou photographié sur Mars en 2017 pourrait avoir une origine surprenante
+LIEN: https://www.futura-sciences.com/sciences/actualites/mars-on-croirait-creuse-machine-ce-trou-photographie-mars-2017-pourrait-avoir-origine-surprenante-140249/#xtor%3DRSS-8
+CONTENU: La géologie martienne ne fonctionne pas du tout comme sur Terre et certains phénomènes restent parfois inexpliqués. Cette fois, les scientifiques pensent avoir compris comment un trou parfaitement rond photographié il y a dix ans a pu se former. Et non, ce n’est pas à cause des extraterrestres.
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-17 11:00:00
+TITRE: Hallucinant ! Au Brésil, des cathédrales gigantesques se cachent sous terre… et leurs couleurs semblent irréelles
+LIEN: https://www.futura-sciences.com/planete/actualites/tresor-hallucinant-bresil-cathedrales-gigantesques-cachent-sous-terre-leurs-couleurs-semblent-irreelles-128466/#xtor%3DRSS-8
+CONTENU: Au cœur du Brésil, dans l'État de Goiás, la terre s'ouvre sur un monde insoupçonné. Derrière des entrées monumentales se déploient d'immenses galeries, des voûtes vertigineuses et d'étonnantes formations minérales sculptées au fil de millions d'années. Ici, l'eau a patiemment dissous la roche...
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-17 10:33:57
+TITRE: En 1913, ce bébé de 8 mois a voyagé par la poste jusqu'à chez sa grand-mère : 15 cents de timbres et une assurance de 50 dollars
+LIEN: https://www.futura-sciences.com/sciences/actualites/histoire-1913-ce-bebe-8-mois-voyage-poste-jusqua-chez-grand-mere-15-cents-timbres-assurance-50-dollars-139994-prf21-139994/#xtor%3DRSS-8
+CONTENU: Au début du XXᵉ siècle, une innovation postale bouleverse le quotidien de millions d'Américains. Mais certains usagers ne tardent pas à détourner ce nouveau service de sa fonction première, donnant naissance à une pratique aussi insolite qu'éphémère.
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-17 09:01:00
+TITRE: L’amitié pour révolutionner la politique !
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/l-amitie-pour-revolutionner-la-politique-1383797
+CONTENU: ...
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-17 09:01:00
+TITRE: Réinventer l'amitié 1/8 : Faire de l’amitié un mode de vie
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/avec-philosophie/faire-de-l-amitie-un-mode-de-vie-9788576
+CONTENU: Geoffroy de Lagasnerie, philosophe et sociologue, est l'auteur d'une "Éloge de l'amitié", qui permet de la penser comme un outil théorique pour critiquer l'organisation de nos vies par les normes.
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-17 08:55:00
+TITRE: Chanter pour échapper à la censure
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/le-fil-histoire/chanter-pour-echapper-a-la-censure-2516266
+CONTENU: Bien avant les parodies sur TikTok ou Insta, la chanson était un média social : c’était celui que la censure avait le plus de mal à faire taire. La chanson n’avait besoin ni d’écran ni de papier et c'était déjà un média viral.
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-17 08:00:00
+TITRE: Ordure ! Histoire de déchets : Déchets nucléaires, une histoire radioactive
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/le-cours-de-l-histoire/dechets-nucleaires-une-histoire-radioactive-2318400
+CONTENU: Dès les débuts de l’industrie nucléaire apparaît la question des déchets radioactifs. Comment assurer la sécurité des personnes et de l’environnement face à ces produits hautement toxiques et dangereux ? Entre 1950 et 2006, comment la gestion des déchets radioactifs a-t-elle évolué en France ?
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-17 07:55:00
+TITRE: "Dune" : le cinéma, le beau et la pub
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/le-regard-culturel/le-regard-culturel-chronique-du-jeudi-17-decembre-2026-1039910
+CONTENU: Alors que sort au cinéma le très attendu troisième volet de la trilogie de Denis Villeneuve, adaptée des romans de Frank Herbert, retour sur un argument courant de ses détracteurs : c'est beau, et c'est juste beau.
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-17 07:52:00
+TITRE: En Californie, les robots-taxis Waymo roulent à vide, histoire d'une innovation à marche forcée
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/un-monde-connecte/en-californie-les-robots-taxis-waymo-roulent-a-vide-histoire-d-une-innovation-a-marche-forcee-2716504
+CONTENU: Sur les 21 millions de kilomètres parcourus en septembre en Californie par les voitures-taxis Waymo, la moitié s'est faite sans passager ! Et si ces voitures à moitié vides mais pleines de caméras étaient surtout des mouchards sur roues ?
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-17 07:30:00
+TITRE: À Lyon, les six musées municipaux bientôt à un prix libre le mercredi
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/l-info-culturelle-reportages-enquetes-analyses/a-lyon-les-six-musees-municipaux-bientot-a-un-prix-libre-le-mercredi-9987948
+CONTENU: À partir du 17 mars 2027, un tarif dit libre ou conscient concernera les six musées de la ville de Lyon, dont celui des Beaux-Arts, le plus grand en dehors de Paris. Une expérimentation a priori votée demain, en conseil municipal, pour une expérimentation sur un an.
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-17 07:15:00
+TITRE: Autoroutes : l'État est-il coincé ?
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/le-billet-politique/autoroutes-l-etat-est-il-coince-3831341
+CONTENU: Le groupe Vinci a engagé un bras de fer avec le gouvernement. En cause, le tarif des péages. Explosif.
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-17 07:00:00
+TITRE: "C'était impressionnant" : des élèves encore marqués par le témoignage de la déportée Ginette Kolinka devant leur classe
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/journal-de-8-h/journal-de-8h-du-jeudi-17-decembre-2026-2751130
+CONTENU: Des lycéens de Colomiers, dans l'agglomération toulousaine, se souviennent du témoignage de Ginette Kolinka. Ancienne déportée, elle leur avait raconté  en novembre 2025 son vécu, la Shoah et l'horreur des camps nazis. Ginette Kolinka, morte à 101 ans, fait l'objet d'un hommage national ce jeudi.
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-17 07:00:00
+TITRE: À Moscou, la guerre s'expose
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/l-info-de-france-culture/a-moscou-la-guerre-s-expose-6457576
+CONTENU: Le "SVO",  la formule officielle pour signifier la guerre en Ukraine - ou "opération militaire spéciale" - commence à être visible dans l'espace public à Moscou, comme si la guerre était devenue une partie intégrante de la vie quotidienne.
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: BeauxArts Magazine
+DATE: 2026-12-17 12:00:21
+TITRE: 5 expos gratuites à voir dans les galeries parisiennes jusqu’à la nouvelle année
+LIEN: https://www.beauxarts.com/expos/5-expos-gratuites-a-voir-dans-les-galeries-parisiennes-jusqua-la-nouvelle-annee/
+CONTENU: De la mer vue par Stephan Vanfleteren aux maîtres anciens de la galerie De Jonckheere, …
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: BeauxArts Magazine
+DATE: 2026-12-17 09:00:58
+TITRE: Le merveilleux palais de l’Alhambra se raconte dans une exposition immersive à l’Institut du monde arabe
+LIEN: https://www.beauxarts.com/expos/le-merveilleux-palais-de-lalhambra-se-raconte-dans-une-exposition-immersive-a-linstitut-du-monde-arabe/
+CONTENU: Du poème à l’épure géométrique, l’Institut du monde arabe fait voyager à Paris le palais …
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
 DATE: 2026-12-16 17:49:00
 TITRE: La hausse de taxes de 6,5% approuvée
 LIEN: https://www.ledevoir.com/politique/montreal/1032971/vote-imminent-budget-montreal
