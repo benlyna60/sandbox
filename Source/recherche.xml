@@ -6,6 +6,14 @@
         <description>Exploration aleatoire multi-domaines en temps reel</description>
         
         <item>
+            <title><![CDATA[Veille automatique - cinema actualite films]]></title>
+            <link>https://duckduckgo.com</link>
+            <pubDate>Sun, 20 Dec 2026 01:16:38 GMT</pubDate>
+            <category>SECOURS</category>
+            <description><![CDATA[Génération automatique de veille pour cinema actualite films.]]></description>
+            <source>Système Local</source>
+        </item>
+        <item>
             <title><![CDATA[Veille automatique - intelligence artificielle derniere actualite]]></title>
             <link>https://duckduckgo.com</link>
             <pubDate>Sat, 12 Dec 2026 03:40:43 GMT</pubDate>
