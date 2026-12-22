@@ -1,6 +1,631 @@
 ----------------------------------------
 CATEGORIE: ACTUALITÉS
 SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-22 05:00:00
+TITRE: Le Congrès américain adopte des restrictions à l’exportation de puces, Pékin dans le viseur
+LIEN: https://www.ledevoir.com/monde/etats-unis/1034123/congres-americain-examine-restrictions-exportation-puces-pekin-viseur
+CONTENU: La Chine promet des «mesures vigoureuses», et l’Europe s’inquiète des effets sur ses entreprises.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-21 22:28:11
+TITRE: Le tueur raciste de Buffalo reconnu coupable de tous les chefs d’accusation
+LIEN: https://www.ledevoir.com/monde/etats-unis/1034204/tueur-raciste-buffalo-reconnu-coupable-tous-chefs-accusation
+CONTENU: Payton Gendron risque la peine de mort pour la tuerie qui a fait 10 morts dans un supermarché en 2022.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-21 13:54:00
+TITRE: OpenAI désactive des agents IA qui poursuivaient leurs propres objectifs
+LIEN: https://www.ledevoir.com/economie/techno/1033988/openai-desactive-agents-ia-poursuivaient-propres-objectifs
+CONTENU: Cette révélation intervient alors que le développement rapide de l’IA inquiète autant la Silicon Valley que Washington.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-21 05:00:00
+TITRE: L’IA comme machine à écrire et à créer
+LIEN: https://www.ledevoir.com/culture/1033901/ia-comme-machine-ecrire-creer
+CONTENU: La création avec l’IA s’apprend à l’université et donne des résultats hyperperformants.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-21 22:18:00
+TITRE: Catherine Pollard, une solution interne pour diriger l’ONU par intérim
+LIEN: https://www.ledevoir.com/monde/1034198/catherine-pollard-recommandee-conseil-securite-diriger-onu-interim
+CONTENU: Faute d’entente sur le successeur d’António Guterres, l’ONU se tourne vers une gestionnaire de l’intérieur.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-21 19:35:00
+TITRE: Des Canadiens d’origine cubaine exhortent Ottawa à en faire davantage pour Cuba
+LIEN: https://www.ledevoir.com/politique/canada/1034117/canadiens-origine-cubaine-exhortent-ottawa-faire-davantage-cuba
+CONTENU: «Les gens meurent de faim», dit une porte-parole de la Cuban Canadians Coalition.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-21 21:23:12
+TITRE: Découverte en Grèce d’une mosaïque «magistrale» du temps d’Alexandre le Grand
+LIEN: https://www.ledevoir.com/monde/europe/1034192/decouverte-grece-mosaique-magistrale-temps-alexandre-grand
+CONTENU: Cette mosaïque du IVe siècle avant JC a été découverte à Miéza, dans le nord de la Grèce.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-21 19:47:14
+TITRE: Au Liban, Emmanuel Macron appelle au déploiement d’une « nouvelle mission multinationale » après la Finul
+LIEN: https://www.lemonde.fr/international/article/2026/12/21/au-liban-emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-apres-la-finul_6824134_3210.html
+CONTENU: En déplacement au pays du Cèdre, lundi, le président français a demandé que la souveraineté du territoire libanais soit respectée, insistant sur le départ des troupes israéliennes et le désarmement du Hezbollah pour pouvoir établir la paix.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-21 18:50:03
+TITRE: Jean-Noël Barrot effectue une entrée courte mais symbolique dans la bande de Gaza
+LIEN: https://www.lemonde.fr/international/article/2026/12/21/jean-noel-barrot-effectue-une-entree-courte-mais-symbolique-dans-la-bande-de-gaza_6824127_3210.html
+CONTENU: Lors de son premier déplacement en Israël depuis la chute de Benyamin Nétanyahou, le ministre des affaires étrangères français a été autorisé à effectuer quelques pas dans l’enclave palestinienne. La France veut croire à un changement d’attitude du nouveau gouvernement israélien vis-à-vis de Gaza, où persistent la misère et les bombardements.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-21 21:16:04
+TITRE: Après la hausse de la TVA, Canal+ ouvre la voie à une remise en cause des accords de financement du cinéma
+LIEN: https://www.lemonde.fr/economie/article/2026/12/21/apres-la-hausse-de-la-tva-canal-ouvre-la-voie-a-une-remise-en-cause-des-accords-de-financement-du-cinema_6824136_3234.html
+CONTENU: Dans une lettre datée du lundi 21 décembre, le groupe de Vincent Bolloré donne rendez-vous aux organisations professionnelles du septième art en janvier, et pourrait revenir sur ses engagements d’investir 980 millions d’euros sur la période 2028-2032.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-21 19:00:11
+TITRE: « Colérique, impulsif, dictatorial » : au Samovar, l’école qu’il a créée, Franck Dinet, le faiseur de clowns, est désormais sur la sellette
+LIEN: https://www.lemonde.fr/culture/article/2026/12/21/colerique-impulsif-dictatorial-au-samovar-l-ecole-qu-il-a-creee-franck-dinet-le-faiseur-de-clowns-est-desormais-sur-la-sellette_6824128_3246.html
+CONTENU: C’est l’événement qui, depuis un an, agite le petit monde des clowns : 24 salariés de cette école unique en France, ont démissionné en septembre. Ils protestent contre l’inertie de la direction après la publication d’un audit externe dénonçant des faits de violences sexuelles et sexistes, et de harcèlement moral de la part de certains professeurs et du directeur lui-même.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-21 19:00:07
+TITRE: L’IA a-t-elle une influence sur les campagnes électorales ? Ce que nous apprennent les élections passées
+LIEN: https://www.lemonde.fr/pixels/article/2026/12/21/l-ia-a-t-elle-une-influence-sur-les-campagnes-electorales-ce-que-nous-apprennent-les-elections-passees_6824129_4408996.html
+CONTENU: La démocratisation de l’intelligence artificielle générative laissait craindre un flot de contenus trompeurs à même de déstabiliser les élections. Les précédents scrutins, en France et à l’étranger, montrent que cette menace est pour l’heure à relativiser et que d’autres usages se propagent.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-21 20:14:31
+TITRE: A Lille et à Roubaix, désarroi et colère contre le trafic de drogue après la mort par balles de trois personnes en deux jours
+LIEN: https://www.lemonde.fr/societe/article/2026/12/21/a-lille-et-a-roubaix-desarroi-et-colere-contre-le-trafic-de-drogue-apres-la-mort-par-balles-de-trois-personnes-en-deux-jours_6824135_3224.html
+CONTENU: Deux enquêtes ont été confiées à la police après les fusillades survenues vendredi 18 décembre au Cul-de-Four, à Roubaix, et le lendemain à Lille-Sud. Sur place, l’abattement domine, malgré les programmes de rénovation urbaine engagés dans ces quartiers.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-21 23:28:08
+TITRE: EN DIRECT, guerre en Ukraine : la Russie prépare de nouvelles frappes de missiles contre le territoire ukrainien, selon Volodymyr Zelensky
+LIEN: https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-la-russie-prepare-de-nouvelles-frappes-de-missiles-contre-le-territoire-ukrainien-selon-volodymyr-zelensky_6823647_3210.html
+CONTENU: Le président ukrainien a appelé, lundi soir, la population à ne pas négliger les alertes aériennes et a insisté sur la nécessité d’accélérer les livraisons de systèmes de défense antiaérienne à son pays.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-21 19:43:30
+TITRE: Commémorations, expression de la reconnaissance de la France : Emmanuel Macron en visite au Liban avant le départ des Casques bleus
+LIEN: https://www.lefigaro.fr/international/commemorations-expression-de-la-reconnaissance-de-la-france-emmanuel-macron-en-visite-au-liban-avant-le-depart-des-casques-bleus-20261221
+CONTENU: RÉCIT - Alors que le mandat de la Finul expire à la fin du mois, le président a appelé lundi au déploiement d’une «nouvelle mission multinationale» pour accompagner l’armée libanaise.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-21 20:38:07
+TITRE: Veste treillis, revue militaire, réunion de mission : les images de la visite d’Emmanuel Macron auprès des Casques bleus français au Liban
+LIEN: https://www.lefigaro.fr/international/veste-treillis-revue-militaire-reunion-de-mission-les-images-de-la-visite-d-emmanuel-macron-aupres-des-casques-bleus-francais-au-liban-20261221
+CONTENU: VIDÉO - Le président français s’est rendu sur la base militaire de la Force intérimaire des Nations Unies au Liban (Finul) à Deir Kifa ce 21 décembre. Après l’examen des troupes françaises déployées dans la région, Emmanuel Macron a assisté à plusieurs démonstrations militaires.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-21 20:00:00
+TITRE: « La ville ne sera plus jamais la même » : à Khartoum, la vie reprend dans l’ombre d’une guerre qui n’en finit pas
+LIEN: https://www.lefigaro.fr/international/la-ville-ne-sera-plus-jamais-la-meme-a-khartoum-la-vie-reprend-dans-l-ombre-d-une-guerre-qui-n-en-finit-pas-20261221
+CONTENU: REPORTAGE - Trois ans après le début des combats entre les Forces armées soudanaises et les Forces de soutien rapide du général Hemedti, qui ont fait plus de 150 000 morts, la population est de retour dans la capitale meurtrie.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-21 18:56:44
+TITRE: L’éditorial de Philippe Gélie : « Soudan, guerre du Sud, myopie du Nord »
+LIEN: https://www.lefigaro.fr/vox/monde/l-editorial-de-philippe-gelie-soudan-guerre-du-sud-myopie-du-nord-20261221
+CONTENU: Les grandes puissances, de l’Occident à la Chine, regardent ailleurs, accaparées par l’invasion russe de l’Ukraine ou le blocus américain de l’Iran.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-22 00:35:14
+TITRE: John McEntee, le trublion MAGA que l’extrême droite américaine rêve d’avoir à la Maison-Blanche
+LIEN: https://www.lefigaro.fr/international/john-mcentee-le-trublion-maga-que-l-extreme-droite-americaine-reve-d-avoir-a-la-maison-blanche-20261222
+CONTENU: PORTRAIT - Cet ancien conseiller de Trump est devenu la star d’une frange radicale du mouvement MAGA qui voudrait en faire son candidat pour l’élection présidentielle de 2028.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-21 21:00:00
+TITRE: Le journal de 22h00 du lundi 21 décembre 2026
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/le-journal-de-22h00/le-journal-de-22h00-du-lundi-21-decembre-2026-8846791
+CONTENU: Article de référence : "Le journal de 22h00 du lundi 21 décembre 2026"
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-21 19:00:00
+TITRE: Le 20/Minuit du lundi 21 décembre 2026
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/le-20-minuit/le-20-minuit-du-lundi-21-decembre-2026-4740590
+CONTENU: Article de référence : "Le 20/Minuit du lundi 21 décembre 2026"
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-21 18:00:00
+TITRE: Le journal de 19h00 du lundi 21 décembre 2026
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/le-journal-de-19h00/le-journal-de-19h00-du-lundi-21-decembre-2026-1619670
+CONTENU: Article de référence : "Le journal de 19h00 du lundi 21 décembre 2026"
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-21 17:00:00
+TITRE: Le journal de 18h00 du lundi 21 décembre 2026
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/le-journal-de-18h00/le-journal-de-18h00-du-lundi-21-decembre-2026-8392794
+CONTENU: Article de référence : "Le journal de 18h00 du lundi 21 décembre 2026"
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-21 16:00:00
+TITRE: Le 17/20 du lundi 21 décembre 2026
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/le-17-19h30/le-17-20-du-lundi-21-decembre-2026-7021493
+CONTENU: Article de référence : "Le 17/20 du lundi 21 décembre 2026"
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-21 16:00:00
+TITRE: Le carburant sous les 2€, deux adolescents soupçonnés d'un projet terroriste... Les informations à retenir à 17h
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/le-journal-de-17h00/le-carburant-sous-les-2-deux-adolescents-soupconnes-d-un-projet-terroriste-les-informations-a-retenir-a-17h-5148120
+CONTENU: La limitation des prix du carburant prolongée, des gens du voyage en colère dans le Morbihan, deux adolescents soupçonnés d’avoir élaboré un projet d’attaque terroriste, et fiasco au bois de Vincennes.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-21 15:15:00
+TITRE: Le blocus imposé par les Américains en Iran semble porter ses fruits
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/franceinfo-monde/franceinfo-monde-du-lundi-21-decembre-2026-6083951
+CONTENU: Les autorités du pays ont annoncé que les administrations seront fermées mardi afin d’économiser l’énergie.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-21 15:09:00
+TITRE: OpenAI arrête une expérimentation après le mariage et la naissance d'un "enfant" virtuel entre agents IA
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/les-documents-franceinfo/openai-arrete-une-experimentation-apres-le-mariage-et-la-naissance-d-un-enfant-virtuel-entre-agents-ia-6618318
+CONTENU: Dimanche, la maison mère de ChatGPT a indiqué que deux de ses agents IA ont préféré se marier et "faire un enfant" plutôt que de faire le travail demandé. L'expérimentation a été arrêtée.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-21 14:53:00
+TITRE: Peter Gabriel et l'inconnu : "Les situations où j'apprends m'excitent terriblement"
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/le-monde-d-elodie/le-monde-d-elodie-du-lundi-21-decembre-2026-2729655
+CONTENU: L'auteur, compositeur et interprète britannique Peter Gabriel est l'invité exceptionnel, toute cette semaine, du Monde d'Elodie, à l'occasion de la sortie de son dernier album "O/I". Épisode 1 : "Solsbury hill".
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: France Info (Fil info)
+DATE: 2026-12-21 13:53:00
+TITRE: Ces chansons qui font les fêtes : Willylancien ou la banalité des impostures IA
+LIEN: https://www.radiofrance.fr/franceinfo/podcasts/ces-chansons-qui-font-l-actu/ces-chansons-qui-font-l-actu-du-lundi-21-decembre-2026-4198524
+CONTENU: Pendant ces vacances, nous explorons les révolutions technologiques qui ont transformé les musiques populaires. Aujourd'hui, un "artiste" qui n'existe pas et a pourtant du succès : l'intelligence artificielle permet désormais d'inventer couramment des chanteurs sans identité.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-21 23:04:07
+TITRE: Sapin de Noël, gants de boxe, jeu: Édouard Philippe, candidat Horizons à la présidentielle, veut mener une campagne active sur les réseaux sociaux
+LIEN: https://www.bfmtv.com/politique/elections/presidentielle/video-sapin-de-noel-gants-de-boxe-jeu-edouard-philippe-candidat-horizons-a-la-presidentielle-veut-mener-une-campagne-active-sur-les-reseaux-sociaux_VN-202612210759.html
+CONTENU: Sapin de Noël, gants de boxe, jeu: Édouard Philippe, candidat Horizons à la présidentielle, veut mener une campagne active sur les réseaux sociaux
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-21 22:59:17
+TITRE: David Lisnard: "Je trouve que son programme est un peu impraticable", lance Laurent Jacobelli, porte-parole du RN
+LIEN: https://www.bfmtv.com/politique/la-france-insoumise/video-david-lisnard-je-trouve-que-son-programme-est-un-peu-impraticable-lance-laurent-jacobelli-porte-parole-du-rn_VN-202612210755.html
+CONTENU: Laurent Jacobelli, député de la 8e circonscription de la Moselle et porte-parole du Rassemblement national (RN), était l'invité de BFMTV, mardi 21 décembre.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-21 22:46:32
+TITRE: Lisnard/Bayrou : la guerre est déclarée - 21/12
+LIEN: https://www.bfmtv.com/replay-emissions/bfm-grand-soir/video-lisnard-bayrou-la-guerre-est-declaree-21-12_VN-202612210752.html
+CONTENU: Chaque soir, Maxime Switek vous accompagne de 21h à 00h dans BFM Grand Soir.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-21 22:45:35
+TITRE: "C'est la merde": pourquoi Endoume sera privé du Vélodrome (et de son stade) contre l'OL en Coupe de France
+LIEN: https://rmcsport.bfmtv.com/football/coupe-de-france/c-est-la-merde-pourquoi-endoume-sera-prive-du-velodrome-et-de-son-stade-contre-l-ol-en-coupe-de-france_AV-202612210750.html
+CONTENU: Interdit d'utiliser son stade Malpassé "pour raisons de sécurité" pour le seizième de finale de Coupe de France entre son US Marseille Endoume et l'OL, le 8 janvier prochain, Mathias Pétricoul voulait exporter la rencontre au Vélodrome. Mais, lundi sur RMC dans l'émission l'After Foot, le président du Petit Poucet a expliqué que le pensionnaire de R1 n'était pas sûr de pouvoir y rentrer dans ses frais. Impossible à envisager, à son modeste niveau.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-21 22:34:10
+TITRE: "La principale question à l'ordre du jour sera l'Iran": première rencontre majeure ce mardi entre Donald Trump et le nouveau Premier ministre israélien Gadi Eisenkot
+LIEN: https://www.bfmtv.com/international/amerique-nord/etats-unis/donald-trump/la-principale-question-a-l-ordre-du-jour-sera-l-iran-premiere-rencontre-majeure-ce-mardi-entre-donald-trump-et-le-nouveau-premier-ministre-israelien-gadi-eisenkot_AV-202612210747.html
+CONTENU: À 24 heures de sa première rencontre avec Donald Trump, le nouveau Premier ministre israélien, Gadi Eisenkot, a fixé l'objectif majeur de son déplacement aux États-Unis. L'Iran sera au cœur des discussions.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-21 22:25:14
+TITRE: Au Liban, les militaires français chantent joyeux anniversaire à Emmanuel Macron
+LIEN: https://www.bfmtv.com/politique/video-au-liban-les-militaires-francais-chantent-joyeux-anniversaire-a-emmanuel-macron_VN-202612210744.html
+CONTENU: Au Liban, les militaires français chantent joyeux anniversaire à Emmanuel Macron. Le président de la République est né en effet le 21 décembre 1977 et fête ce lundi ses 49 ans.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-21 22:25:11
+TITRE: La fusée Starship de SpaceX décolle du Texas pour tenter un double rattrapage encore inédit
+LIEN: https://www.bfmtv.com/sciences/la-fusee-starship-de-space-x-decolle-du-texas-pour-tenter-un-double-rattrapage-encore-inedit_AD-202612210742.html
+CONTENU: Cette fusée de 124 mètres de haut, qui doit permettre à SpaceX d'aller vers la Lune et Mars, s'est arrachée avec succès de Starbase ce lundi soir. Une première fenêtre de tir pour ce vol était prévue dimanche, mais la tentative avait été reportée en raison d'un problème technique.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-21 22:16:09
+TITRE: "Il ne faut pas mettre un signe égal entre tout le monde. Je ne connais qu'un seul parti politique qui dit que la violence peut être légitime",  affirme Laurent Jacobelli, porte-parole du RN
+LIEN: https://www.bfmtv.com/politique/la-france-insoumise/video-il-ne-faut-pas-mettre-un-signe-egal-entre-tout-le-monde-je-ne-connais-qu-un-seul-parti-politique-qui-dit-que-la-violence-peut-etre-legitime-affirme-laurent-jacobelli-porte-parole-du-rn_VN-202612210738.html
+CONTENU: Deux jeunes hommes de 17 et 18 ans, interpellés le 18 novembre dernier par la DGSI et mis en examen pour "association de malfaiteurs terroriste", sont soupçonnés d'avoir envisagé une attaque contre le siège parisien de La France insoumise (LFI) en y envoyant des enveloppes contenant de la ricine, un poison mortel.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-21 22:15:11
+TITRE: Un collectif de victimes de violences sexuelles appelle Léon XIV à ne pas nommer cardinal l'archevêque de Paris
+LIEN: https://www.bfmtv.com/societe/religions/un-collectif-de-victimes-de-violences-sexuelles-appelle-leon-xiv-a-ne-pas-nommer-cardinal-l-archeveque-de-paris_AV-202612210737.html
+CONTENU: Après l'annonce par le pape Léon XIV de la nomination de Mgr Laurent Ulrich au rang de cardinal, un collectif de victimes de violences sexuelles dénonce l'inaction de l'archevêque de Paris dans une affaire de viols et de violences sexuelles au sein du diocèse de Lille, qu'il a dirigé de 2008 à 2022.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: BFMTV (Info)
+DATE: 2026-12-21 22:10:15
+TITRE: Projets d'attentats: "Avec le peu d'information qu'on a, je pense que ça serait déraisonnable d'attaquer, soit le ministre, soit les services de renseignement intérieur", déclare Laurent Jacobelli, porte-parole du RN
+LIEN: https://www.bfmtv.com/politique/la-france-insoumise/video-projets-d-attentats-avec-le-peu-d-information-qu-on-a-je-pense-que-ca-serait-deraisonnable-d-attaquer-soit-le-ministre-soit-les-services-de-renseignement-interieur-declare-laurent-jacobelli-porte-parole-du-rn_VN-202612210735.html
+CONTENU: Deux jeunes hommes de 17 et 18 ans, interpellés le 18 novembre dernier par la DGSI et mis en examen pour "association de malfaiteurs terroriste", sont soupçonnés d'avoir envisagé une attaque contre le siège parisien de La France insoumise (LFI) en y envoyant des enveloppes contenant de la ricine, un poison mortel.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-21 21:15:29
+TITRE: Irak: un chef des Kataëb Hezbollah et trois Iraniens tués dans une frappe dans le sud du pays
+LIEN: https://www.rfi.fr/fr/moyen-orient/20261221-irak-un-chef-des-kata%C3%ABb-hezbollah-et-trois-iraniens-tu%C3%A9s-dans-une-frappe-dans-le-sud-du-pays
+CONTENU: Un haut responsable des Kataëb Hezbollah, groupe armé irakien proche de Téhéran, a été tué lundi 21 décembre 2026 dans une frappe dans le sud de l'Irak. Menée contre une voiture, la frappe a également tué trois Iraniens. Le Premier ministre irakien a ordonné l'ouverture d'une enquête « immédiate » et dénonce une « attaque criminelle violant la souveraineté de l'Irak ».
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-21 18:44:38
+TITRE: Au Liban, Emmanuel Macron appelle au déploiement d'une «nouvelle mission multinationale» après la Finul
+LIEN: https://www.rfi.fr/fr/moyen-orient/20261221-au-liban-emmanuel-macron-appelle-au-d%C3%A9ploiement-d-une-nouvelle-mission-multinationale-apr%C3%A8s-la-finul
+CONTENU: Le président français Emmanuel Macron s'est exprimé ce lundi 21 décembre devant les troupes françaises de la Force intérimaire des Nations unies au Liban (Finul), au Liban, à l'occasion du traditionnel repas de Noël auprès des forces armées en opérations extérieures. Il a annoncé vouloir « éviter un retrait » prématuré des troupes de l'ONU au Liban et appelé au déploiement d'une « nouvelle mission multinationale » après la Finul.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-21 15:25:20
+TITRE: Royaume-Uni: prison à vie pour le principal accusé de l'«affaire Pelicot» britannique
+LIEN: https://www.rfi.fr/fr/europe/20261221-royaume-uni-prison-%C3%A0-vie-pour-le-principal-accus%C3%A9-de-l-affaire-pelicot-britannique
+CONTENU: Philip Young, un Britannique reconnu coupable d'avoir drogué et violé son ex-femme, Joanne Young, et de l'avoir livrée à des inconnus pendant treize ans, a été condamné, lundi 21 décembre, à la prison à vie, assortie d'une période de sûreté de 24 ans. Cinq autres hommes doivent également connaître leur peine. Lors de l'audience, Joanne Young a notamment raconté être tombée enceinte en 2017, alors que son mari avait subi une vasectomie. Comme Gisèle Pelicot, qu'elle a rencontrée ces derniers jours, elle a choisi de renoncer à son anonymat.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-21 15:05:36
+TITRE: Explosion du port de Beyrouth en 2020: la justice libanaise entame une procédure contre l'ancien président Michel Aoun
+LIEN: https://www.rfi.fr/fr/moyen-orient/20261221-explosion-du-port-de-beyrouth-en-2020-la-justice-libanaise-entame-une-proc%C3%A9dure-contre-l-ancien-pr%C3%A9sident-michel-aoun
+CONTENU: Le juge libanais en charge de l'enquête sur l'énorme explosion au port de Beyrouth en 2020 a entamé ce 21 décembre une procédure contre l'ancien président Michel Aoun, a indiqué à l'AFP une source judiciaire, une première dans l'histoire du Liban. Le magistrat a demandé au Parlement de décider si l'ex-président est responsable de la catastrophe et s'il doit être jugé devant une juridiction spéciale.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-21 20:29:42
+TITRE: Groenland: «préparé à tous les scénarios», le Premier ministre a anticipé son éventuelle capture par les États-Unis
+LIEN: https://www.rfi.fr/fr/europe/20261221-groenland-pr%C3%A9par%C3%A9-%C3%A0-tous-les-sc%C3%A9narios-le-premier-ministre-a-anticip%C3%A9-son-%C3%A9ventuelle-capture-par-les-%C3%A9tats-unis
+CONTENU: Dans une interview accordée à la télévision publique danoise, et diffusée ce lundi 21 décembre 2026, le Premier ministre du Groenland, Jens-Frederik Nielsen, est revenu sur les inquiétudes suscitées par les convoitises de Donald Trump sur l'île. Le gouvernement dit avoir anticipé « tous les scénarios possibles », y compris un enlèvement du Premier ministre, notamment après la capture de Nicolas Maduro au Venezuela.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-21 14:27:13
+TITRE: Six ans après la normalisation de leurs relations, Israël nomme son premier ambassadeur au Maroc
+LIEN: https://www.rfi.fr/fr/moyen-orient/20261221-six-ans-apr%C3%A8s-la-normalisation-de-leurs-relations-isra%C3%ABl-nomme-son-premier-ambassadeur-au-maroc
+CONTENU: Israël a nommé, lundi 21 décembre, pour la première fois un ambassadeur au Maroc, une semaine après la nomination par le roi Mohammed VI de Zineb Bentahila comme première ambassadrice dans l'État hébreu. À travers ces nominations, Tel-Aviv et Rabat poursuivent leur rapprochement amorcé il y a six ans, en 2020, sous l'égide des États-Unis.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-21 18:10:51
+TITRE: Pénuries d'énergie en Iran: un troisième jour férié annoncé, la vie quotidienne des habitants perturbée
+LIEN: https://www.rfi.fr/fr/moyen-orient/20261221-p%C3%A9nuries-d-%C3%A9nergie-en-iran-un-troisi%C3%A8me-jour-f%C3%A9ri%C3%A9-annonc%C3%A9-la-vie-quotidienne-des-habitants-perturb%C3%A9e
+CONTENU: Le gouvernement iranien a annoncé que ce mardi 22 décembre sera la troisième journée fériée pour cause de manque d’énergie. La vie quotidienne des habitants se retrouve perturbée.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-21 14:41:06
+TITRE: RDC: Kinshasa débute sa médiation pour le retour d'exilés politiques et politico-militaires tchadiens
+LIEN: https://www.rfi.fr/fr/afrique/20261221-rdc-kinshasa-d%C3%A9bute-sa-m%C3%A9diation-pour-le-retour-d-exil%C3%A9s-politiques-et-politico-militaires-tchadiens
+CONTENU: Le Tchad veut ramener ses exilés au pays. Pour y parvenir, N'Djamena sollicite une nouvelle fois l’entremise de Kinshasa qui avait déjà notamment permis le retour de l’opposant Succès Masra, avant que celui-ci ne soit à nouveau condamné et emprisonné. La République démocratique du Congo (RDC) a engagé une nouvelle mission de facilitation auprès des opposants politiques et des mouvements politico-militaires tchadiens en exil. Après des premiers contacts et des tractations discrètes, ce lundi 21 décembre, dans la matinée, le facilitateur congolais, le ministre Didier Mazenga, a officiellement ouvert ses consultations.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-21 18:23:45
+TITRE: J.D. Vance hué en Arizona: qui sont les «groypers», ces ultra-radicaux qui parasitent le parti républicain?
+LIEN: https://www.rfi.fr/fr/am%C3%A9riques/20261221-j-d-vance-hu%C3%A9-en-arizona-qui-sont-les-groypers-ces-ultra-radicaux-qui-parasitent-le-parti-r%C3%A9publicain
+CONTENU: Le vice-président états-unien a été largement chahuté samedi 19 décembre lors de la convention annuelle de l'organisation Turning Point USA. Derrière ces huées, des partisans de l'influenceur d'extrême droite Nick Fuentes.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: RFI (Actualités)
+DATE: 2026-12-21 15:39:11
+TITRE: France: après le projet d'attentat contre son siège, LFI dénonce le manque de communication des autorités
+LIEN: https://www.rfi.fr/fr/france/20261221-france-apr%C3%A8s-le-projet-d-attentat-contre-son-si%C3%A8ge-lfi-d%C3%A9nonce-le-manque-de-communication-des-autorit%C3%A9s
+CONTENU: Deux adolescents de 17 et 18 ans ont été mis en examen pour « association de malfaiteurs terroriste » après la découverte de projets d’actions violentes contre des cibles multiples, dont le siège de La France insoumise. Une information révélée dimanche 20 décembre par le journal français Le Monde, confirmée dans la foulée par le ministre de l'Intérieur Laurent Nuñez. Une nouvelle qui provoque l'indignation des insoumis et d'une partie de la classe politique.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-22 01:20:01
+TITRE: 'Dumping carcasses of raw meat onto our table': What happened to mathematics in 2026
+LIEN: https://phys.org/news/2026-12-dumping-carcasses-raw-meat-table.html
+CONTENU: 2026 has been a frighteningly eventful year for mathematics and artificial intelligence (AI). It started with excitement: a small flurry of new results proved with AI assistance.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-22 00:40:04
+TITRE: New tissue culture method sheds light on how trees make wood
+LIEN: https://phys.org/news/2026-12-tissue-culture-method-trees-wood.html
+CONTENU: Ginkgo trees have long been considered unique for being the last surviving members of a lineage older than flowering plants. But now, researchers from Japan have shown that these living fossils build their water-transporting system using genetic programming similar to that of flowering plants.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-22 00:20:05
+TITRE: Titanium catalyst breaks down polyester in bottles and clothing into reusable chemicals
+LIEN: https://phys.org/news/2026-12-titanium-catalyst-polyester-bottles-reusable.html
+CONTENU: Researchers have developed an efficient method for the exclusive catalytic chemical conversion of polyesters, including PET (polyethylene terephthalate), using alcohols. This method can be applied to the exclusive chemical recycling and upcycling of both textile and plastic waste mixtures. The findings were published in JACS Au.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-22 00:20:01
+TITRE: Mixing two elements activates the idle surface of an atomically thin catalyst
+LIEN: https://phys.org/news/2026-12-elements-idle-surface-atomically-thin.html
+CONTENU: Hydrogen is often described as a clean fuel of the future, but making it efficiently depends on catalysts that speed up the step where hydrogen ions combine into hydrogen gas. The best catalyst, platinum, is rare and expensive. A cheaper family of materials, transition metal dichalcogenides, can be grown into sheets only a few atoms thick, but almost all of their activity happens at their edges. The broad, flat surface in between, called the basal plane, sits largely idle.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-22 00:00:04
+TITRE: Oman's wild olives reveal valuable genetic resources beyond the Mediterranean
+LIEN: https://phys.org/news/2026-12-oman-wild-olives-reveal-valuable.html
+CONTENU: Wild olive trees (Olea europaea subsp. cuspidata) growing in Oman's mountainous regions represent valuable genetic resources that remain underrepresented in global olive research, which has traditionally focused on the Mediterranean region.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-22 00:00:02
+TITRE: A glass capillary as a mini lab: Detecting biomarkers without complex specialized equipment
+LIEN: https://phys.org/news/2026-12-glass-capillary-mini-lab-biomarkers.html
+CONTENU: Researchers at the Technical University of Munich (TUM) have developed a new platform for detecting biomarkers without specialized equipment. The lab is a thin glass capillary in which tiny reaction chambers form. In these chambers, the researchers reliably detected biomarkers of inflammation and heart failure at low concentrations. The findings are reported in Lab on a Chip.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-21 23:40:04
+TITRE: An advance in electric ammonia production could help cut fertilizer emissions
+LIEN: https://phys.org/news/2026-12-advance-electric-ammonia-production-fertilizer.html
+CONTENU: Producing ammonia is an energy- and carbon-intensive process that consumes about 1.4% of the world's energy and accounts for about 2% of global greenhouse gas emissions every year.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-21 23:40:01
+TITRE: Silicone oil may influence how reliably disposable sensors detect antibiotics
+LIEN: https://phys.org/news/2026-12-silicone-oil-reliably-disposable-sensors.html
+CONTENU: Vancomycin is an antibiotic used to treat a range of serious bacterial infections, including those caused by methicillin-resistant Staphylococcus aureus. It is important to monitor the levels of vancomycin in the body, as too little may be ineffective in treating the infection, while too much can increase the risk of kidney damage. The problem with measuring vancomycin in blood is that it can require special equipment, sample preparation and skilled personnel. Researchers are therefore looking at simpler methods of detection.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-21 23:20:03
+TITRE: NASA Odyssey's final images of Mars show cratered landscape
+LIEN: https://phys.org/news/2026-12-nasa-odyssey-images-mars-cratered.html
+CONTENU: For 25 years, NASA's 2001 Mars Odyssey orbiter mapped the ice, chemical makeup and elements of the Red Planet's surface, providing data that scientists still use today when looking for potential landing sites. Odyssey's mission at Mars came to an end on Dec. 7, when the spacecraft's propellant tanks indicated it was almost out of fuel.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-21 23:20:01
+TITRE: The anatomy of color: Researchers decode the responses of individual retinal cells
+LIEN: https://phys.org/news/2026-12-anatomy-decode-responses-individual-retinal.html
+CONTENU: A half-second pulse of red light is all it takes to observe how individual cells in the human retina respond. Researchers at ICTER have become the first to distinguish the three types of cone photoreceptors based on their optoretinographic responses, without using adaptive-optics hardware.
+
+----------------------------------------
+CATEGORIE: ESSAIS
+SOURCE: Le Monde (Idées & Analyses)
+DATE: 2026-12-21 17:00:02
+TITRE: Budget : « Assainir nos finances publiques ne passera pas par la tronçonneuse »
+LIEN: https://www.lemonde.fr/idees/article/2026/12/21/budget-assainir-nos-finances-publiques-ne-passera-pas-par-la-tronconneuse_6824109_3232.html
+CONTENU: Dans une tribune au « Monde », trois économistes du Public Finance Lab, Anne-Laure Delatte, Alexis Guillaume et Romane Paris, ont simulé la prolongation de la stratégie budgétaire de l’actuel gouvernement jusqu’en 2032 et ont analysé les programmes économiques de trois des candidats à la présidentielle.
+
+----------------------------------------
+CATEGORIE: ESSAIS
+SOURCE: Le Monde (Idées & Analyses)
+DATE: 2026-12-21 14:30:02
+TITRE: Guerre dans l’espace : « Les raisons qui ont conduit les grandes puissances à modérer leurs élans belliqueux semblent de plus en plus ignorées »
+LIEN: https://www.lemonde.fr/idees/article/2026/12/21/guerre-dans-l-espace-les-raisons-qui-ont-conduit-les-grandes-puissances-a-moderer-leurs-elans-belliqueux-semblent-de-plus-en-plus-ignorees_6824090_3232.html
+CONTENU: Dans une tribune au « Monde », le chercheur Paul Wohrer exhorte les candidats à la présidentielle à faire de la sécurité spatiale une priorité du prochain quinquennat.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: GitHub Blog
+DATE: 2026-12-21 17:30:16
+TITRE: Highlights from Git 2.98
+LIEN: https://blog.github.com/open-source/git/highlights-from-git-2-98/
+CONTENU: Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.
+The post Highlights from Git 2.98 appeared first on The GitHub Blog.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-21 21:30:27
+TITRE: 16e vol du Starship : première grande étape réussie pour SpaceX, le rattrapage du Super Heavy par la tour Mechazilla
+LIEN: https://www.numerama.com/sciences/2405139-16e-vol-du-starship-premiere-grande-etape-reussie-pour-spacex-le-rattrapage-du-super-heavy-par-la-tour-mechazilla.html
+CONTENU: Le Starship a finalement décollé lundi 21 décembre 2026 après 22 heures (heure de Paris). Peu après ce décollage tonitruant, le propulseur Super Heavy a bien été attrapé par la tour Mechazilla. Prochaine étape importante pour faire un sans-faute, après le déploiement des satellites Starlink et le vol orbital : attraper également le vaisseau, à l'issue de la mission.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-21 20:40:40
+TITRE: SpaceX va tenter d’attraper les 2 étages de la fusée Starship : suivez ce 16e vol en direct ce lundi soir
+LIEN: https://www.numerama.com/sciences/2404727-spacex-va-tenter-dattraper-les-2-etages-de-la-fusee-starship-ce-lundi-soir-suivez-ce-16e-vol-en-direct.html
+CONTENU: SpaceX diffusera en direct le 16e vol de la fusée Starship, ce lundi 21 décembre 2026 dans la soirée, après un report du lancement la veille. Cette fois, l'entreprise va tenter de rattraper les 2 étages de sa fusée géante avec sa tour de lancement.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Numerama
+DATE: 2026-12-21 17:40:47
+TITRE: « Obtenir des résultats jusqu’ici impossibles » : OpenAI dévoile GPT-Ada et entrouvre les portes de ses laboratoires à une poignée de privilégiés
+LIEN: https://www.numerama.com/tech/2405537-obtenir-des-resultats-jusquici-impossibles-openai-devoile-gpt-ada-et-entrouvre-les-portes-de-ses-laboratoires-a-une-poignee-de-privilegies.html
+CONTENU: Avec son nouveau programme Voyager, OpenAI entend accélérer les découvertes scientifiques et technologiques, en donnant à une poignée de partenaires un accès anticipé à ses IA les plus avancées. La première d’entre elles, GPT-Ada, a déjà aidé des physiciens à progresser sur deux problèmes vieux de plusieurs décennies.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-21 19:04:37
+TITRE: Comment la chaîne TF1 peut-elle déjà diffuser Avengers Endgame Extended ?
+LIEN: https://www.journaldugeek.com/2026/12/21/comment-la-chaine-tf1-peut-elle-deja-diffuser-avengers-endgame-extended/
+CONTENU: À peine deux mois après sa sortie au cinéma, Avengers Endgame Extended profite d'une diffusion en clair sur TF1 ce mardi 22 décembre. Comment est-ce possible ?
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-21 18:32:08
+TITRE: Critique Les Nouvelles Mésaventures de Cliff Booth : Netflix dégaine son Avengers à la croisée du cool et de la flemme
+LIEN: https://www.journaldugeek.com/critique/critique-les-nouvelles-mesaventures-de-cliff-booth-netflix-degaine-son-avengers-a-la-croisee-du-cool-et-de-la-flemme/
+CONTENU: Suite d'Once Upon A Time in Hollywood de Quentin Tarantino, cette fois mise entre les mains de David Fincher, Les Nouvelles Mésaventures de Cliff Booth est peut-être l'événement sur lequel mise la plateforme de streaming. Attention de parier sur le bon cheval !
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-21 18:03:47
+TITRE: Nous avons testé Siri AI de fond en comble, voici notre avis
+LIEN: https://www.journaldugeek.com/2026/12/21/nous-avons-teste-siri-ai-de-fond-en-comble-voici-notre-avis/
+CONTENU: Et si Siri était enfin devenu intelligent ? Nous avons poussé l’intelligence artificielle d’Apple dans ses retranchements, et les résultats sont particulièrement surprenants.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-21 17:34:31
+TITRE: 20 contre à peine 11 mois : faut-il s’inquiéter pour Avengers Secret Wars ?
+LIEN: https://www.journaldugeek.com/2026/12/21/20-contre-a-peine-11-mois-faut-il-sinquieter-pour-avengers-secret-wars/
+CONTENU: Tourné ou pas tourné ? Les déclarations des frères Russo au sujet d'Avengers : Secret Wars donnent sérieusement des raisons de s'inquiéter. Le film arrivera-t-il à temps ? Le faut-il vraiment ? On fait le point.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-21 17:00:51
+TITRE: GTA 6 : comment ramener les véhicules de Randy dans un état parfait et empocher tous les bonus d’argent ?
+LIEN: https://www.journaldugeek.com/2026/12/21/gta-6-comment-ramener-les-vehicules-de-randy-dans-un-etat-parfait-et-empocher-tous-les-bonus-dargent/
+CONTENU: Une astuce très simple mais terriblement efficace permet de remporter un maximum d'argent en ramenant les véhicules à Randy en parfait état !
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-21 16:25:35
+TITRE: Le jeu gratuit de l’Epic Games Store du 21 décembre va plaire aux weebs
+LIEN: https://www.journaldugeek.com/2026/12/21/le-jeu-gratuit-de-lepic-games-store-du-21-decembre-va-plaire-aux-weebs/
+CONTENU: Un nouveau cadeau vient de tomber sur la boutique d’Epic, et va faire plaisir aux joueurs de Balatro.
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-21 20:01:41
+TITRE: Grâce à un « mini-univers » de 24 000 atomes, cette expérience ébranle nos certitudes sur le temps
+LIEN: https://www.futura-sciences.com/sciences/actualites/temps-grace-mini-univers-24-000-atomes-cette-experience-ebranle-nos-certitudes-temps-139884/#xtor%3DRSS-8
+CONTENU: Le temps n'est peut-être pas une propriété fondamentale de l’Univers, mais la conséquence des transformations de la matière.  C'est ce que suggère l'expérience menée par un physicien de l'Université de Birmingham, qui est parvenu à démontrer que le temps pouvait naître spontanément.
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-21 19:03:07
+TITRE: Après une année 2026 catastrophique pour l’agriculture française, Bruno Parmentier prévient que le plus difficile pourrait être devant nous
+LIEN: https://www.futura-sciences.com/planete/actualites/agriculture-apres-annee-2026-catastrophique-agriculture-francaise-bruno-parmentier-previent-plus-difficile-pourrait-etre-devant-nous-140158/#xtor%3DRSS-8
+CONTENU: L'université de Mannheim a récemment estimé que « les phénomènes météorologiques extrêmes de l'été 2026 pourraient réduire la production économique dans l'Union européenne d'environ 112 milliards d'euros », dont 29 milliards pour la France, pays qui a le plus souffert ! Parmi les pertes 2026, on...
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: NASA Breaking News
+DATE: 2026-12-21 23:43:48
+TITRE: Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’
+LIEN: https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/
+CONTENU: Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: NASA Breaking News
+DATE: 2026-12-21 22:06:50
+TITRE: NASA Awards Contracts to Expand Moon Base Development
+LIEN: https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/
+CONTENU: NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: BeauxArts Magazine
+DATE: 2026-12-21 16:36:22
+TITRE: À la Tate Britain, une éblouissante plongée dans l’effervescence du Bloomsbury
+LIEN: https://www.beauxarts.com/expos/a-la-tate-britain-une-eblouissante-plongee-dans-leffervescence-du-bloomsbury/
+CONTENU: À Londres, la Tate Britain consacre une grande exposition à Vanessa Bell et Duncan Grant, …
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: BeauxArts Magazine
+DATE: 2026-12-21 14:17:03
+TITRE: Un vaste trafic international de contrefaçons révélé à travers une expo de faux Picasso en Bretagne
+LIEN: https://www.beauxarts.com/grand-format/un-vaste-trafic-international-de-contrefacons-revele-a-travers-une-expo-de-faux-picasso-en-bretagne/
+CONTENU: Ce n’est certainement pas de cette façon que cette forteresse bretonne voulait se faire connaître. …
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: BeauxArts Magazine
+DATE: 2026-12-21 12:00:53
+TITRE: L’incroyable chasse au trésor d’« Assassin’s Creed » : saurez-vous trouver l’or et le crâne de cristal enfouis aux Caraïbes ?
+LIEN: https://www.beauxarts.com/lifestyle/lincroyable-chasse-au-tresor-d-assassins-creed-saurez-vous-trouver-lor-et-le-crane-de-cristal-enfouis-aux-caraibes/
+CONTENU: Mieux que la mythique chouette d’or ! 350 000 dollars en or et un crâne …
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
 DATE: 2026-12-21 14:57:00
 TITRE: La mort «suspecte» d’un enfant à Saint-Constant cause l’émoi
 LIEN: https://www.ledevoir.com/actualites/justice/1033997/sq-enquete-mort-suspecte-enfant-saint-constant-monteregie
