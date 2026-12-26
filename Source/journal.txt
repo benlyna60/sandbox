@@ -1,6 +1,270 @@
 ----------------------------------------
 CATEGORIE: ACTUALITÉS
 SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-26 17:49:44
+TITRE: Au Liban, le Hezbollah bloque l’aéroport de Beyrouth après une trêve à Noël
+LIEN: https://www.ledevoir.com/monde/moyen-orient/1034906/liban-hezbollah-bloque-aeroport-beyrouth-apres-treve-noel
+CONTENU: Les partisans du mouvement pro-iranien ont déjà entravé à maintes reprises les principales artères de la capitale.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-26 20:47:00
+TITRE: Comment ont été reçus les deux premiers épisodes de la série «Harry Potter»?
+LIEN: https://www.ledevoir.com/culture/ecrans/1034915/premiers-episodes-nouvelle-serie-harry-potter-enchantent-public
+CONTENU: Lancée à Noël et marquée par la controverse, elle a pour l’instant réussi à charmer les adeptes comme les critiques.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-26 15:47:00
+TITRE: Bébés défenestrés en France, le suspect mis en examen pour meurtre
+LIEN: https://www.ledevoir.com/monde/europe/1034900/bebes-defenestres-france-suspect-mis-examen-meurtre
+CONTENU: Il est suspecté d’avoir tenté de projeter la femme par la fenêtre avant de s’en prendre aux nourrissons de trois mois.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-26 17:21:46
+TITRE: Rogers signale un incident de cybersécurité lié à des données
+LIEN: https://www.ledevoir.com/economie/techno/1034903/rogers-signale-incident-cybersecurite-lie-donnees
+CONTENU: Une porte-parole de Rogers a noté qu’il aurait eu des accès à des noms, adresses civiques et adresses électroniques.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-26 15:27:10
+TITRE: L’Irak met en garde un groupe pro-iranien après des menaces contre les intérêts américains
+LIEN: https://www.ledevoir.com/monde/moyen-orient/1034897/irak-met-garde-groupe-pro-iranien-apres-menaces-contre-interets-americains
+CONTENU: Le premier ministre Ali al-Zaïdi, sous pression américaine, cherche à désarmer le groupe qui refuse.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-26 18:57:00
+TITRE: L’épidémie d’Ebola a fait plus de 7000 morts
+LIEN: https://www.ledevoir.com/monde/afrique/1034912/epidemie-ebola-fait-plus-7000-morts
+CONTENU: Il n’existe pour le moment aucun traitement homologué contre la souche Bundibugyo.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-26 18:22:00
+TITRE: L’auteur-compositeur et interprète Régis Simard est décédé d’un cancer
+LIEN: https://www.ledevoir.com/culture/musique/1034909/auteur-compositeur-interprete-regis-simard-est-decede-cancer
+CONTENU: C’est sa sœur, l’artiste Nathalie Simard, qui en a fait l’annonce sur les réseaux sociaux.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-26 18:00:00
+TITRE: À Hollywood, ces nouveaux métiers que Disney, Netflix et d’autres studios s’arrachent à prix d’or avec l’émergence de l’IA
+LIEN: https://www.lefigaro.fr/medias/a-hollywood-ces-nouveaux-metiers-que-disney-netflix-et-d-autres-studios-s-arrachent-a-prix-d-or-avec-l-emergence-de-l-ia-20261226
+CONTENU: DÉCRYPTAGE - L’industrie du septième art recrute des profils hybrides pour travailler avec les nouvelles technologies. Leur mission : transformer les promesses de l’intelligence artificielle en économies sonnantes et trébuchantes.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-26 09:00:00
+TITRE: «L’intuition repose sur notre capacité à décoder des signaux faibles» : ce que l’IA ne pourra jamais faire à notre place
+LIEN: https://madame.lefigaro.fr/bien-etre/psycho/l-intuition-repose-sur-notre-capacite-a-decoder-des-signaux-faibles-ce-que-l-ia-ne-pourra-jamais-faire-a-notre-place-20261226
+CONTENU: Alors que les algorithmes rationalisent nos décisions, les croyances liées à la prédiction humaine se développent. Le sixième sens ferait-il plus “sens” que la machine ? Enquête.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-26 19:04:32
+TITRE: Procès, burn-out, recette épuisée, chute des ventes... La descente aux enfers de Gims, le faiseur de tubes de 2025
+LIEN: https://www.lefigaro.fr/musique/proces-burn-out-recette-epuisee-chute-des-ventes-la-descente-aux-enfers-de-gims-le-faiseur-de-tubes-de-2025-20261226
+CONTENU: ENQUÊTE - Le rappeur congolais, artiste le plus écouté en France l’an passé, traverse une période de creux dans sa carrière. Pour des « raisons médicales », il a reporté tous ses concerts de cet automne, dont deux dates à la Plenitude Arena.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-26 18:11:45
+TITRE: De 25°C à Noël à de la neige pour le Nouvel An… Un changement de temps se prépare en France
+LIEN: https://www.lefigaro.fr/meteo/de-250c-a-noel-a-de-la-neige-pour-le-nouvel-an-un-changement-de-temps-se-prepare-en-france-20261226
+CONTENU: Si le mercure a frôlé les 25°C dans les Pyrénées-Orientales ce 25 décembre, il n’a pas dépassé les 5°C à Chambéry. La douceur devrait progressivement céder la place à un temps froid et agité pour la Saint-Sylvestre.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-26 17:00:00
+TITRE: Marlène Soria, légende des vins du Languedoc : «À l’époque, je ne savais même pas qui était Robert Parker !»
+LIEN: https://avis-vin.lefigaro.fr/domaines-et-vignerons/marlene-soria-legende-des-vins-du-languedoc-a-l-epoque-je-ne-savais-meme-pas-qui-etait-robert-parker-20261226
+CONTENU: PORTRAIT - Par la force de sa ténacité, Marlène Soria a bâti de ses mains l’un des domaines les plus recherchés du Languedoc. Nous avons rencontré une vigneronne autodidacte dont la parole est aussi rare que les vins.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-26 19:11:15
+TITRE: NBA : «Il aurait pu blesser Wembanyama», pourquoi un joueur de New York est très critiqué après avoir affronté le Français
+LIEN: https://www.lefigaro.fr/sports/basket/nba/nba-il-aurait-pu-blesser-wembanyama-pourquoi-un-joueur-de-new-york-est-tres-critique-apres-avoir-affronte-le-francais-20261226
+CONTENU: Ancienne gloire et membre de la «Dream Team» des JO 1992, Charles Barkley a reproché à Karl-Anthony Towns ses actions «déloyales» face à Victor Wembanyama, lors de la victoire de San Antonio contre New York à Noël.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Figaro (Actualités)
+DATE: 2026-12-26 18:20:23
+TITRE: Un grand cabinet d’avocats parisien, avec plusieurs clients de renom, victime d’une cyberattaque
+LIEN: https://www.lefigaro.fr/secteur/high-tech/un-grand-cabinet-d-avocats-parisien-avec-plusieurs-clients-de-renom-victime-d-une-cyberattaque-20261226
+CONTENU: Les cybercriminels affirment avoir dérobé près d’un téraoctet de données, dont des documents judiciaires, financiers et commerciaux confidentiels, selon le site spécialisé FrenchBreaches.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: The Conversation France
+DATE: 2026-12-26 14:58:55
+TITRE: Forêts du bassin du Congo : comment leur éviter le sort que les incendies ont réservé à l’Amazonie
+LIEN: https://theconversation.com/forets-du-bassin-du-congo-comment-leur-eviter-le-sort-que-les-incendies-ont-reserve-a-lamazonie-298792
+CONTENU: En Afrique centrale, le bassin du Congo abrite la deuxième plus grande forêt tropicale de la planète, qui brûle encore rarement. Une étude examine comment lui éviter les incendies qui, en Amazonie, s’aggravent les années de sécheresse.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: The Conversation France
+DATE: 2026-12-26 14:57:21
+TITRE: Coraux : certaines espèces peuvent évoluer rapidement face au réchauffement de l’océan, mais pas toutes
+LIEN: https://theconversation.com/coraux-certaines-especes-peuvent-evoluer-rapidement-face-au-rechauffement-de-locean-mais-pas-toutes-298789
+CONTENU: Sur la Grande Barrière de corail, au large de l’Australie, une étude génétique montre que certaines populations de coraux peuvent évoluer rapidement face au réchauffement de l’océan. Tous les coraux n’en sont pas capables, ni au même rythme.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: The Conversation France
+DATE: 2026-12-26 14:56:23
+TITRE: Journalisme et défiance : comment la presse locale peut regagner la confiance des communautés noires aux États-Unis
+LIEN: https://theconversation.com/journalisme-et-defiance-comment-la-presse-locale-peut-regagner-la-confiance-des-communautes-noires-aux-etats-unis-297663
+CONTENU: Aux États-Unis, des médias généralistes ont longtemps mal représenté les communautés noires. À Minneapolis et Saint Paul, une enquête auprès de 17 journalistes montre comment assiduité et déférence restaurent la confiance.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-26 21:10:01
+TITRE: Brazil swelters under intense Christmas Day heat wave
+LIEN: https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html
+CONTENU: Residents of Brazil's major cities celebrated Christmas on Friday by visiting beaches and seeking to cool off amid a heat wave that has prompted authorities to issue public health warnings.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-26 20:52:43
+TITRE: El Niño–linked flooding, landslides kill 17 in Ecuador
+LIEN: https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html
+CONTENU: Powerful floods and landslides have killed at least 17 people in Ecuador, government officials said Friday, after torrential rains linked to the El Niño weather phenomenon.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-26 20:52:03
+TITRE: Astronauts to take second spacewalk to replace ISS cooling pump
+LIEN: https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html
+CONTENU: Two astronauts aboard the International Space Station will take a second spacewalk on Sunday to continue the replacement of a failed cooling pump on the orbiting laboratory.
+
+----------------------------------------
+CATEGORIE: UNIVERSITÉ & RECHERCHE
+SOURCE: Phys.org
+DATE: 2026-12-26 19:40:01
+TITRE: Antelope skull found by villager 30 years ago suggests two extinct species were actually one
+LIEN: https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html
+CONTENU: In the summer of 1996, local villager Zhang Yongsheng was digging for sand near his home in Dazhai village in northern China to build his house when he came across a chunk of sand. When he broke it open, he discovered the remains of an extinct antelope known for its straight, corkscrew-like horns: Spirocerus kiakhtensis.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-26 17:01:18
+TITRE: Samsung met de l’IA dans le frigo et surveille l’eau des pâtes
+LIEN: https://www.journaldugeek.com/2026/12/26/samsung-met-de-lia-dans-le-frigo-et-surveille-leau-des-pates/
+CONTENU: Le CES n’aura lieu que dans une poignée de semaines, mais Samsung est déjà prêt à… faire la cuisine. Le constructeur coréen a dévoilé une nouvelle gamme d’appareils électroménagers qui, de la préparation des repas jusqu’à la vaisselle, promet de simplifier la vie des cuistots du dimanche.
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-26 20:00:00
+TITRE: Il y a plus de 6 000 ans, les habitants de l’Italie exploitaient déjà les oliviers : leur histoire commence bien avant celle des grandes civilisations méditerranéennes
+LIEN: https://www.futura-sciences.com/sciences/actualites/archeologie-il-y-plus-6-000-ans-habitants-italie-exploitaient-deja-oliviers-leur-histoire-commence-bien-avant-celle-grandes-civilisations-mediterraneennes-140364/#xtor%3DRSS-8
+CONTENU: Alimentation, médecine, rituels, hygiène ou encore combustible : dans l'Italie antique, l'olivier répondait à de nombreux besoins. L’histoire de l'huile d'olive italienne ne commence ni avec les Romains ni avec les influences grecques et phéniciennes. Les recherches archéologiques repoussent les...
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-26 19:01:42
+TITRE: Patient bizarre : 27 ans après un grave accident de voiture, les médecins découvrent que des morceaux de sa rate vivent dans sa poitrine
+LIEN: https://www.futura-sciences.com/sante/actualites/anatomie-patient-bizarre-27-ans-apres-grave-accident-voiture-medecins-decouvrent-morceaux-rate-vivent-poitrine-140416/#xtor%3DRSS-8
+CONTENU: Un homme de 77 ans a consulté son médecin traitant pour des douleurs thoraciques et un essoufflement important à l’effort. Les premiers examens médicaux ont d'abord fait suspecter une tumeur au poumon. Mais ce dont souffrait ce patient s’est révélé être un phénomène médical rare.
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-26 18:00:00
+TITRE: Google dans la tourmente : un article supprimé révèle ce que l'entreprise refusait d’admettre sur son IA
+LIEN: https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-google-tourmente-article-supprime-revele-ce-entreprise-refusait-admettre-son-ia-140535/#xtor%3DRSS-8
+CONTENU: Un billet de blog publié, puis discrètement supprimé par Google Cloud, pourrait bien avoir révélé ce que le géant de la recherche refuse de reconnaître publiquement. En encourageant les sites Web à s'adapter à l'IA, la firme a laissé échapper quelques aveux embarrassants sur l'évolution de son...
+
+----------------------------------------
+CATEGORIE: SCIENCES
+SOURCE: Futura Sciences
+DATE: 2026-12-26 17:00:00
+TITRE: Démence : ce que le nombre de dents qu’il vous reste révèle, selon une étude menée sur 47 293 seniors pendant 9 ans
+LIEN: https://www.futura-sciences.com/sante/actualites/dents-demence-ce-nombre-dents-quil-vous-reste-revele-selon-etude-menee-47-293-seniors-pendant-9-ans-k8p9-140448/#xtor%3DRSS-8
+CONTENU: Quelque 17,4 % des participants d'une vaste étude japonaise ont développé une démence sur neuf ans. Votre bouche cache peut-être un signal d'alarme insoupçonné. Et si le nombre de dents restantes en disait plus long sur votre santé cognitive que n'importe quel bilan sanguin ?
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-26 21:00:00
+TITRE: Spéciale politique du samedi 26 décembre 2026
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/emission-speciale/speciale-politique-du-samedi-26-decembre-2026-1350835
+CONTENU: Article de référence : "Spéciale politique du samedi 26 décembre 2026"
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-26 20:00:32
+TITRE: "L'Invention de la mer" de Laure Limongi
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/fiction-lab/l-invention-de-la-mer-de-laure-limongi-2138935
+CONTENU: En 2123, l’espèce humaine, condamnée par les catastrophes causées par son délire, n’a survécu qu’en mutant avec des espèces aquatiques. Violeta, une chimère poulpe rêvant d’aventures, décide de parcourir le vaste océan pour découvrir et faire entendre les voix d’êtres hybrides et de chimères...
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-26 19:00:00
+TITRE: Aux Belles Poules : rencontre avec Caroline Sénot, Mara de Nudée, Danielle Orhan et Marie Baret
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/mauvais-genres/aux-belles-poules-rencontre-avec-caroline-senot-mara-de-nudee-danielle-orhan-et-marie-baret-4424825
+CONTENU: Dans le cadre rénové d'une maison de tolérance de la rue Blondel, Mauvais Genres évoque le quotidien et l'univers des travailleuses du sexe de la Belle époque au XXIe siècle.
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-26 18:46:00
+TITRE: Nathalie Béasse : "Le rideau de scène devient un personnage à part entière"
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/l-avant-scene/nathalie-beasse-le-rideau-de-scene-devient-un-personnage-a-part-entiere-3968678
+CONTENU: La metteuse en scène Nathalie Béasse dans "Velvet" fait vivre le rideau de scène comme un personnage à part entière, dans un spectacle qui nous offre des tableaux vivants, sensibles et mystérieux.
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-26 17:43:00
+TITRE: Ladaniva, ou le temps qui file entre les doigts
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/comme-un-samedi-le-live/ladaniva-ou-le-temps-qui-file-entre-les-doigts-3690796
+CONTENU: Le duo franco-arménien Ladaniva en session guitare-voix à l'occasion de la sortie de leur nouvel album Yasaman (Jiguli/PIAS).
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-26 17:10:00
+TITRE: Comme un samedi avec Lionel Sabatté : apoptose, poussière et grande ourse
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/comme-un-samedi/comme-un-samedi-avec-lionel-sabatte-apoptose-poussiere-et-grande-ourse-1736930
+CONTENU: L'artiste contemporain Lionel Sabatté nous fait entrer dans son impressionnant bestiaire, fait de loups en poussière, de chouettes en bronze et d'ours en terre Lascaux. Pour en parler avec lui, un poète diplômé en poussiérologie et un biologiste spécialiste de la mort cellulaire.
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: France Culture
+DATE: 2026-12-26 17:00:00
+TITRE: Nouvelle manifestation pro-Netanyahou en Israël
+LIEN: https://www.radiofrance.fr/franceculture/podcasts/journal-de-18h/journal-de-18h-emission-du-samedi-26-decembre-2026-3717364
+CONTENU: Les manifestants s'opposent au gouvernement de Gadi Eisenkot, soutenu par des partis arabes.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
 DATE: 2026-12-26 14:43:26
 TITRE: Des milliers d’immeubles sans chauffage à Kiev après la reprise des frappes russes
 LIEN: https://www.ledevoir.com/monde/europe/1034894/milliers-immeubles-chauffage-kiev-apres-reprise-frappes-russes
