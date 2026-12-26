@@ -1,5 +1,93 @@
 ----------------------------------------
 CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-25 17:57:14
+TITRE: La Chine promet de riposter face au «chaos» des restrictions américaines sur les puces
+LIEN: https://www.ledevoir.com/economie/techno/1034873/chine-promet-riposter-face-chaos-restrictions-americaines-puces
+CONTENU: Ces restrictions pourraient venir raviver les tensions entre les deux premières économies mondiales.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-25 18:28:57
+TITRE: Joshua Kutryk devient le Canadien ayant passé le plus de temps dans l’espace
+LIEN: https://www.ledevoir.com/actualites/science/1034879/joshua-kutryk-devient-canadien-ayant-passe-plus-temps-espace
+CONTENU: Il a passé un total de 20 heures et 30 minutes dans l’espace, dépassant le précédent record de Dave Williams.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-25 15:27:00
+TITRE: Un homme se trouve dans un état critique après une agression armée à Montréal
+LIEN: https://www.ledevoir.com/actualites/1034864/homme-trouve-etat-critique-apres-agression-armee-montreal
+CONTENU: L’unité canine du SPVM a été demandée sur les lieux pour procéder à la recherche d’éléments de preuve.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-25 16:30:15
+TITRE: Un jeune de 17 ans meurt dans une sortie de route à Sainte-Julienne
+LIEN: https://www.ledevoir.com/actualites/1034870/jeune-17-ans-meurt-sortie-route-sainte-julienne
+CONTENU: Une enquête est en cours afin de déterminer les causes et les circonstances de cet événement.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-25 16:09:05
+TITRE: L’engin volant abattu en Finlande « probablement » un missile russe chargé d’explosifs
+LIEN: https://www.ledevoir.com/monde/europe/1034867/engin-volant-abattu-finlande-probablement-missile-russe-charge-explosifs
+CONTENU: Une « grave et exceptionnelle violation de l’espace aérien », selon la ministre finlandaise des Affaires étrangères.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-25 18:56:49
+TITRE: À quoi ressemblerait le Canada si Noël n’existait pas ?
+LIEN: https://www.ledevoir.com/actualites/societe/1034882/quoi-ressemblerait-canada-si-noel-existait-pas
+CONTENU: Le mois de décembre représente pour les ventes au détail un chiffre d’affaires de près de 75 milliards $.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-24 05:00:00
+TITRE: Notre sélection bédé de décembre
+LIEN: https://www.ledevoir.com/lire/1034336/notre-selection-bede-decembre
+CONTENU: Les suggestions d’Ismaël Houdassine et de François Lemay
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-25 19:45:02
+TITRE: Missile russe abattu en Finlande : nouveau signe de la menace qui plane sur les pays européens
+LIEN: https://www.lemonde.fr/international/article/2026/12/25/la-finlande-abat-un-missile-russe-signe-de-la-fermete-de-l-otan-face-aux-provocations-du-kremlin_6825304_3210.html
+CONTENU: La destruction, par l’armée de l’air finlandaise, d’un missile de croisière vraisemblablement russe qui avait violé l’espace aérien du pays, est une première pour un membre de l’OTAN.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-25 18:00:00
+TITRE: Les 70 ans de l’affaire Vincendon et Henry au mont Blanc, drame fondateur du secours professionnel en montagne
+LIEN: https://www.lemonde.fr/sport/article/2026/12/25/les-70-ans-de-l-affaire-vincendon-et-henry-au-mont-blanc-drame-fondateur-du-secours-professionnel-en-montagne_6825296_3242.html
+CONTENU: L’agonie de ces deux alpinistes, suivie en direct de la vallée de Chamonix, a ému la France durant onze jours, à la fin de l’année 1956. Au-delà de l’emballement médiatique et des querelles de sauveteurs, cette tragédie a marqué la naissance d’un service public.
+
+----------------------------------------
+CATEGORIE: TECH
+SOURCE: Journal du Geek
+DATE: 2026-12-25 17:34:04
+TITRE: Cette série d’horreur cartonne sur Netflix. Faut-il s’y perdre ?
+LIEN: https://www.journaldugeek.com/dossier/cette-serie-phenomene-debarque-sur-netflix-et-nous-rappelle-pourquoi-elle-merite-detre-vue/
+CONTENU: Après une carrière discrète sur Paramount+ en France, From profite de son arrivée sur Netflix pour conquérir un nouveau public. Voici pourquoi il faut absolument vous lancer.
+
+----------------------------------------
+CATEGORIE: CULTURE & ART
+SOURCE: BeauxArts Magazine
+DATE: 2026-12-25 16:00:05
+TITRE: Un week-end à Ravenne pour s’émerveiller des plus belles mosaïques
+LIEN: https://www.beauxarts.com/lifestyle/un-week-end-a-ravenne-pour-semerveiller-des-plus-belles-mosaiques/
+CONTENU: Elle n’a ni la foule de Florence ni la lagune de Venise, et c’est tant …
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
 SOURCE: Le Monde (Une)
 DATE: 2026-12-25 17:21:28
 TITRE: Le rappeur Maes, soupçonné d’avoir commandité des assassinats, de nouveau interpellé au Maroc un mois après sa sortie de prison
