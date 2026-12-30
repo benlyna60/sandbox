@@ -1,6 +1,46 @@
 ----------------------------------------
 CATEGORIE: ACTUALITÉS
 SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-29 22:27:00
+TITRE: Les Canadiens qui vont dans les Caraïbes doivent s’attendre à des vols plus longs
+LIEN: https://www.ledevoir.com/actualites/transports-urbanisme/1035440/canadiens-vont-caraibes-doivent-attendre-vols-plus-longs
+CONTENU: Le gouvernement fédéral recommande toutefois d’éviter tout voyage à Cuba en raison des récentes frappes militaires.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-29 19:42:00
+TITRE: Des paris suspects sur Polymarket avant les frappes américaines à Cuba
+LIEN: https://www.ledevoir.com/economie/techno/1035365/paris-suspects-polymarket-avant-frappes-americaines-cuba
+CONTENU: Au moins 61 nouveaux comptes ont parié sur une intervention militaire dans les jours précédant l’annonce, selon BETINT.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-29 05:00:00
+TITRE: 2026 dans l’œil de Guillaume Levasseur
+LIEN: https://www.ledevoir.com/actualites/societe/1035101/2026-oeil-guillaume-levasseur
+CONTENU: Retour sur des images fortes et remplies d’émotions prises par notre photographe.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-29 19:00:05
+TITRE: Bombardement américain à Cuba : « Les scènes de célébration ne représentent que le sentiment d’une minorité de la population cubano-américaine »
+LIEN: https://www.lemonde.fr/international/article/2026/12/29/bombardement-americain-a-cuba-les-scenes-de-celebration-ne-representent-que-le-sentiment-d-une-minorite-de-la-population-cubano-americaine_6826292_3210.html
+CONTENU: Dans un entretien au « Monde », le sociologue Guillermo Grenier décrypte les inquiétudes de la communauté cubaine de Floride, qui souhaite un changement dans l’île, où la situation humanitaire est alarmante. Mais les Cubano-Américains craignent aussi pour la vie de leurs proches, en cas de nouvelle offensive lancée par Donald Trump.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Monde (Une)
+DATE: 2026-12-29 17:30:00
+TITRE: « You Can See Everything », une immersion dans l’univers d’Elizabeth Holmes : l’info-spectacle en pleine action
+LIEN: https://www.lemonde.fr/culture/article/2026/12/29/you-can-see-everything-une-immersion-dans-l-univers-d-elizabeth-holmes-l-info-spectacle-en-pleine-action_6826286_3246.html
+CONTENU: Trente-quatre jours avant son incarcération, la fondatrice de la start-up Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite les réalisateurs Nathan Fielder et Lance Oppenheim à filmer son quotidien. Le tournage, qui durera trois ans, déconstruit les frontières entre les genres et les registres, entre la vérité et l’illusion.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
 DATE: 2026-12-29 11:57:00
 TITRE: Plus de 120 000 foyers québécois privés de courant en raison de la tempête de neige
 LIEN: https://www.ledevoir.com/actualites/societe/1035275/foyers-quebecois-prives-courant-raison-tempete-neige
