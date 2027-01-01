@@ -1,6 +1,22 @@
 ----------------------------------------
 CATEGORIE: ACTUALITÉS
 SOURCE: Le Devoir (Actualités)
+DATE: 2027-01-01 07:04:23
+TITRE: Un «Bye Bye 2026» inégal aux pépites brillantes
+LIEN: https://www.ledevoir.com/culture/ecrans/1035779/bye-bye-2026-inegal-pepites-brillantes
+CONTENU: « Infoman » a un peu remanié sa formule, tandis qu’« En direct du jour de l’An » a misé sur des valeurs sûres.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-31 16:04:57
+TITRE: La ministre Anand a discuté des frappes américaines contre Cuba avec Marco Rubio
+LIEN: https://www.ledevoir.com/politique/canada/1035740/ministre-anand-discute-frappes-americaines-contre-cuba-marco-rubio
+CONTENU: Le Canada souhaite que la diplomatie soit privilégiée et que toute nouvelle action militaire soit évitée.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
 DATE: 2026-12-31 16:45:00
 TITRE: Trump hausse les droits de douane sur les automobiles
 LIEN: https://www.ledevoir.com/economie/1035746/trump-tarifs-nouveau-droit-douane-automobiles-cuivre
