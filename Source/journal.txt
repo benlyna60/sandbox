@@ -1,6 +1,30 @@
 ----------------------------------------
 CATEGORIE: ACTUALITÉS
 SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-31 17:01:00
+TITRE: Que faire de son sapin de Noël après les Fêtes ?
+LIEN: https://www.ledevoir.com/actualites/environnement/1035752/faire-sapin-noel-apres-fetes
+CONTENU: Plusieurs villes du Québec organisent des collectes spéciales pour les sapins de Noël.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-31 15:17:14
+TITRE: De « nombreuses personnes » auraient fermé les yeux concernant le Zorro Ranch d’Epstein
+LIEN: https://www.ledevoir.com/monde/etats-unis/1035731/nombreuses-personnes-auraient-ferme-yeux-concernant-zorro-ranch-epstein
+CONTENU: Jeffrey Epstein et sa conjointe amenaient régulièrement des jeunes femmes et des filles au ranch.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-31 16:45:52
+TITRE: Trump impose un nouveau droit de douane de 15 % sur les importations de cuivre raffiné
+LIEN: https://www.ledevoir.com/economie/1035746/trump-impose-nouveau-droit-douane-15-importations-cuivre-raffine
+CONTENU: Le Québec «serait directement touché» par ce droit de douane qui débute le 1er janvier.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
 DATE: 2026-12-31 05:00:00
 TITRE: Un arbre de la paix iroquois du XVIIe siècle aurait été retrouvé à Montréal
 LIEN: https://www.ledevoir.com/actualites/societe/1035572/arbre-paix-iroquois-xviie-siecle-aurait-ete-retrouve-montreal
