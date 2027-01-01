@@ -1,6 +1,46 @@
 ----------------------------------------
 CATEGORIE: ACTUALITÉS
 SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-31 16:45:00
+TITRE: Trump hausse les droits de douane sur les automobiles
+LIEN: https://www.ledevoir.com/economie/1035746/trump-tarifs-nouveau-droit-douane-automobiles-cuivre
+CONTENU: Un nouveau tarif douanier sur le cuivre raffiné va également entrer en vigueur dès le 1er janvier.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-31 22:11:39
+TITRE: Santé Canada enquête sur une plainte concernant le masque facial LED «Shark CryoGlow»
+LIEN: https://www.ledevoir.com/actualites/sante/1035770/sante-canada-enquete-plainte-concernant-masque-facial-led-shark-cryoglow
+CONTENU: Les masques LED utilisent des lumières rouges, bleues et infrarouges pour traiter certains problèmes de peau.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-31 19:46:00
+TITRE: Enquêtes ouvertes après des menaces de mort contre un leader du mouvement lycéen
+LIEN: https://www.ledevoir.com/monde/europe/1035764/enquetes-ouvertes-apres-menaces-mort-contre-leader-mouvement-lyceen
+CONTENU: Nathanaël Combary a porté plainte pour intimidation et menaces de mort à connotation raciste et homophobe.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-31 18:29:51
+TITRE: Trump signe un projet de loi interdisant l’importation de véhicules chinois
+LIEN: https://www.ledevoir.com/economie/1035758/trump-signe-projet-loi-interdisant-importation-vehicules-chinois
+CONTENU: La Chine a exprimé jeudi sa ferme opposition à la décision de Washington.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
+DATE: 2026-12-31 05:00:00
+TITRE: Des chiens exploités pour leur viande en Corée du Sud adoptés à Montréal
+LIEN: https://www.ledevoir.com/monde/asie/1035596/chiens-exploites-viande-coree-sud-adoptes-montreal
+CONTENU: Un organisme effectue une ultime opération de sauvetage dans une ferme d’élevage de canidés illégale.
+
+----------------------------------------
+CATEGORIE: ACTUALITÉS
+SOURCE: Le Devoir (Actualités)
 DATE: 2026-12-31 17:01:00
 TITRE: Que faire de son sapin de Noël après les Fêtes ?
 LIEN: https://www.ledevoir.com/actualites/environnement/1035752/faire-sapin-noel-apres-fetes
